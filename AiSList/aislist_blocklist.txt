@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70807
+! Total Channels: 70806
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -69430,7 +69430,6 @@
 @nexalootstore
 @imaginaryworld-f2g
 @nysmelodrama
-@povhistoryusofficial
 @쇼츠_부기
 @cccccvvv88
 @nobodyhistory
