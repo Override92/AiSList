@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70815
+! Total Channels: 70817
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70831,3 +70831,5 @@
 @kenji_explains
 @dark-lord.perspective
 @historiquill1
+@dramaareana
+@youinhistoryofficial1
