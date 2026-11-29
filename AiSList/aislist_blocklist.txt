@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70853
+! Total Channels: 70852
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -24522,7 +24522,6 @@
 @KohiReels
 @DiyCreates5
 @NextGenmanufacturing-MFH
-@KidsScienceAcademyAI
 @Learning-r2p
 @AIKidsWorld-r3k
 @rhymellon
