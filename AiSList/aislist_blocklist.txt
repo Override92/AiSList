@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70845
+! Total Channels: 70843
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -10892,7 +10892,6 @@
 @user_65710
 @PlayingWithPink
 @VelvetSyndicateTV
-@Motivation2Invest
 @poddybha
 @Africantale377
 @here_is_joy-z8z
@@ -10942,7 +10941,6 @@
 @BloodOathStories1
 @seniorpointupdate
 @MilanFolktales
-@DarkHeartsStorieshome
 @OldWestSecrets
 @AfroSeoulvalvetdiaries
 @afrokoreanchronicles12
