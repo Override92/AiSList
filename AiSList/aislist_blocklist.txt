@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70857
+! Total Channels: 70856
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -64037,7 +64037,6 @@
 @GopalMindshift
 @SkylaReezeMusic
 @MarkKai-i8s
-@CanadianMortgageswithNathan
 @Dadar-Gulung-Drama
 @DramaCintaKilat
 @sundara-r3c
