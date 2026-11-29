@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70866
+! Total Channels: 70865
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -59049,7 +59049,6 @@
 @keytone77
 @SanctuariumMetalli777
 @BlackforgeMetal
-@BlackvoltRiffs
 @SunsetSilicon
 @StaticLegends
 @angasnggitara
