@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70859
+! Total Channels: 70857
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -17531,7 +17531,6 @@
 @Riatales1
 @Chris-stories1123
 @africamademovies
-@Zeriahunplugged
 @Taleswithmimi-AiStories
 @Imatales_stories
 @amydiaryaistories
@@ -22958,7 +22957,6 @@
 @EmberDramas
 @EpicDramaStudio
 @FactoryCinematic
-@ColdSurvivalMountain
 @DramaofDestiny-z9q
 @Clinteastwoodarchives
 @CowboyTaless
