@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70855
+! Total Channels: 70852
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -35565,7 +35565,6 @@
 @ziro_studio
 @rizu-g1g
 @KenseiCode
-@lofihaven-o8j
 @TheSpeciesProject
 @CroftyOfficial
 @Anamcaradivine2055
@@ -49711,7 +49710,6 @@
 @DonSopranoo
 @FrenchOutlaws
 @CelebsLegacyData1
-@TheMafiaLores
 @oddmeasure
 @ragboyfilm
 @TOWNSOK
@@ -50351,7 +50349,6 @@
 @FableMetal
 @FelixDiscovery
 @bunimediahub
-@GrimmigerVater
 @MujheganapasandhEverydaySong
 @Astronautium
 @%E7%81%B0%E7%83%AC%E5%89%A7%E5%9C%BA
