@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70872
+! Total Channels: 70866
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -3016,7 +3016,6 @@
 @chillfinancialhistorian
 @WarrenBuffettStrategy1
 @PatriotBattlefront01
-@BuffettMoneyMentality
 @boardroombillions
 @WW2Echoes09
 @WarRecalled
@@ -37614,7 +37613,6 @@
 @High_Voltage_Radio
 @InsideTheConflict-r3n
 @BuyingGuide-222
-@LostMotionArchive
 @RobortMoneyLogic
 @Forgottenamericanhomedefense
 @WildTameOfficial
@@ -45318,7 +45316,6 @@
 @noirsignalrain
 @westwardwhoatv
 @neonflow-101
-@northuncovered-l7z
 @diegrosserechnung
 @historysbigwhy
 @ramishakhtn1
@@ -53191,7 +53188,6 @@
 @HerSweetRevenge-d8x
 @SecretsoftheHeart-y9o
 @WonderDrama-x8x
-@OldDadRevengeUSA
 @Courtjudges
 @%E9%94%8B%E8%8A%92%E5%89%A7%E5%9C%BAShortTV
 @AmbientYearbook
@@ -58898,7 +58894,6 @@
 @thelastterran-c9g
 @HFYPrimeStories-h4i
 @Sci-FiHFYExtra
-@ContourBattles
 @RollTriP
 @HFYSCIFIZYKER-e2n
 @HumanityAscendant-f9p
@@ -70712,7 +70707,6 @@
 @QuestAndInsight
 @TheInspectorPlay
 @TheCarMakersTV
-@Neveradullstory
 @showmakertelenovelas
 @That-StickmanExplains
 @1stopstrategy
