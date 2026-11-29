@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70867
+! Total Channels: 70866
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -33718,7 +33718,6 @@
 @RavensRomanceLibrary
 @AlphaKingBeneaththeMoon
 @BLHoy
-@Teatrodocora%C3%A7%C3%A3o
 @SugarHeartStories
 @AlphaWerewolfStories-q2s
 @VelvetLines-z8b
