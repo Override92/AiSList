@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70860
+! Total Channels: 70859
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -49762,7 +49762,6 @@
 @%EB%83%A5%ED%88%AC%EA%B2%8C%EB%8D%94-e5x
 @VikkysASMR
 @PawMastery-i6f
-@mini-content-e4e
 @UltraMystic-e8l
 @TheSilentArchive-j1i
 @GaryMillerYT
