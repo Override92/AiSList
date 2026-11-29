@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70850
+! Total Channels: 70849
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -66971,7 +66971,6 @@
 @clay.shredder
 @PawHaven_Stories
 @chillquacky
-@catto_ai_official
 @MeowMamas8
 @Ai_CatBombastic
 @JacksonZhangai
