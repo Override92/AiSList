@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70865
+! Total Channels: 70864
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -2637,7 +2637,6 @@
 @TalesofValor-Podcast
 @geopoliticalalert
 @ThePowerLedgers
-@ConflictSignals
 @OldSchoolCanada
 @heavymachinegun-h6b
 @CGTioMusic
