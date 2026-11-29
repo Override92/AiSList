@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70866
+! Total Channels: 70865
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -41829,7 +41829,6 @@
 @CosyFrame
 @RumiHunterVlogs86
 @CloudReport-1
-@MrOwnerNYC
 @BailaTiktok68
 @FaithMadeClearDaily
 @GoFetch-v5l
