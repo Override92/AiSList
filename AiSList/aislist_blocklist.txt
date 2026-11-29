@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70858
+! Total Channels: 70856
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -50117,7 +50117,6 @@
 @AfricanTalesbysummer24
 @Afro-KoreanBillionaireRomance
 @AfroKoreanSeriesbypearls
-@African_Pulse_Studios
 @AfroStories-26
 @AFROSOULRADIOO
 @Africantalesnightf
@@ -50169,7 +50168,6 @@
 @AmishJackYoder
 @DiscoverTheStates247
 @Techbite4567
-@asifasadaf5569
 @kayyHistoryNeil
 @WW39-45
 @GrandmasOldSecret
