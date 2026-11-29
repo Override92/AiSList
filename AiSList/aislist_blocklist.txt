@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70856
+! Total Channels: 70855
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -20038,7 +20038,6 @@
 @Jimmy.the.bigfoot
 @actiongtv
 @ManpreetonMission
-@neostar99
 @manish-q2tr
 @ashu_ai_worlds
 @Jaxxor9
