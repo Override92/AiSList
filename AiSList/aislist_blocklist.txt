@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70852
+! Total Channels: 70851
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -24727,7 +24727,6 @@
 @MoneyFilesCasebook
 @InsideOfPhysics
 @storybyte20
-@agentadventuresdaily
 @Rigden2289
 @PCStories4u
 @pfyreexplainer
@@ -24738,7 +24737,6 @@
 @Junedcoolboy
 @hearttalesUsa-d9f
 @MacroMechanics-x1n
-@Ansgar_AIStockAnalyst
 @MintFeverCo
 @ToolPulseAI
 @willonhillchee4382
@@ -70868,3 +70866,4 @@
 @thankyou_guys
 @ai_generated_stories11
 @australiabuiltyt
+@biblehowtovideos
