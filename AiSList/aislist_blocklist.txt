@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70851
+! Total Channels: 70850
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -51313,7 +51313,6 @@
 @groompulse
 @SeenPup
 @The_Cozelle
-@SplaashPaws
 @MyFurryFamily-k6c
 @Eternummpet
 @MeVsTomorrow
