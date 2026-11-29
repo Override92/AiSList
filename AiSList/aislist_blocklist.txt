@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70872
+! Total Channels: 70871
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -17418,7 +17418,6 @@
 @neonsoulradio-z5u
 @NCash
 @donaldsjazzloungee
-@project_x.e.r.a
 @pr26-vf5gn
 @walterrhodesyt
 @tuxnewsbyhassan
