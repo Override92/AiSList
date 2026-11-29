@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70866
+! Total Channels: 70867
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70882,3 +70882,4 @@
 @timeslipkdrama
 @sarah_abro
 @thesinginglore
+@ster2.2-s
