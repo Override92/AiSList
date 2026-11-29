@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70863
+! Total Channels: 70862
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -53482,7 +53482,6 @@
 @DreamGhiblistudio-yt
 @JizonCabarrubias
 @OurKitchenLabU
-@meowshef
 @MrSHIVAM-l9d
 @Ghiblicook5s9
 @KrinaSiddhapura-i8o
