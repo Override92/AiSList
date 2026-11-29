@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70856
+! Total Channels: 70855
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -29126,7 +29126,6 @@
 @Morrysstories
 @NazunaStories
 @foxleystories
-@Nolvinastories
 @StoriesofHope-yt
 @ReadifyStories
 @1MinuteStories07
