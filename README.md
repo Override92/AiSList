@@ -31,15 +31,15 @@ Don't forget to set your username in the settings.
 
 | Rank | Contributor | Contributed Channels |
 |------|-------------|---------------|
-| 🥇 1 | [@Thibaultmol](https://github.com/Thibaultmol) | 16766 |
+| 🥇 1 | [@Thibaultmol](https://github.com/Thibaultmol) | 16768 |
 | 🥈 2 | [@crazypillx](https://github.com/crazypillx) | 10869 |
-| 🥉 3 | [@www2](https://github.com/www2) | 5489 |
+| 🥉 3 | [@www2](https://github.com/www2) | 5492 |
 | 4 | [@Robert Ivens](https://github.com/Robert%20Ivens) | 4914 |
 | 5 | [@magikarp](https://github.com/magikarp) | 3169 |
 | 6 | [@FedupOfAI](https://github.com/FedupOfAI) | 2318 |
-| 7 | [@dv](https://github.com/dv) | 867 |
+| 7 | [@dv](https://github.com/dv) | 869 |
 | 8 | [@BallsMcTits](https://github.com/BallsMcTits) | 567 |
-| 9 | [@Beavermafia](https://github.com/Beavermafia) | 476 |
+| 9 | [@Beavermafia](https://github.com/Beavermafia) | 477 |
 | 10 | [@tomjas1963](https://github.com/tomjas1963) | 371 |
 
 <!-- LEADERBOARD:END -->
