@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70848
+! Total Channels: 70846
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -67777,7 +67777,6 @@
 @Ai_Creator_Thamu
 @JesusKing-f3o
 @BuildOXtv
-@Nora_Works
 @FruitReborn
 @realjesusgracetv
 @ghiblifamilynostalgia
@@ -67912,7 +67911,6 @@
 @truth2chewon
 @Qyum__vlogs
 @TejShelar_Vlogs
-@Shelotte
 @MdSaif_9198
 @MetaFlect
 @mybible25
