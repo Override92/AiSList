@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70847
+! Total Channels: 70846
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -36780,7 +36780,6 @@
 @EpopikExplain
 @Trace%C3%89crite
 @HardtackAndCoffee
-@RomeSimplified
 @Yorpcat
 @MythosVeiled
 @RomeRoughly
