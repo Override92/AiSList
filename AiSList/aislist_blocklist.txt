@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70866
+! Total Channels: 70864
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -27603,7 +27603,6 @@
 @aiomoあいおも
 @musicabiblicainstrumental
 @iasked-ai1
-@ai-did-that-u8f
 @aitoolboxstudio
 @深夜の重低音jazz
 @mrskeleton-j2x
@@ -31848,7 +31847,6 @@
 @divinelightmessages-d7y
 @aakstudio
 @nzxbx
-@arthurthebrave
 @riftbornpictures
 @AI_fan_mong
 @MEDATLAS-i7y
