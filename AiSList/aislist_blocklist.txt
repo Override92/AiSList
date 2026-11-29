@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70846
+! Total Channels: 70845
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -68870,7 +68870,6 @@
 @EvanChandler-l7m
 @ShopProofGarage
 @CouplesHomestead
-@ShatteredMirrorStories
 @InANut-n6g
 @AncientSecrets-g4m
 @AutoSleuth
