@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70858
+! Total Channels: 70860
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70874,3 +70874,5 @@
 @apex_roadsim
 @predatorsandprey-n5p
 @ohtheystreamin
+@coulditworksim
+@livemoments.streamclips
