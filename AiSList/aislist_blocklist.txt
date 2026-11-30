@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70828
+! Total Channels: 70826
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -2896,7 +2896,6 @@
 @BlazeWardHFY
 @BruceLeeTheHiddenLegacy
 @bruceleetheuntoldlegacy-n9y
-@vellob
 @WW2Untold-t3e
 @WW2Insider
 @BreathofMemories-f2r
@@ -37248,7 +37247,6 @@
 @SafeMindOfficial
 @ConChaser
 @RealityGlitchENT
-@Thinkquakee
 @HenryDailyVlogs888
 @WartimeWhys
 @FairAndSquare-bc
