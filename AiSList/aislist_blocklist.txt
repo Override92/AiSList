@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70838
+! Total Channels: 70836
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -30205,7 +30205,6 @@
 @Oceanoftales247
 @NoctivelleSleepTales
 @visomitales
-@karlabustillosforever
 @VoicesoftheCovenanttales
 @folktalesbybigmummy
 @RedDeadTales2
@@ -45184,7 +45183,6 @@
 @LifePOVs
 @ckshiFinancePOV_USA
 @sultanovichh
-@povmoney11
 @ifinitypov
 @Inisidepov96
 @InvestIQ-d5b
