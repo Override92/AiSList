@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70842
+! Total Channels: 70840
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -51507,7 +51507,6 @@
 @MentalQuirks
 @mathinmotion.visual
 @the_den_diaries
-@AncestorExplains
 @pinthewhy
 @VantaNoirBoyBand-o4j
 @KPOPSpiritHunters
@@ -51522,7 +51521,6 @@
 @BohoCanvasStudioUSA
 @Your-CarForge
 @Janarift
-@Americanreaper2027
 @NAZRID-o4s
 @afcodehub
 @oRiver-Zo
