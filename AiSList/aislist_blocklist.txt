@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70789
+! Total Channels: 70788
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -15390,7 +15390,6 @@
 @DivineMythosTV
 @MonstersMysteriesUnveiled
 @LuckyGirl-r9n
-@jesusalonetv-r2c
 @snoozingthroughhistory
 @realmbattlestudio
 @luckystorieshub-o5g
@@ -15973,7 +15972,6 @@
 @cozyfolklore__u
 @aiknowsitall
 @terrasecrets26
-@aiflashversex
 @evuary
 @runvyr
 @fanpagepulsetunez-w4n
@@ -70805,3 +70803,4 @@
 @zhanmyerstv
 @editorfinnstudio
 @the.shuyeb
+@mad_jase
