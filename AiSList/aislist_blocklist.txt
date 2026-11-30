@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70790
+! Total Channels: 70789
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -62875,7 +62875,6 @@
 @woodart-z7n
 @OfficialTaleNestJr
 @Imperfect_Stories
-@Eh-Ai
 @CherryPolly93
 @Kartikoffical400
 @BertatronCat
