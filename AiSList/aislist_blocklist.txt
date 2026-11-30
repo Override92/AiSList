@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70781
+! Total Channels: 70779
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -2702,7 +2702,7 @@
 @AdsAdonis
 @NavyFirestorm
 @amazingdiscoveriesus
-@StoriesWithinUs666
+@now_i_know_2
 @mrtung2
 @HorrorStoryAI-n6z9d
 @ExtremeSurvivalStories
@@ -11131,7 +11131,6 @@
 @noumena-exe
 @MedievalLegends-g1y
 @WAFUUUU_JapaneseBeats
-@EchoesoftheLoneWarrior
 @MastersOfTheRiff
 @SoftNightWorld
 @BardicCanvas
@@ -58835,7 +58834,6 @@
 @WhylyOfficial-c5k
 @avihsa-e8z
 @SlotStudioAI
-@imrealgaming-o4d
 @FamilyLegacy-v4f
 @HFYStarChronicles-q8d
 @PixelPantheonMyths
