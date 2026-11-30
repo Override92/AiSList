@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70784
+! Total Channels: 70783
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -43341,7 +43341,6 @@
 @annie_ai_tales
 @future-lore-af
 @foooieworldkitchen
-@igorotanimation
 @axelstory0
 @thedrunkenimmortaltavern
 @ameliaveyra
