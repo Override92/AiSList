@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70804
+! Total Channels: 70803
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -30885,7 +30885,6 @@
 @VampireRomanceCrib
 @NyroFlame01
 @DukesDuchesses
-@IrisMafiaRomance
 @RealDukeStories-480
 @AlphakingClassicStorytime
 @TorisWolfFantasies
