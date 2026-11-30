@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70780
+! Total Channels: 70779
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -27594,7 +27594,6 @@
 @LofiontheRooftop
 @mayijazz
 @HighwayLane-m4l
-@drawdownfinance
 @Solvanae
 @TheWealthFilesus
 @MoviebookHQ
