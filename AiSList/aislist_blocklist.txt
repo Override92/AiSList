@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70829
+! Total Channels: 70828
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -54693,7 +54693,6 @@
 @GabrielNascimento-f6k
 @Ktloveshiggs
 @MoneyMindsetWithLuke
-@TinyTastyTales-s3
 @MightyArrowYT
 @Neural-Cinema26
 @TractorChronicles
