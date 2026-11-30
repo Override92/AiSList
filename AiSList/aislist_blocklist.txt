@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70779
+! Total Channels: 70776
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -23933,14 +23933,12 @@
 @gillexplorervlogs
 @PunjabiTimeRider
 @TimeTravelerVlogs-o3f
-@sercanwitnessinghistory
 @PastoriumX
 @ThatimeLoop
 @MayaVoyages
 @aiwithgurung
 @Historical-Time-Travel
 @ChronoLens10
-@thegyaniq
 @PixelatedPastVideos
 @TimeWalk-w1f
 @TheAIVidLab
@@ -31792,7 +31790,6 @@
 @pupkibakbak
 @zainiedits26
 @VintageTechnology-x1o
-@7th-messenger
 @PulsoSalvajeHH-e2h
 @StatisticallySpeaking-26
 @StoryMan-i6f
