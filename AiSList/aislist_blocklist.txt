@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70774
+! Total Channels: 70776
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70790,3 +70790,5 @@
 @odiahorrorstoriestoon23
 @countryaiballads
 @eriknilsen5
+@skyrevoradramas
+@redpointcrimes
