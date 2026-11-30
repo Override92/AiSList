@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70782
+! Total Channels: 70781
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -31727,7 +31727,6 @@
 @SilentRevengeTales-d7i
 @rRevengeTales99
 @ColdWarTales2
-@CoreRevengeTales
 @SoftPanelTales
 @arsRevengetales
 @CadenceTales
