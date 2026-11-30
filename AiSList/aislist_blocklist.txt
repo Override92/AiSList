@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70776
+! Total Channels: 70772
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -22479,7 +22479,6 @@
 @AIBurgersz
 @BeautyofAi-4
 @HappyCooksStudio
-@AiBurger5
 @im_braja
 @sonicbloomhq
 @thestrategyarchives-1
@@ -28946,7 +28945,6 @@
 @PiecesStoriesLove
 @Phoenixstories3
 @PhantomSyndicateStories
-@PinnacleStories-k4z
 @QuantumPrincessStories
 @SilverLionStories
 @SilkandHeartsStories
@@ -31939,7 +31937,6 @@
 @TheSilentDadc
 @QuyenLe-xi5de
 @SarahRetires
-@DNARevelations68
 @dungeonsandriffs
 @Forever-Engine
 @FadeToLegends
@@ -50383,7 +50380,6 @@
 @BotsVsRetro
 @RetroFuture_Lab
 @YarMalikVibe
-@DanielHartCanada
 @MindSeedStories-m3k1q
 @Beercapstory
 @aijpradio
