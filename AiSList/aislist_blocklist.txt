@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70790
+! Total Channels: 70789
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -43603,7 +43603,6 @@
 @HfyUnknownHumanUniverse
 @szeptucha.official
 @vincentpham5920
-@VALHALLA_RITUALS
 @ASMRiverse-e1l
 @EchoesoftheWest369
 @SoulJazzSongs
