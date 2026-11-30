@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70804
+! Total Channels: 70802
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -57258,7 +57258,6 @@
 @Ghiblismiles
 @TheAIChef-w6n
 @RajaVerseAI42
-@cruisingKorea-m5o
 @AIChefDiaries-n4f
 @TheGhibliStove
 @nawafwaqas6462
@@ -57295,7 +57294,6 @@
 @RobotoonMoon
 @Ganu.mo.volgs.18
 @Ghibliaivideo-o
-@minicookingai02
 @AIStoryWorldKids
 @KasumbalCreativeAnimation
 @ChronolaxAIFilms
@@ -57488,7 +57486,7 @@
 @SatisfyingWorldAI14
 @TheCatPlot
 @AITinyKitchenShorts
-@AichefJiya
+@fun_toonworld_p
 @Happykidsstories_hub
 @cortoon63-g8i
 @jaffarmanzoor10
