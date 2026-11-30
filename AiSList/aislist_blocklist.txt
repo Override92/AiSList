@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70830
+! Total Channels: 70829
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -54208,7 +54208,6 @@
 @StevenTalleyYT
 @TimeMachineAiVideos
 @Diane-Hollis
-@cantinaai120
 @DianeWhitaker10
 @Islamicshorts66-i5
 @SteelStories-u4o
