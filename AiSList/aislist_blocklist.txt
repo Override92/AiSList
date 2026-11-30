@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70792
+! Total Channels: 70790
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -28299,7 +28299,6 @@
 @ONEVERSE_TODAY
 @PeaceandPromise
 @DIVINEINHERITANCES
-@biblelight4life
 @BooksandLiteratureChannel
 @TheVoiceofJesus123
 @FaithRidgeYT
@@ -38831,7 +38830,6 @@
 @financeunpackedyt
 @BusinessUncovered_HQ
 @BuiltOnWhat
-@SlowMoneyStories_1
 @Sharing2D
 @UntoldHistory-x3g
 @TheworldTimeXHistoryHub
