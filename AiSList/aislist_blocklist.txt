@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70777
+! Total Channels: 70778
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70793,3 +70793,4 @@
 @the.shuyeb
 @mad_jase
 @ordelle
+@魔燃漫剧社
