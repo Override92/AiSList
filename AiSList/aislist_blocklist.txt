@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70777
+! Total Channels: 70776
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -64666,7 +64666,6 @@
 @WhatIfVault-y9u
 @Lakhvendra_singh_1
 @aiKhaana-24
-@SonaToonKitchen6370
 @ajstudio-f5q
 @JESUS-MIN
 @TheKnightsShield-w8n
