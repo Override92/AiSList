@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70778
+! Total Channels: 70779
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70794,3 +70794,4 @@
 @ordelle
 @魔燃漫剧社
 @theknifewhispererswe
+@plotharbor-s4z
