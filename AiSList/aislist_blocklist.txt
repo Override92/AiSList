@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70786
+! Total Channels: 70784
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -59555,7 +59555,6 @@
 @Aminashahzadi_ai
 @AIHOUSEMADE-g6e
 @YasinAIStudio.f4
-@AIViralZoneHQ
 @WoodCarving-y5q99
 @CHANTHORN-007
 @HamnaTales17
@@ -59569,7 +59568,6 @@
 @oddonestudio
 @MotherofThreekids-p7u
 @K-popvsDemons
-@ShortClipsMovie-k4o
 @%E9%9D%92%E7%93%B7AI%E5%8A%87%E5%A0%B4
 @infestomania
 @luckyIdahosa-b5v
