@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70788
+! Total Channels: 70782
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -1509,7 +1509,6 @@
 @AmericanFrontierChannel
 @ANZAC_War_Tales
 @soupenterprises2025
-@AustraliasHiddenWar
 @SecretsofWWII
 @VWTales
 @ForgottenBattleNotes
@@ -21464,7 +21463,6 @@
 @loopersday
 @Dunvaris
 @PoPoSweetDrama
-@TheUntoldJimiHendrixStories
 @demonhuntersAI
 @KarmaDramaStories-j8n
 @KarmaNeverForgets-p1y
@@ -27133,7 +27131,6 @@
 @sirjacques_magno
 @RetailDecay
 @Mcgeezachs
-@MarkedMysteries
 @D-yama28
 @ambientwizards
 @ShadowCastle789
@@ -39877,7 +39874,6 @@
 @OtakuBobLab
 @CrimsonKissStudios
 @TimelapseOdysseyChannel
-@cyber_titan84
 @MonoGrafix
 @roarchive
 @AikoRyve
@@ -46102,7 +46098,6 @@
 @HFY-Sageofstars
 @SilentStarsHFY
 @HFYAnthroFlex
-@GalacticFrontera
 @HFYgalaxy1
 @HFYSciFiStories-m9p
 @HFYNightHunter
@@ -69776,7 +69771,6 @@
 @bemtv-p3j
 @themidnightjazzco
 @aclightsmusic
-@wtfflix_gta
 @chubbysnowbird
 @just.shweta19
 @colorstick1
