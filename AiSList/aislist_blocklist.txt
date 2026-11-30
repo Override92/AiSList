@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70810
+! Total Channels: 70808
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -12991,7 +12991,6 @@
 @aannstarr
 @HimanshuPrajapati-q4i
 @Vanlalpeka-oi1ll
-@Yo-YoIshanMusic
 @ByzantineExcubitors
 @atulaisong
 @germanautor
@@ -20743,7 +20742,6 @@
 @ImaginaTixAI
 @michael_jolls
 @YumPawStudio
-@historytisory
 @AfricanStoriesbyRuth
 @DeepPrimate
 @PrehistoricCole
