@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70786
+! Total Channels: 70785
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -13220,7 +13220,6 @@
 @Timexyfolktale
 @Preshytoons
 @SandraAfricanTalesandFolks
-@BlissFolktales
 @TheMercyGriot
 @collab-e7l
 @PoisonIvy-s4c
