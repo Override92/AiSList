@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70794
+! Total Channels: 70792
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -58319,7 +58319,6 @@
 @WatchTheWhyShow
 @PlAInSight-10
 @TheOtakuAI
-@WhatIfHappens-if
 @PawZingoAI
 @StatueSurpriseHub
 @NotMadeOfMoney
@@ -58330,7 +58329,6 @@
 @Backspace_off
 @Sweetcornshuffleplay
 @MonkeyAI_LifestyleYT
-@K_POPmusic666
 @careerstanding
 @HistoryReExplainedHQ
 @WildAboveAI
