@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70793
+! Total Channels: 70792
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -16258,7 +16258,7 @@
 @SoraDoorbellFootageReal
 @DoorbellShortz
 @Trueguts-r6w
-@PinkysTinyKitchen
+@thecocoexplores
 @BeyondReality2.0-VR
 @anicent_history
 @PastGone_Wild
@@ -23225,7 +23225,6 @@
 @thehappeninghistory
 @TheHumanShift
 @DeepHorizonSounds
-@Yoogi-History
 @Deep_Horizon-z3n
 @The-Hidden-History-Project
 @History_Facts_Unplugged
