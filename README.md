@@ -31,7 +31,7 @@ Don't forget to set your username in the settings.
 
 | Rank | Contributor | Contributed Channels |
 |------|-------------|---------------|
-| 🥇 1 | [@Thibaultmol](https://github.com/Thibaultmol) | 16768 |
+| 🥇 1 | [@Thibaultmol](https://github.com/Thibaultmol) | 16775 |
 | 🥈 2 | [@crazypillx](https://github.com/crazypillx) | 10869 |
 | 🥉 3 | [@www2](https://github.com/www2) | 5492 |
 | 4 | [@Robert Ivens](https://github.com/Robert%20Ivens) | 4914 |
