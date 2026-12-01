@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70800
+! Total Channels: 70801
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70816,3 +70816,4 @@
 @mr-trucker-vp
 @arthuredwardshow
 @knightgoo_1
+@tingledoze
