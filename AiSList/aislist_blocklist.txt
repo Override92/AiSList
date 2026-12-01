@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70798
+! Total Channels: 70797
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -24034,7 +24034,6 @@
 @MarvelMashupAI
 @MYAISTORYFOREVERYONE
 @PandasagaAI
-@AiMarvelCartoon
 @MARVELMASALAai
 @Aimarvelanimations
 @Aipuppystory-t8v
