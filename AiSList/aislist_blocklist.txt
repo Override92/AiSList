@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70809
+! Total Channels: 70807
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -5523,7 +5523,6 @@
 @onelastthingl0
 @jonexplainsfinance
 @orcbondsaga
-@ghiblistory0
 @podziemnalojalnosc
 @czarnalojalnosc
 @wieczorneopowiesci
@@ -11512,7 +11511,6 @@
 @allaboutbikes1
 @comedyradio69
 @WallsofWar01
-@guitarmeter
 @beyondexplorer-s3r8y
 @LifeHub-z2h
 @trucksunitedyt
