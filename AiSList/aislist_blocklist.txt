@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70796
+! Total Channels: 70797
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70812,3 +70812,4 @@
 @coststory
 @astrastrading
 @oddtown_1
+@wuixuo
