@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70806
+! Total Channels: 70804
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -9524,7 +9524,6 @@
 @sovibes_glitch_memes
 @DontGrowThisAi
 @ReenuSahu-wx3ho
-@slai_darktrail
 @raydoesai
 @BrrRotAmazeOfficial
 @iShowDiscoveries
@@ -63998,7 +63997,6 @@
 @meetquill_3d
 @midnightphysics_1
 @mii-land
-@tsukutte-rekishi
 @浮生岁月音乐
 @gta-vi-o3
 @theplotrecaps
