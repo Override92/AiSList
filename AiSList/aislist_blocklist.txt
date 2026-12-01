@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70798
+! Total Channels: 70800
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70814,3 +70814,5 @@
 @gtatipsandtricks01
 @queenwanders
 @wortgoldofficial
+@pickpopofficial_001
+@wikiwakaa
