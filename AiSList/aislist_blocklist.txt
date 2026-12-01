@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70805
+! Total Channels: 70804
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -58856,7 +58856,6 @@
 @FilmVerse-l2y
 @leyendasdelimperio-d8e
 @steelblueprint-p7s
-@sleepyhistorianafterdark
 @reviews_by_bilal
 @TheMindCracker-n1w
 @bothsidesofvietnam
