@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70805
+! Total Channels: 70795
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -5300,7 +5300,6 @@
 @TheFeynmanEquation
 @FeynmanExplainsPhysics-w5o
 @PlumbingTheCosmos-r8k
-@TheHustlePhilosophy
 @Podziemnalojalność
 @Czarnalojalność
 @WieczorneOpowieści
@@ -17869,7 +17868,6 @@
 @AIMelodies-f8e
 @divisiveechoes
 @SymphonicPowerMetAI
-@FutureForgeSciFi
 @20CentLab
 @MorphitectAI
 @ASMRVehicleRestorationHub
@@ -21626,7 +21624,6 @@
 @FilipinoStoriesUnveiled
 @Povpoint-b6v
 @HyperRealPOV
-@pov_archive_project
 @Harami_Bilota_Show
 @Histoairy
 @blackEagle_Gaming47
@@ -27160,7 +27157,6 @@
 @TheTechMartus
 @TechLifeProYT
 @ProfessorLionOfficial
-@LegoRecords-q5p7s
 @RedaktorOrangutan
 @BraincellArchives
 @ThinkingWest
@@ -36537,7 +36533,6 @@
 @MentocoreHQ
 @FELLLIKEVILLAGE
 @AromaGhibli-life
-@GhibliDreamTales-v6n
 @footnoteshowcom
 @forgestoriesofficial
 @VillageDreams-a2z
@@ -52644,7 +52639,6 @@
 @USInfographics
 @Infographicus
 @TheDataRace-h1g
-@Factora.Visuals
 @talesbyjaylasmum
 @sweetkissdrama-q6r
 @JardinFi
@@ -52701,7 +52695,6 @@
 @Top_Animalss
 @TasleemTvinfo
 @AIcartoonblog12
-@GroundAnimal
 @saritachauhanshreeaschauhanshr
 @TheCosmosVault77
 @medomedo-bk7he
@@ -55029,7 +55022,6 @@
 @C%C3%A2uChuy%E1%BB%87nV%C3%ACSao
 @TinyKitchenTales3
 @MentorDecodedWar
-@AfriEchoes-k8n
 @VanLifeExplainedYT
 @thecozy_escape
 @MayaStoryUT
@@ -68235,7 +68227,6 @@
 @YourYouniverse
 @StoryLensChronicles
 @TALEONYT
-@CowboyRedwood
 @MysteryOrigins99
 @H2.DESIGNS
 @AI_Reimagined94
@@ -68694,7 +68685,6 @@
 @BackstagenBeyond
 @imGabbi
 @ClickFrancais-i5e
-@SecretosdeAyer
 @NewYorkHometowns
 @PRIMEX4567
 @BruceLeeClash
