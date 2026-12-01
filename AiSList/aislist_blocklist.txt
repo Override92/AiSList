@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70797
+! Total Channels: 70796
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -64783,7 +64783,6 @@
 @TimelapseAcademyAIZone
 @ChefAIkitchen
 @BibleCinemaWorld
-@BibleMomentsAis
 @Talesbyenoliafrican
 @lily_ai_girl
 @AIStoriesOfficial-yt5
