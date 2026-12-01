@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70790
+! Total Channels: 70789
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -67994,7 +67994,6 @@
 @miniaturekitchen009
 @Only.Omen.Protocol
 @GhibliiLife
-@Desighiblifood
 @RURU-w1x
 @life-b8s
 @TechnoAnanyaVlogs
