@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70784
+! Total Channels: 70786
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70800,3 +70800,5 @@
 @PetersonYouTube-y3z
 @streamermomentsdaily-n4x
 @ghiblilife-v3v
+@emirburul
+@africantales-p6c
