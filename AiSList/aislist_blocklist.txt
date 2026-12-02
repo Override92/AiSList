@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70739
+! Total Channels: 70740
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70755,3 +70755,4 @@
 @jhou1204
 @sapaiplikgame
 @ai_goodfilm
+@mijikana.fushigi
