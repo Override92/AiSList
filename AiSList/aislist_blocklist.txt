@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70741
+! Total Channels: 70738
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -10436,7 +10436,6 @@
 @afrokoreanromancestoriess
 @CrimsonSeoulStories-o7l
 @SamsDiaries-AK
-@Naomiloveromance
 @Korean-Mafiaworld
 @Afrokchron
 @AfriSeoulCupid
@@ -13576,7 +13575,6 @@
 @owumistories
 @XavieraSmartStudio
 @AfricanFolktalesByMidi
-@TheSleepyGriot
 @gallowscreek
 @ticemusic484
 @inintrospection
@@ -17974,7 +17972,6 @@
 @TheBoneMaestroUniverse
 @infinitybeats-f5l
 @NextGenFootballq
-@IRestor
 @AtlasVeilStudio
 @RediscoveredAncient
 @NavalBlitz
