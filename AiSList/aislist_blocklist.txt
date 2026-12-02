@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70795
+! Total Channels: 70794
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -67957,7 +67957,6 @@
 @CatCineStories
 @Laobo-e5c
 @KidsFunnyZone-c6l
-@MINIMAKKAHWORLD
 @sajidWorldlitereview
 @peludosFant%C3%A1sticosIA
 @sigma.records.17
