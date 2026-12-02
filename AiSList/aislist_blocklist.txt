@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70739
+! Total Channels: 70738
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -27317,7 +27317,6 @@
 @AIVELOCITY-73K
 @DilKiKahaniTV-v2k
 @FlippoExplains
-@CosmicSketch-c1i
 @AliAIStudio-l6t
 @HasoAl-c2p
 @footballfordummmies
