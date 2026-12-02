@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70753
+! Total Channels: 70752
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -3641,7 +3641,6 @@
 @zerotool2077
 @PenroseMindCosmos
 @eltiemponoesperayt
-@CaminoalÉxitoSantandreu-z1d
 @ArchivoNocturnoMX
 @LaFrecuenciaSagrada
 @ComprenderlafísicaconFeynman
