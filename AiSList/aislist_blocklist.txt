@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70714
+! Total Channels: 70713
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -20211,7 +20211,6 @@
 @astoven65
 @afterschoolgirlsband
 @vaelerka
-@wildpasthq
 @capitalize.oficial
 @DiscoverywithAmbrose
 @AuraiOfficial
