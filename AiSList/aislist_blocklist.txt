@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70738
+! Total Channels: 70737
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -34556,7 +34556,6 @@
 @fantasy_chapel
 @blocfiles
 @bibledocumentarytv
-@stickmanworldnest
 @tom2_live
 @easy_pace
 @yourstorywins
