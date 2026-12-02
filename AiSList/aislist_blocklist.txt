@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70739
+! Total Channels: 70738
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -26164,7 +26164,6 @@
 @AI_ME_MORE
 @gorilla_vlogs_ai
 @AMQAiFusionLegend-P1
-@maigenerator
 @AICatDaily-d8v
 @Pankajtech2550
 @ANAS-d9w6h
