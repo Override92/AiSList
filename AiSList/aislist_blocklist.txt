@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70750
+! Total Channels: 70748
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -13291,7 +13291,6 @@
 @buikechronicles
 @beasfolktale02
 @storytimewitheboseta
-@DeeperAfricanTales
 @afrotale360
 @Talesofdecades1
 @UncleInans
@@ -20824,7 +20823,6 @@
 @sorryaalex
 @justpaintthefacts
 @familydramaonrecord
-@napkin-markets
 @revengstories24
 @africanmythicmovies
 @masibellaafricanfolktales
