@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70794
+! Total Channels: 70793
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -68474,7 +68474,6 @@
 @Gizmo_1st
 @DeepDynasties
 @archiveofprince3032
-@OfficialProfessorOwl
 @AntesdeNosotros45
 @DadReflections
 @OrbitChronicle
