@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70770
+! Total Channels: 70767
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -5139,7 +5139,6 @@
 @BandarApnaDost
 @OJeitoFeynmandePensar
 @coraapod
-@EchoingHeartTalesLab
 @TheStruggleTales
 @PeriodStoriesYT
 @DeedStories
@@ -31184,7 +31183,6 @@
 @hfyhavocextra
 @NewChroniclesHFY
 @CaptainBlack-HFY
-@VortexaHFY
 @TheMadHoundsHFY
 @TerranDominionHFY
 @TerranDoctrineHFY-s7z
@@ -31197,7 +31195,6 @@
 @HFYXaltherra
 @GlitchUsHFY
 @AstralVanguardHFY
-@MechStormHFY
 @MendSolHFY
 @AnubisEdictHFY
 @PulsarParadoxHFY
