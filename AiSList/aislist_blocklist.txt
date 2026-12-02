@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70790
+! Total Channels: 70788
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -2279,7 +2279,6 @@
 @misoandmom
 @meowmoments-x7q
 @meowuniverse99
-@magiccats11
 @prehistoriccreatures9
 @myaitalkingcats
 @gameclub-i6x
@@ -30342,7 +30341,6 @@
 @LavitaTales
 @AfroKoreanTales26
 @TimelessTalesStudioYT
-@Dukeroyaltales-f6c
 @AfroKlovetales
 @AfricanFolktalesbyNala
 @TalesDominion2
