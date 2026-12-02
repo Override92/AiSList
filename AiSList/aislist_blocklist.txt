@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70751
+! Total Channels: 70750
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -4789,7 +4789,6 @@
 @BrusliLee-z3x
 @LearnWithFeynman
 @PhysicsbyFeynman-j7c
-@The_Feynman_Way
 @FeynmanLegacy
 @DeepPhysicsYT
 @physicunfolded01
