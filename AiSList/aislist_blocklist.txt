@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70724
+! Total Channels: 70723
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -12506,7 +12506,6 @@
 @MidnightRapFM
 @SELINAS-OFFICIAL
 @PrimeBeatRhythm
-@reddyhistorypov
 @TechReviewBD
 @BillionsRec
 @AiGuruMusic
