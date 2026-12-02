@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70781
+! Total Channels: 70778
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -3992,7 +3992,6 @@
 @Asia-Tech-Marco
 @TINYKINGDOMADVENTURES
 @Smacznie_Prosto
-@SPARCCast
 @AimusicMT-w6o
 @Bazooka46
 @inferenc_es
@@ -4084,7 +4083,6 @@
 @GeorgiaWiseAdvice
 @WWII-Unseen-Stories
 @LoveBeyondThePorch
-@TheHiddenBobDylanStories
 @WisdomThroughTime99
 @stoicthinkers1
 @The.World.Revolution
@@ -55705,7 +55703,6 @@
 @BailaEdition
 @stickexplaines247
 @WhyThough-og
-@PrimalParadigm
 @TheCuriousAncestors
 @HumankindUnearthed
 @ZiroHistory
