@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70715
+! Total Channels: 70712
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -17482,7 +17482,6 @@
 @favouritestories001
 @QueenTales-s8o
 @Folktalesbykachi
-@TalesbyFavour7
 @NmasInnerVoice006
 @IfunanyaCinema
 @StoriesByMakky
@@ -25174,7 +25173,6 @@
 @AhmedKhaliq-i4b
 @lowkeynpcexplainsYT
 @TheReckoningVault-n6m
-@TheInnerBattle-u8c
 @InsideEveryRank
 @TheHumanLoop-EN
 @TaleTalk_EN
@@ -43964,7 +43962,6 @@
 @YTChampionshipWrestling
 @WiderDocs
 @JanviKapoor-z8l
-@ACorruptedSave
 @baxtergarrison8718
 @MoneyCipher-t2z
 @Arden-k8g
