@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70782
+! Total Channels: 70781
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -53235,7 +53235,6 @@
 @Toon_taste
 @Uniquefilmstudio
 @AfroloveShorts
-@oo.studio.youtube
 @MiniFoodLab-c8k
 @LakasngPagbangon
 @appwright-ai
