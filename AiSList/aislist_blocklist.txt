@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70752
+! Total Channels: 70751
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -4034,7 +4034,6 @@
 @oracioninspirada
 @ensenanzasbiblicasprofundas
 @caminodeoracion-v1l
-@caminoalexitosantandreu-z1d
 @comprenderlafisicaconfeynman
 @elpreciodelatraicion-n1i
 @bovedahistoriasdelasabuelas
