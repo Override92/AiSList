@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70733
+! Total Channels: 70732
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -47812,7 +47812,6 @@
 @Mr.AlmostReady
 @SurvivalLab-b6
 @Mindbean-p3k
-@UnthinkableLab
 @Bennreveals
 @unknownexplainer-r9z
 @stickman.explainerr
