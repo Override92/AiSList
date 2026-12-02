@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70752
+! Total Channels: 70751
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -39695,7 +39695,6 @@
 @LawStudentExplainsMoney
 @OrcForgedRomance
 @ScreenCultureYT
-@ThelastWitness-q4i
 @costconfidential_tv
 @RustFarmEchoes
 @raremindstv-h3p
