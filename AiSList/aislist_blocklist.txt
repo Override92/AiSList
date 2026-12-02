@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70757
+! Total Channels: 70756
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -45319,7 +45319,6 @@
 @SamanShah-b9w
 @DiscoverywithHannah
 @AmbroseFaithYT
-@RyanLauDiscovery
 @hafeezvlogs-m2i
 @lostarchivesfilms
 @MYSTICSTORYVERSE-h2t
