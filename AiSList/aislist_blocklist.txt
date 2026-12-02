@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70730
+! Total Channels: 70731
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70746,3 +70746,4 @@
 @priojitsartok
 @rodjoemmusic
 @emojisleague
+@zoryavoda
