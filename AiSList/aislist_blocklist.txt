@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70714
+! Total Channels: 70713
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -12623,7 +12623,6 @@
 @K-Manga_Universe
 @WeebZoneCentral
 @Mar-v4o8k
-@happyking143e
 @echotalesai-y1c
 @aidadi-4
 @RestrictedGround
