@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70786
+! Total Channels: 70784
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -49085,7 +49085,6 @@
 @FunkAroundGuy
 @Activate_AI
 @%E3%81%B5%E3%82%8B%E3%81%B5%E3%82%8B
-@AI_BEATS_v1
 @wrenmoorcottage
 @TheLateBuild
 @kuronori28
@@ -59611,7 +59610,6 @@
 @stay-alivestories
 @maxresiste
 @mightyarsenal4
-@susurrodelbambu
 @ماذا_لو-577
 @memorialhistoire
 @theastralproductions
