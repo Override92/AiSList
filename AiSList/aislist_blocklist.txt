@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70659
+! Total Channels: 70661
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70675,3 +70675,5 @@
 @jazzcornerlounge
 @sticknovafacts
 @codebooktv
+@sikarix1m
+@tricia-worldai
