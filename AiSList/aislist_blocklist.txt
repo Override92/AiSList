@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70700
+! Total Channels: 70701
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70716,3 +70716,4 @@
 @socho_dilse
 @survivalnote89
 @mylesxietybliss
+@sheruempire1050
