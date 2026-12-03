@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70779
+! Total Channels: 70777
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -63848,7 +63848,6 @@
 @Maestro_Ai2
 @lovesong1950s
 @TheJukeboxDreamers
-@AI-DanceStar
 @LUANVOMUSIC
 @mjcatverse
 @BananaMathShow
@@ -64068,7 +64067,6 @@
 @sora2funnymoments
 @7tmaxbhai336
 @ppleonline-ai
-@OmsanatanAI
 @ImmaculateAI
 @STBimla
 @ajanish1106
