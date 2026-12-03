@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70668
+! Total Channels: 70667
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -27338,7 +27338,6 @@
 @BedtimeLorekeeper
 @LayersOfHistoryChannel
 @StillScienceLab
-@LittleVastScience
 @VintageTimelineUSA
 @CrownIntel-m6h
 @TheRoyalVault-o8j
