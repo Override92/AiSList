@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70709
+! Total Channels: 70711
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70725,3 +70725,5 @@
 @eyesofkemet
 @gtasaworldyt
 @josesurvival
+@mellomoo-nursery
+@lagoscinema-z2t
