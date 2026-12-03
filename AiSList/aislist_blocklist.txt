@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70766
+! Total Channels: 70765
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -14993,7 +14993,6 @@
 @100daysoftransformation
 @mrkrishnamorereacts
 @셀픽랩-z4i
-@moviedramaexplanation
 @novastorydrama
 @sroopsexplicadora
 @TheOpenLedger-d5h
