@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70680
+! Total Channels: 70679
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -4603,7 +4603,6 @@
 @TwistedRSXStories
 @RevengeSeat
 @GiselleStories-p9t
-@RevengeManganUS
 @SilentRevenge-o6k
 @PieRevenge-s3f
 @CheaterRevengeStories
