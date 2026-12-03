@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70661
+! Total Channels: 70671
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70677,3 +70677,13 @@
 @sikarix1m
 @tricia-worldai
 @kavishkaushaly
+@pure_hardstyle_ai
+@AI_RecordsStudio
+@Aimusicfs
+@HungLinAIHardstyleLab
+@GogerrMusic
+@katron-v8e
+@DergelbeM%C3%BCtzenmann
+@TINYTROUBLE-e8z
+@DJKryz%C3%B8
+@CapitolSignal01
