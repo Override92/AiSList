@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70764
+! Total Channels: 70766
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70780,3 +70780,5 @@
 @happiness444tv
 @scrappyvibes
 @afterthelaughtrackyt
+@littlehopp312
+@abcdrhyme-s7g
