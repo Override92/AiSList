@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70660
+! Total Channels: 70659
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -23531,7 +23531,6 @@
 @myanimeestudio
 @LuckArs
 @AIWithTechZnap
-@animeopenings_ai
 @Epic-Anime-AI
 @reallifeanime-z7t
 @RealMorph_Ai
