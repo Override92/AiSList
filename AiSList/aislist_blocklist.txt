@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70749
+! Total Channels: 70747
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -48689,7 +48689,6 @@
 @TruckInsightSI
 @HistoiredelaFrance-e8q
 @SupposeTales
-@pineandacoustic
 @DEADHEXYMUSIC
 @SoulriseAfrobeat
 @NottX972
@@ -59569,7 +59568,6 @@
 @efrem_teklu
 @drakkensaex
 @cellblockhistory-n9q
-@ayeshacozynest88
 @realstory-c2b
 @deeptechnovibe
 @storyverseadesanmi
