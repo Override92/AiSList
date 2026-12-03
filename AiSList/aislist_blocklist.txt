@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70660
+! Total Channels: 70659
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -47047,7 +47047,6 @@
 @LucasGraysons
 @FugueMusic
 @DarkBlueRain-y7h
-@TimberWorkshop-p6h
 @Eldrunamusic
 @RenzoBellano
 @vanDutchNL
