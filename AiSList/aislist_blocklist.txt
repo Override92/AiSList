@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70668
+! Total Channels: 70667
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -20838,7 +20838,6 @@
 @vintagejazzradio24
 @secretosdelariquezadelabiblia
 @hoafunstories
-@workplacerevenge132
 @learnhafizmuhammadwaseem
 @주식-경제tv
 @hollywoodgossip578
