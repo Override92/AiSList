@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70783
+! Total Channels: 70782
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -60430,7 +60430,6 @@
 @TinyChefAI-c7o
 @WonderVerseAI01
 @omyung.desain
-@KidsFunAI_1
 @kidscartoonanimationofficial97
 @Aifruitcartoon07
 @BeforeTheSkylineHQ
