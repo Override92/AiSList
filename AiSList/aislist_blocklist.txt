@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70784
+! Total Channels: 70783
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -63261,7 +63261,6 @@
 @Crownrecapsofficials
 @SophiaStoryLab
 @WatchTheStories2.0
-@savezackjoecancer-i1q
 @Paintoont
 @humanconditions333
 @Ryomen-gamer-j9b
