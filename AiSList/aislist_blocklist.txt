@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70696
+! Total Channels: 70695
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -31395,7 +31395,6 @@
 @Igor_DaPinow
 @iSleepLoFi
 @ItWasAI
-@JS-NovaDrama
 @Kaye.creates
 @Matio_tv
 @mindovermen-usa
