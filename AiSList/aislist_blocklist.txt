@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70681
+! Total Channels: 70683
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70697,3 +70697,5 @@
 @tigrerugientedrama
 @borderloom67
 @ledgerbornofficial
+@pwtvwild
+@canadascorecard
