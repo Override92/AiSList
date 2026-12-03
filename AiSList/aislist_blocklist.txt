@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70684
+! Total Channels: 70683
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -58415,7 +58415,6 @@
 @DeadVaultYT
 @vandaoaudio
 @ElMecanismoYT
-@CrazeCeleb-k1m
 @Anitha-g7r5j
 @LewisPearson-m9x
 @HistoryRest-v5v
