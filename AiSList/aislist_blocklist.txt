@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70703
+! Total Channels: 70695
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -3122,7 +3122,6 @@
 @Glum_Aleks
 @EchoesOfVelandria
 @Hassistah
-@CurrencyArchives-AG
 @CuerpoenArmonía-q8p
 @Dr.JavierSerrano
 @VerdadesSilenciosas-q1o
@@ -37370,7 +37369,6 @@
 @midnightslumberclub
 @SiliconTec
 @CelestiumRealm
-@HopeAscendantt
 @Techloop-x
 @ThronesOfDoom
 @10Hypes
@@ -53148,7 +53146,6 @@
 @AIKitchen555
 @YXnovel-no4ej
 @tryai2026
-@TheGoodFather.us22
 @GHIBLIBANGLACARTOON
 @StuffAISays
 @VeltrixoAutoVerse
@@ -53498,7 +53495,6 @@
 @VillageAnime_ASMR
 @mild.spices
 @PalaceStarCrossed
-@kgk-y5g
 @GhibliLife3
 @AiVideo3DAnimate
 @isthiyakkhan9392
@@ -53745,12 +53741,10 @@
 @Faizankids-12f
 @MikeTurnerCarSecrets
 @AiQuickByte-b9u
-@BehindAmericanPrices
 @tinywonderworldindia
 @PoorMansHomeFortification
 @Verasmagictv
 @BattlefieldTales-s5o
-@SyntheticDreams-s2y
 @TsukamotoLedger
 @Aidramaislandlife
 @QuietAssetsUS
@@ -54887,7 +54881,6 @@
 @FactZone2006-cj
 @PastTheTales
 @nicodadev1
-@RuinedAmerica
 @Kev.devsss
 @WhenAmericaMadeEverything
 @Spreading_gyan_extra_555
@@ -69380,7 +69373,6 @@
 @realyoyoshii
 @corehighlightzdaily
 @masticommdy
-@builttofallvfx
 @geokoreastudio
 @vijaygaming1811
 @enter-tainmentai
