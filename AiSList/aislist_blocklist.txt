@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70713
+! Total Channels: 70712
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -25319,7 +25319,6 @@
 @amykitchen4
 @wildversesai
 @oneworldaffairs
-@the49thparallel-yt
 @nebulonyoutube
 @ellelorx
 @rapzonereborn
