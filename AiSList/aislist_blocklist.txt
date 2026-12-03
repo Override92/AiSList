@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70681
+! Total Channels: 70690
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70697,3 +70697,12 @@
 @DocketLens-x4x
 @JusticeDiaries-e9k
 @BodycamRecord-j7b
+@POVWealth-w8k
+@PReckoning-h2q
+@JUDGEMODE-g3k
+@SpanishSmallPrint
+@COURTROOMINTELLIGENCE1-t7w
+@YashodhaNagaraju-g5r
+@NoraBrooks-j4n
+@Verdict-p2r
+@JusticeBriefFiles-jbf
