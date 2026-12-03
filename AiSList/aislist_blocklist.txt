@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70684
+! Total Channels: 70683
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -3677,7 +3677,6 @@
 @dr.javiermartinez-b3w
 @draemiliasuarez
 @lagrimasdehierro
-@psicologia.oculta1
 @mexiconipon
 @masalladelashistoriasbibli-o7r
 @Loomee0
