@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70711
+! Total Channels: 70709
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -30198,7 +30198,6 @@
 @Haunted-Folktales
 @AfroKoreanSyndikatales
 @TalesfromtheFrontier40
-@AfricanfolktalesPrincess-v1g
 @DarkAfrican_Tales
 @FolktalesAyra
 @WhisperingTalesNg
@@ -51976,7 +51975,6 @@
 @Titan4HFY
 @TheSecretLT
 @iron7_official
-@silentwealthmud
 @BeastLegendHFY
 @UnknownCouncilHFY
 @TheReBelHFY
