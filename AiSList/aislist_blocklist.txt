@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70687
+! Total Channels: 70686
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -39136,10 +39136,8 @@
 @Eastern-Historian-Jason
 @HumanDocumented
 @TerribleTimelines
-@PrimitiveX-cr7
 @ThePowerLedger-n3d
 @POVMoneyLabofficial
-@PrehistoricWorld-9
 @IronCataclysm-v2r
 @WealthLifePOVUS
 @SoldiersJourneyHome
@@ -70703,3 +70701,4 @@
 @lastverse-veo
 @moorlumemusic
 @kovarbx-20k
+@vantabluestory
