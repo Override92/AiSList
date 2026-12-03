@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70686
+! Total Channels: 70685
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -58179,7 +58179,6 @@
 @cheapupgradeguy
 @zaynxshort
 @hollowcreekpreacher
-@vantabluehistoria
 @badscenario26
 @hadronscope
 @prof.nikanor
