@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70685
+! Total Channels: 70684
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -16428,7 +16428,6 @@
 @todschool
 @WW2ForbiddenHistory
 @TalentNova-m4o
-@NeuralDerpMemes
 @WindWhisper-l2g
 @moonlightdrama1222
 @桃氣小甜劇
@@ -58666,7 +58665,7 @@
 @reviews_by_bilal
 @TheMindCracker-n1w
 @bothsidesofvietnam
-@albiflorida
+@moonboundtalesabd
 @the-official-lrl
 @breedrama
 @mountainmanromance-mmr
