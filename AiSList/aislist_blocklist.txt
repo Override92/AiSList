@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70671
+! Total Channels: 70670
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -40294,7 +40294,6 @@
 @beanie-survival1
 @monitorsobitiy
 @timexplainsmoney-x9e
-@girls-era-animation
 @umbrarequiem
 @bezexa_ai
 @propheticachieves
