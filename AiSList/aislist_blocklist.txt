@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70682
+! Total Channels: 70672
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -5530,7 +5530,6 @@
 @NordicGrounds
 @animolita
 @Unspoken.animalstories
-@RescuePath-6868
 @FrostVigil
 @kexing-ai
 @FeastofLegends
@@ -8749,7 +8748,6 @@
 @industriesprocess
 @nextgenworld.10m
 @HFY-Reddit-01
-@HFYGalacticGrit
 @HFYStoriesToday
 @HFYSci-FiStoryx1
 @HFYSci-FiTerravicta
@@ -22139,7 +22137,6 @@
 @WildWestMysteria
 @ElPistoleroOlvidado
 @WesternEchoes-q9t
-@SleepWest
 @wildweststoryhub1
 @EagleFeatherStories-v3e
 @EverLoveTales
@@ -22228,7 +22225,6 @@
 @AiQueenx
 @earthof_ai27
 @MacroGardenAI
-@USAIStudioOfficial
 @TimberCanvas
 @AiAnimalstoriesAI
 @OnlyAltrAi
@@ -41590,7 +41586,6 @@
 @Ancientoon
 @Darkcortex-y2m
 @SweetheartVengeance
-@DramaLab-t6y
 @SpaceHistorian
 @alina.dailyfit
 @Tayyab-FF098
@@ -42222,7 +42217,6 @@
 @BuildWithAI14
 @Frecuencia80sDisco
 @ReeltoReelBlues
-@KareemScope
 @carlyhillcoaching
 @GelasNada
 @Dreamora_79
@@ -42315,7 +42309,6 @@
 @Blackshorot
 @QuietVoicePodcast
 @AncestorsWereWild
-@thestreetswecamefrom
 @struppasound
 @midnightsurvivalhorrorusa
 @Singhparivar12
@@ -46393,7 +46386,6 @@
 @CountryTrapCoOfficial
 @SECRETPASSIONS
 @DukesSecret
-@DarkKingMafiaTales
 @Silasmorrow-music
 @Dharmik_kathaaa
 @meridianrelax6863
@@ -59333,7 +59325,6 @@
 @OrdinaryWild1
 @neXTGenAI-11-v8w
 @KarmaDelivers-d5n
-@GiggleParcel01
 @PrakashVishwakarma-t3i
 @AICartoonAdda-r3p
 @mingyuli-f9j
@@ -59369,7 +59360,6 @@
 @MGAIstudio
 @FilmsIAFR
 @AshuKumar-q5j
-@ytgamerprince67
 @AI_LOL_Factory-x3d
 @FunnyAiFactory29
 @NepaliAIJokes
