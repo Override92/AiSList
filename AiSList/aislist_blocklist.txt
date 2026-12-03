@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70715
+! Total Channels: 70714
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -65961,7 +65961,6 @@
 @GhibliWhisk
 @FruitStoriesAI-m1g
 @karamaat_ai
-@THE_POV_VAULT-p4e
 @cozyvillageghibli
 @MyGhibliVillage24
 @GhiblistyleVide-o
