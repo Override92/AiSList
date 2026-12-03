@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70683
+! Total Channels: 70682
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -1751,7 +1751,6 @@
 @ww2legendsvideos
 @ww2storyes
 @ww22442
-@ww2storylab
 @theuntoldww2stories
 @warsofhistory-1
 @ww2talessecrets
