@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70683
+! Total Channels: 70682
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -58966,7 +58966,6 @@
 @Mojalootofficial
 @TinyRasoiAi_1
 @Aicooking-v4x
-@MiniBitesAI.0
 @AIannaisamayal
 @DRKOfficialMusic
 @TinyFoodTales-h8x
