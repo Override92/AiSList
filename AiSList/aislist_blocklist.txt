@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71173
+! Total Channels: 71182
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71189,3 +71189,12 @@
 @TechGitterOfficial
 @Tri-CloudSyncGadgets20
 @PulsoTech-i1v
+@dailyspacestories
+@ORBIS-o1r
+@PigeonSim-h5n
+@BikeZone-j5s
+@AvengerPrime-w1j
+@Gear-vs-Gear
+@ColesTechRoom
+@InfiniteTomorrowAI
+@hypetech
