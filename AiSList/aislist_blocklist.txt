@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70713
+! Total Channels: 70712
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -48016,7 +48016,6 @@
 @TimeOverTerrain
 @K-AfroHeartstringsStories01
 @SoulBluesIconVEVO
-@random_thoughts_00
 @JaysAfro-KStories
 @Sunsetsocietymusic-o7j
 @drakexplaines
