@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70934
+! Total Channels: 70932
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -59722,7 +59722,6 @@
 @AIHamsterAdventures
 @storyline-ai-t6l
 @trendversevlog
-@K-vlogs87k
 @ThadolyaUnivers
 @MumtazManek
 @DeepFlixAnimation
@@ -60257,7 +60256,6 @@
 @Parallel_Pixels_MicroFilms
 @aimagicwordpk
 @MuskanJha-u1c
-@MangoAdventuress
 @ai.timemachinee
 @Robochef09
 @JitendraTripathi-5566
