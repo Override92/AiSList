@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71194
+! Total Channels: 71193
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -62768,7 +62768,6 @@
 @bestunder5000
 @BestSmartReviewer
 @yucheng-n2z
-@BloomFromZero
 @LyrixaSongs
 @FixNation-t8j
 @unfilteredguy-k6r
