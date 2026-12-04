@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71086
+! Total Channels: 71096
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71102,3 +71102,13 @@
 @CinemaForce-u9u
 @houseofmonteno
 @mbilal01-y2t
+@mythraze12
+@TechCompassVX
+@CoreTechBulletin360
+@TopTechPulse
+@l3arn7
+@GoldStatureX
+@LaboratorioPro
+@RefugeVert
+@queriesheaven
+@europanite
