@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70716
+! Total Channels: 70717
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70732,3 +70732,4 @@
 @theceosvillagechapter
 @thebattlefrontdebrief
 @funnybritishgrandma
+@kingdomvoicedailyqr
