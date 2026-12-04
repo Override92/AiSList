@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70725
+! Total Channels: 70724
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -27121,7 +27121,6 @@
 @FirtsHistory
 @slash_system32
 @CourtExposed-j9i
-@QuietMind-hn
 @DylanLegrand-s7m
 @ww3armies
 @FracturedGround
@@ -59020,7 +59019,6 @@
 @MaureenKamso
 @RaGoWithAi
 @REAl_A.I_YT
-@SAflixer
 @TanrajCreates
 @TimeVlogge
 @vlogify_world.tv_5
@@ -70741,3 +70739,4 @@
 @Bunker_Core
 @mattupham
 @jabmaxx
+@beforeitwentdigital
