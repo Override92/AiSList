@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71343
+! Total Channels: 71341
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -6268,7 +6268,6 @@
 @LumaNoir
 @slowly_maybe
 @EthnicDeepHouseMix-e2s
-@12astafara
 @DIVISION-95
 @jazzneverdie
 @Voidflow-t4p
@@ -69932,7 +69931,6 @@
 @TheBassMixx
 @Cruzing-Danation
 @LATINOGIRLS
-@S.t.a.r.k.A.I
 @AlmostDidntMakeIt
 @thebreakdownsi
 @ArcRecap-Real
