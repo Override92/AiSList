@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70914
+! Total Channels: 70924
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70930,3 +70930,13 @@
 @NewFects1
 @AyanAnsari-z9x4d
 @PrinceSharma-w3j
+@Offo_facts
+@DailyFixFacts
+@HacklyHindi
+@quickfixyz
+@HealthBitesGulzar
+@Factoraaax
+@HealthFact47
+@AnyIdeaKitchen
+@Taa-Daaa.Kitchen
+@Factgalaxy0909
