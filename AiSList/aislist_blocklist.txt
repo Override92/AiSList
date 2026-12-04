@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70765
+! Total Channels: 70763
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -6590,7 +6590,6 @@
 @DailyProcess5.0
 @CaptainDiscover
 @FactoryInsiderYT
-@InsideMegaFactories-o2h
 @FactoryMatrix
 @NeoGenWorkflow91
 @aurora.heaven18
@@ -9666,7 +9665,6 @@
 @its_peely
 @M4-v-v
 @codingtherapymusic
-@FreeiumVoices
 @liveb
 @Singularityme
 @HIBIKImusic-n3p
