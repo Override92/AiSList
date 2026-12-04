@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71057
+! Total Channels: 71056
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -61779,7 +61779,6 @@
 @AI_Doubutu
 @RhymeBusyBee
 @LewisLewis-gg5vn
-@KingCar-u1y
 @yashtarate-yt
 @WoWShortFilmsBpl
 @NaazAiStories
