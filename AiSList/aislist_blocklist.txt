@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70729
+! Total Channels: 70726
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -33209,7 +33209,6 @@
 @MedievalHistoryDiaries
 @MedievalDreamState
 @midnight_medieval
-@BeneathMedievalPower
 @MedievalHeroVibes
 @AsianMedievalHistory1
 @MedievalHistoricals
@@ -39063,7 +39062,6 @@
 @Eastern-Historian-Jason
 @HumanDocumented
 @TerribleTimelines
-@ThePowerLedger-n3d
 @POVMoneyLabofficial
 @IronCataclysm-v2r
 @WealthLifePOVUS
@@ -57893,7 +57891,6 @@
 @Ailifestoriesoffical
 @AILifeTime-y8g
 @AnniesTales01
-@aibuilder22
 @poppy-pizza
 @xMooniferx
 @DarkHumanityHFY-t4c
