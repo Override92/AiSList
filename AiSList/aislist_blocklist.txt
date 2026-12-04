@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70731
+! Total Channels: 70729
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -13025,7 +13025,6 @@
 @AIGoneWrong-x7b
 @viralaifun
 @AiJesus.
-@TheGenAiStudi0s
 @PeacefulChristianLullabies
 @MayaVishwash
 @JesusBYS
@@ -26987,7 +26986,6 @@
 @Vuzak
 @SimpleThingsAnalysis
 @orbitwisescience
-@sirjacques_magno
 @RetailDecay
 @Mcgeezachs
 @D-yama28
