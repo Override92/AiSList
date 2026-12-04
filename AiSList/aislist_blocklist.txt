@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70766
+! Total Channels: 70765
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -66276,7 +66276,6 @@
 @RedMetalStudio
 @BonkersLane
 @jazzycat2k
-@WealthWise-yt123
 @CatNoirBlues
 @BlackLegendsRevealed
 @hxlar
