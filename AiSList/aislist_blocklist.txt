@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70765
+! Total Channels: 70764
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -67260,7 +67260,6 @@
 @Needfull_Things
 @promitamandal9855
 @AngryAdugeBhatta
-@pug3d
 @%EB%A1%9C%ED%8C%90%EC%8B%9C%EC%96%B4%ED%84%B0
 @villageaishorts-y8z
 @cliptideai1
