@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70744
+! Total Channels: 70741
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -55422,7 +55422,6 @@
 @StickzyPaint
 @Ponderloopyt
 @doodle2mind
-@Nickexpliner
 @USAaudiencetarget-f9y
 @MulukExplainer
 @HistoryCoveredYT
@@ -55480,7 +55479,6 @@
 @StickkTalesss
 @ThePsychoMind.2G
 @BailaEdition
-@stickexplaines247
 @WhyThough-og
 @TheCuriousAncestors
 @HumankindUnearthed
@@ -55528,7 +55526,6 @@
 @ThenWhyYT
 @EmZeeTheReal
 @SecondBreath_TK
-@UtoVerse1
 @VAULTHYM
 @AtavistDecodes
 @RyzoHistory
