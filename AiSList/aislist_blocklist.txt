@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70755
+! Total Channels: 70756
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70771,3 +70771,4 @@
 @conquestatlasmaps
 @goalcraft45
 @maptangle
+@decretosdeprovisao
