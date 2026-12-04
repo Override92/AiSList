@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70733
+! Total Channels: 70731
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -30978,7 +30978,6 @@
 @twikexplains
 @CharizardExplains-j1z
 @RobouteExplains
-@Warshipsexplained
 @TheFeynmanExplained
 @PatrickExplained-w8y
 @TheCharacterExplained
@@ -45060,7 +45059,6 @@
 @WealthpovUS
 @UnspokenWealthPOV
 @silent-wealthPov
-@WealthPOV4
 @WealthPOV23
 @The-WealthPOV
 @wealthpov-c3z
