@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70740
+! Total Channels: 70738
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -4268,7 +4268,6 @@
 @TheDregoEffect
 @BrainRotRecords-Official
 @TimeSmiles
-@BrainrotMemeSquad
 @MoonCinema007
 @sliro.a
 @BrainrotDrop
@@ -57055,7 +57054,6 @@
 @losttimeline-z4p
 @arc.intrfce
 @CavemanVids
-@animeandgamesfact
 @soraandstuff
 @fantasystories-o8x
 @AnshVerma-z5e
