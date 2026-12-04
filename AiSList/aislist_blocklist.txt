@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71360
+! Total Channels: 71359
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -2555,7 +2555,6 @@
 @TheTowerBrief
 @Unbelievabletruestories1
 @SachsGlobalAnalysis
-@NOCTIVISS
 @DrLauraMWhitfieldMD
 @echoesinthedark_8
 @OddWhys
