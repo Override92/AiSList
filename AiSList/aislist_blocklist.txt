@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70942
+! Total Channels: 70952
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70958,3 +70958,13 @@
 @smartselects8619
 @CAK-k3j
 @ActuallyDrawn
+@comparereview7673
+@VivoTech-y5t
+@buyersguide12
+@technotrendzone
+@HowItStarted9
+@Digitaltipspromax
+@reviewmaven12
+@thesproutsage12
+@TechOrbitPX27
+@PicksThatWin
