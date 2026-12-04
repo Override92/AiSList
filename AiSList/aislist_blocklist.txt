@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71359
+! Total Channels: 71349
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -8133,7 +8133,6 @@
 @PamHealing
 @LoneRiderChronicles-CM
 @CrownApron-t8l
-@DeepTruth96
 @musestories3
 @ElvarStories9
 @LOLOTICAStories
@@ -11560,7 +11559,6 @@
 @snminikitchen81
 @aworldof_fantasy
 @AmeliaDoesAI
-@PeddammaVsChittiRobo
 @tornado_vlogs_gj
 @A_R11_12
 @storyarchive7
@@ -20114,7 +20112,6 @@
 @VFXprocreator
 @Karme-rank
 @SoSadBones
-@Milo-z4d4s
 @PawDramaWars
 @AIViralPlayz
 @tmmprods
@@ -22315,7 +22312,6 @@
 @AIFantasyWorld-07
 @TSAISHORTS
 @AIGirlsFantasyWorld
-@PimpleAI01
 @TheLastHonestFarmer0
 @wisewealth-tv
 @DADSHIDDENJUSTICE-e8f
@@ -22819,7 +22815,6 @@
 @BudiOceans
 @BELOW71S
 @sapphirestatic-d8e
-@trafficrights
 @墨鸢漫社
 @echoes-of-the-outer-rim
 @Outpost-Nowhere
@@ -35569,7 +35564,6 @@
 @BeyondHumanYTsg
 @MedievalYarns
 @BinaryVerseAI
-@MYSHYA-e2n
 @user-to7ro4fn4h
 @alleswasinteressiert
 @mytoplist6715
@@ -63286,7 +63280,6 @@
 @ThinkTok-0
 @InnerEchoArchive
 @%EA%B3%A0%EC%9A%94%ED%95%9C%EC%8B%AC%EC%97%B0-l9e
-@OeilAff%C3%BBt%C3%A9-y3d
 @PowertrainLogic-x2w
 @DailyTechWorks-u6s
 @treasuretrove121
@@ -63844,7 +63837,6 @@
 @Heeba_AI_world
 @SmartChefAIofficial
 @starsandsteel
-@TastePixAI00
 @AiTimeLapse12
 @TimeTravelAI-i1g
 @SAY_AI_SAY
@@ -63893,7 +63885,6 @@
 @Chef_Julie029
 @CalmAITimelapse
 @AIWorld-z4z
-@diycreation786
 @Mahadewaaishorts
 @AIbunkertimelaps
 @AnimationNetworkAi
@@ -64275,7 +64266,6 @@
 @AfricanMovieTales-f6g
 @BibleAITales
 @ai.creator.worldq
-@Noor143-t9e
 @AIVerseAI-u2y
 @arnosticinematic
 @SAVASK%C5%AARYBOSBROKERIS
