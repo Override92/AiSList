@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71365
+! Total Channels: 71363
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -22790,7 +22790,6 @@
 @AmbientNites
 @DynastyDramaAI
 @CountryLoveLetters
-@FactoryMotionGlobal
 @eternal.past1
 @艾米追劇time
 @culturestudiosofficial
@@ -25131,7 +25130,6 @@
 @TVVmusic-c6x
 @WeirdSurvival
 @Dropology
-@StickHistory-2641
 @AncientHuman-7
 @crownentertain_12
 @CatToon-i8v
