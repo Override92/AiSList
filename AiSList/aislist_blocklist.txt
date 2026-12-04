@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70725
+! Total Channels: 70724
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -58523,7 +58523,6 @@
 @nghiennhactinh
 @rockstyle28
 @MetalCoverVibe
-@midnight.soul.covers
 @OmBertho
 @malayalamaichristiansongs
 @AiSNTSoren
