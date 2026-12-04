@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71367
+! Total Channels: 71365
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -14806,7 +14806,6 @@
 @UniquePetHaven
 @theepicwild
 @Vesper-Xp
-@Doorbellcatcam
 @Doorbell_Video-m7t
 @CaughtByTheDoorbell
 @DoorbellCCTV
@@ -19810,7 +19809,6 @@
 @SightofFortitude
 @BibleMysteriess
 @CommonHub
-@mrhoodieq8
 @billionaire.burial
 @pethubai
 @HOAMadness-r2x
