@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70717
+! Total Channels: 70716
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -19468,7 +19468,6 @@
 @Mr.VelMash
 @Stories.of.Scripture
 @TheScripturalChronicles
-@HolyMotionStudio
 @HeavenlyAngelsSinging
 @noochanchantrarat5328
 @EternalRealms-i3s
@@ -19496,7 +19495,6 @@
 @AIcreator-Ngd
 @arcframe-ai
 @kiroo-r7x
-@TITCreation
 @ROOTARA_AI
 @Mohitxgaming99
 @TheCrackedFiles
@@ -70733,3 +70731,4 @@
 @kingdomvoicedailyqr
 @kathavelo
 @daily_edge7
+@embercountry1
