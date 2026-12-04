@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71348
+! Total Channels: 71347
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -63971,7 +63971,6 @@
 @THELASTWITNESSAI
 @JonnyCreatives
 @Shockingafricanfolktales
-@free_fire_8855
 @kamatchi_content.ai78
 @AIJokesNepal_100
 @AItimetravel-s9v
