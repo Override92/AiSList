@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71105
+! Total Channels: 71115
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71121,3 +71121,13 @@
 @AstralFrontierHFY
 @Sci-FiStream
 @AstralLegacyForge
+@MotoArchiveYT
+@HFYAlienPrincess6
+@TerranPredatorsHFY
+@HumanityCosmicFleet
+@EarthsLastEmpireHFY
+@HerAlienEyesHFY
+@CutikLapon
+@pallax12
+@economyrich
+@HutchinsonLetang-o1x
