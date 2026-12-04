@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70748
+! Total Channels: 70744
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -53313,7 +53313,6 @@
 @MapBuzzer
 @umbul_kulsum
 @GlanceSolve
-@DreamKitchenTeluguAI
 @MineIdea-f3w
 @anabiashortvideos
 @WorldExplainedBrief
@@ -54439,7 +54438,6 @@
 @americansecrets1
 @GrowthMechanics1
 @TheDukesBride-z2z
-@Enjoyyourlife-z2q
 @AlexSurvives
 @kundan_Ai_yt
 @RevengeRegretStoriesUS
@@ -56160,7 +56158,6 @@
 @FactNovaAI_01
 @pixelverseai101
 @AiWalaa17
-@storianerafactorai
 @swathireddy5588
 @Coking-With-Ai
 @KIDSAIFUNCITY
@@ -56698,7 +56695,6 @@
 @Pixelparadizeee
 @AIblock333
 @ThePOV_Hub
-@AIISlamicStories633
 @HistoryRevisitedInDetail
 @aiwhistleblower-y9j
 @AIAutoFix-r4n
