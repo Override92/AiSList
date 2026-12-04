@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71362
+! Total Channels: 71361
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -49954,7 +49954,6 @@
 @LeCarnetdeS%C5%93urMadeleine
 @RustbornRevival0
 @TemptingDramas
-@kkuritosil
 @dramafilms-x7d
 @thesecondlook-d2z
 @なぶりちゃん
