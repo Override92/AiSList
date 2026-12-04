@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70708
+! Total Channels: 70709
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -48465,7 +48465,6 @@
 @Edgecount
 @BagaCrico
 @AtlasPopMaps
-@finaryx-yt
 @thewhyvo
 @off_thescale
 @pedrothesurvivor
@@ -70724,3 +70723,5 @@
 @clipdistrict017
 @dergelbemutzenmann
 @djkryzo
+@airamayanbtsshoot
+@zkfruit-u6z
