@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70772
+! Total Channels: 70782
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70788,3 +70788,13 @@
 @TechNexusL4
 @OpataBoleher
 @NoxWonder
+@jphil-v4q
+@RememberThisTechTV
+@WhatHappenedNextDaily
+@RealProductStories
+@versusfinder
+@MasteryLadder
+@mixreviews8120
+@HUEAOPCENCVUYAE
+@TECHMANIACK
+@GobiExpress
