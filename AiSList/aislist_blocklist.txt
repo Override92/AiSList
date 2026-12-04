@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70718
+! Total Channels: 70717
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -19165,7 +19165,6 @@
 @NekoDiary-z3m
 @HLMeowMeow888
 @neko-nan
-@the_aalam_show
 @AngryEagleAi
 @magnific_ai
 @its.layers
@@ -46727,7 +46726,6 @@
 @veronicatech2
 @shadowzonemusik
 @fire涅槃劇場
-@theenginevaultus
 @shalomlangford
 @zeti_specialist
 @Odd_Hours1
@@ -70734,3 +70732,4 @@
 @funnybritishgrandma
 @kingdomvoicedailyqr
 @kathavelo
+@daily_edge7
