@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71344
+! Total Channels: 71354
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71360,3 +71360,13 @@
 @FindersReview
 @selectasymphony12
 @Top5Picks-e
+@TorqueQuotient
+@GadgetGuyUSA
+@MidnightVisitor-i4i
+@local.explained
+@SugarRushPop
+@whythissize
+@BodyDecodedTBC
+@Meera-yogaforlife
+@MurrayBeaudoinCanada
+@pergelexplains
