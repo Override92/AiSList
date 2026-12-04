@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70727
+! Total Channels: 70726
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -58016,7 +58016,6 @@
 @PocketCosmosLab
 @boltandorbit
 @Health.Talk.eclaireMD
-@LifeGlitchAnimated
 @UltraDynamic-1
 @OliviaBearimy
 @BitAsksWhy
