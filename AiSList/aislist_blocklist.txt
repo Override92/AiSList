@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71164
+! Total Channels: 71163
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -49086,7 +49086,6 @@
 @EuropeTodayTheUntold
 @CrownlineOrigins
 @forgeinsider
-@RevengeWithoutVoice
 @TVTimeCapsule-yt
 @GMEFoods-w6
 @Stockbasicsinsiders
