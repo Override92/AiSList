@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70728
+! Total Channels: 70727
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -45610,7 +45610,6 @@
 @foodverseai_0
 @FluffyCandycloudlogic
 @Foodvlog-j8s
-@Funnyaibiblecharacter
 @FOODWORLDEXPLORER-w1c
 @Fortune-01-Ng
 @FutureAI_Stocks
