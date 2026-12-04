@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70764
+! Total Channels: 70763
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -67499,7 +67499,6 @@
 @Aiplusst
 @ZeeshanMalik-r7q
 @AiGardenLife
-@Tiny-Romance-Hub
 @Allreaction1-h
 @vedhakshorts
 @The1MinuteBible
@@ -67643,7 +67642,6 @@
 @YuzuDramaTV
 @rajstoryland
 @mukeshmeenaai
-@videocreat1274
 @MrBarnz
 @AI.DailyHacks
 @MrAyoub-w3m
@@ -70780,3 +70778,4 @@
 @thealienhumanstoryus
 @conquestatlasmaps
 @goalcraft45
+@maptangle
