@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71365
+! Total Channels: 71362
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -49741,7 +49741,6 @@
 @QESUSDocumentariesUrdu
 @TheWarLegacy12
 @PassingLivesTheatre
-@YesterdaysGadgets
 @SleepyEngineerYT
 @AmishJackYoder
 @DiscoverTheStates247
@@ -49797,7 +49796,6 @@
 @TalesByVickyAi
 @rajaschool
 @subspacedisruption
-@ai-campus-band
 @laviolabeats
 @Momo_Ger
 @Arpondas33
@@ -49861,7 +49859,6 @@
 @DarK_RoTTeN
 @VelvetSignalRock
 @tensorworksfte
-@TheLegendaryHarsh
 @chadkoonproductions
 @ColeInspects
 @themodelchief
