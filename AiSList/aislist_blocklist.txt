@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70716
+! Total Channels: 70715
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -24967,7 +24967,6 @@
 @behind-the-chef-ai
 @Animalchef01-r5g
 @Minikitchen_ai
-@ChefMeowsterAI
 @NaturalHomeHacks
 @AICartoonTV_0k
 @ChefGPTlk
