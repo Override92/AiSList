@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70742
+! Total Channels: 70741
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -4149,7 +4149,6 @@
 @StressRelief-l2p
 @WealthWise-i1q
 @InvestiCore-v9o
-@TheGoldenAgeInsight
 @YourTechGuruOfficial
 @ZenkaiDBSYT
 @frutiger-xp
