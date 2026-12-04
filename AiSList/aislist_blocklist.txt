@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71348
+! Total Channels: 71346
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -64031,7 +64031,6 @@
 @manoj36509
 @AiAnimationlab2-s9h
 @stepaiDramaFilm
-@TeaAndTwistsTV
 @BibleKadhakal
 @StatChamp
 @Visionary-j1y
@@ -64039,7 +64038,6 @@
 @BibleAi7
 @ai_haveli-24
 @AIBibleStudio-y2n
-@vishubhavlogs1
 @TravelwithAini_offical.1
 @Ai_Hindi_Animation-n9e
 @CineAIShorts12
