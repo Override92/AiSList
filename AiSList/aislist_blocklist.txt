@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70756
+! Total Channels: 70755
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -67992,7 +67992,6 @@
 @EPCover
 @JUFEIFANEXCITINGDRAMA-c6b
 @KissesBetweenCliffhangers
-@Yuki_Brandt
 @DeutscherIndustrieverfallYT
 @NaTariKaiLum
 @UnchartedSignal-g2w
