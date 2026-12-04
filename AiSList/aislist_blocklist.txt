@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70727
+! Total Channels: 70726
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -13388,7 +13388,6 @@
 @Seckatales15v
 @StorytellerAndInspiringStories
 @StorytimeWithAduva
-@africantalesbysheerah
 @folktalesorafrican
 @WorldStoriesBank
 @MiniDramaLab
