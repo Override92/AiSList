@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70746
+! Total Channels: 70745
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -54397,7 +54397,6 @@
 @WesTuckerFirearms
 @HiggsMovsx2
 @TheForgottenLegacyst1
-@MiniW-AI
 @BossDrama-w9g
 @LittleDreammTv
 @nescands
@@ -54456,7 +54455,7 @@
 @DooCoo-h3x
 @aifooodlab
 @SinkingAssets
-@UnhingedAI67
+@lifewithrooandpip
 @EveryDrama4U
 @JesusChristProtects
 @gunnykessler
