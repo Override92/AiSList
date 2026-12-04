@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70754
+! Total Channels: 70751
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -37142,7 +37142,6 @@
 @GeoEconomics.1
 @UnfoldedFilesYT
 @Kiko_Banana
-@Justin_bloemheuvel
 @aurovionteir
 @TheCompanyLedger
 @TheMoneyFinance02
@@ -37158,7 +37157,6 @@
 @WealthpathPOV
 @BigDealStories
 @FinanceAxiom
-@SmartBrokeGuy
 @Stickmind9k
 @ErikExplainsUS
 @dbbunllc
@@ -37197,7 +37195,6 @@
 @MillionaireDossierTV
 @BO22-POV77
 @TheMoneyKnowledgeLab
-@FINAL-GROWTH
 @BullsOut-f9k
 @snoutwise
 @alexshkor
