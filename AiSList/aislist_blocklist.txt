@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71345
+! Total Channels: 71344
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -27547,7 +27547,6 @@
 @topsi100
 @makeyourmove-h5f
 @infinityvisuals_ai
-@yorubamoviegisttv
 @minuitmelodie
 @sensmelodies
 @onemoreday-3
