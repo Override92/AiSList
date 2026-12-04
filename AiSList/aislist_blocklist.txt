@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70752
+! Total Channels: 70750
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -53236,10 +53236,8 @@
 @ritheelaliz
 @JaketheTroublemaker
 @GhibliDaysVideoo
-@KrazyClipChamber
 @AIVelora.Studio
 @SHIN4GIRLS
-@ChefFreedomAIArchive
 @TheRoastingParrotx
 @GhibliWorld-x1u
 @sonorelaxanteasmr
