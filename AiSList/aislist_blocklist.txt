@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70715
+! Total Channels: 70714
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -47177,7 +47177,6 @@
 @Rainboweyes2025_official
 @RockNCurves
 @FallRainRetreat
-@PaperLilies-x4n
 @portugueseretrostudio
 @warp-w9z
 @MayakiDuniya-l1d
