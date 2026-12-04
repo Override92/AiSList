@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70723
+! Total Channels: 70725
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70739,3 +70739,5 @@
 @galpaodospoetas
 @tastytalesshow
 @magnolia-nights
+@destiny-ott
+@Invisible_millionaire_stories
