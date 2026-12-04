@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70735
+! Total Channels: 70734
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -7882,7 +7882,6 @@
 @catversecinema
 @lbiskiss3
 @eltronoylagloria
-@kozmio
 @travelwithshaidanwar
 @jacobamishsecrets
 @zycieoczamikotow
@@ -38193,7 +38192,6 @@
 @CapitalCoach08
 @PortfolioIntel
 @HisShamisen
-@CrackedFinance-US
 @HierarchyPOV
 @XRPShockwave
 @Wealth.Explained-u7j
@@ -70751,3 +70749,4 @@
 @alpha2.0-x8p
 @moses_documentary_tv
 @devotionuniverseglobal
+@theoddminute-f9m
