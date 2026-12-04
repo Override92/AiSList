@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 70726
+! Total Channels: 70725
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -22905,7 +22905,6 @@
 @TinyAnimalTalesStory
 @CapyPetal
 @CapybaraLoveOfficial
-@rishabhsandhu4102
 @mindrisestories7
 @aibeyondreality26
 @AIFutureFunkCannery
