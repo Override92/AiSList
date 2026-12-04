@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71364
+! Total Channels: 71362
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -35153,7 +35153,6 @@
 @AireEspa%C3%B1ol
 @lir-ia
 @avisloadre
-@Qelvynor65
 @TheEvelynHart
 @NadiaSerein
 @MysticAvalonRealm
@@ -35206,7 +35205,6 @@
 @DRAKOVAR
 @TVSeriesReborn
 @CiaoAmoreCinema
-@EnglishThoughStories
 @noirjazzsociety-y3y
 @VikingFolkSociety
 @WingbornTales
