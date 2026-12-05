@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71718
+! Total Channels: 71719
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71734,3 +71734,4 @@
 @紅妝劇場
 @Youchoose-j9s
 @kidsgaming6M
+@cbnmovies
