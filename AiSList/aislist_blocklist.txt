@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71432
+! Total Channels: 71441
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71448,3 +71448,12 @@
 @DailyFailsFixes88
 @hectra25
 @Hogwartium
+@ApexEarth-k2q
+@RippleofKindness-c6g
+@KindHeartStories-p8n
+@Best-Generator
+@Realtoons-t1q
+@LEssaiBrut
+@BEOMURI_MIX
+@LucidRoast
+@JaiTesteQuoi
