@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71634
+! Total Channels: 71636
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71650,3 +71650,5 @@
 @PhoebeChubi-h5g
 @dcvdcv-n9c
 @mryasei
+@littlehabitheroes-j5j
+@aion-v2h
