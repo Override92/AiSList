@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71706
+! Total Channels: 71705
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -23191,7 +23191,6 @@
 @IAComicCine
 @moAI-anim
 @GravityDramaTV
-@CineBeastAI0
 @AIReimagining-o7z
 @MuqiiVerse
 @KseniaKon_AI
