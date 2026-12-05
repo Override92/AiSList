@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71716
+! Total Channels: 71714
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -51141,13 +51141,11 @@
 @HannaHallyu
 @BenchLM
 @evanslyhan
-@aiuniverse.286
 @Pink-z3b
 @retechruptosh
 @Whyloopz
 @TheCuriosityRoom1
 @TheuntoldScore-D07
-@KuSki_satisfying_video
 @lullavilleofficial
 @zxank_100.k
 @ViralBuzzUSA_8sk
