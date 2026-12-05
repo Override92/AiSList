@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71990
+! Total Channels: 72000
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72006,3 +72006,13 @@
 @GunHuny
 @CopyThatGuns
 @VillaViews-i5r
+@HouseArchiveTV
+@Libreparaamar
+@rustblueprintdocs
+@Codigocondena
+@RustRevival_09
+@ForgottenAmericanMafia
+@TokyoBayWitness
+@ToolBenchPicks
+@SquidiumTV
+@rustvana
