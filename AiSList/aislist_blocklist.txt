@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71605
+! Total Channels: 71603
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -65396,7 +65396,6 @@
 @معركة_الذات
 @lastoneinside-files
 @freeium
-@whatifcontext
 @letsuppwealth
 @MysteryDoseTV
 @aispot90
@@ -65753,7 +65752,6 @@
 @Beastin-z5r
 @the-soft-heaven
 @AIFutureWorlds6
-@Ghiblicookworldx9
 @aryadatok6767
 @vickyvlv2003
 @AIFoodStoriesShorts
