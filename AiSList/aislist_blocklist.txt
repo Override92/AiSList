@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71706
+! Total Channels: 71704
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -20736,7 +20736,6 @@
 @familydramaonrecord
 @revengstories24
 @africanmythicmovies
-@masibellaafricanfolktales
 @storieshubbye
 @goalvaniq
 @cozylobbygg
@@ -23442,7 +23441,6 @@
 @airaproject-AI
 @DragonKingVerse
 @ToonNovaAI-r2v
-@Pouya·E.T.I
 @Techne-ai
 @LightyearAnime
 @AnimeVerseAI_01
