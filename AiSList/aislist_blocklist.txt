@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71655
+! Total Channels: 71657
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71671,3 +71671,5 @@
 @妹宝不乖了-c2h
 @hzbouzy
 @이정숙-r2p8x
+@gorillauncut
+@지식튜브-n3b
