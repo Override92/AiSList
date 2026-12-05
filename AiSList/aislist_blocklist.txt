@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71913
+! Total Channels: 71923
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71929,3 +71929,13 @@
 @GiftShortlist
 @AssettoModulare
 @explaintopoints
+@MacFactYT
+@flavoro12
+@Vynquora
+@PrimePicks-h9s
+@Alexia-t9w
+@ProductPilotOnline
+@NicotheP
+@DecideBetterDaily
+@StalemateState
+@OddlyTro
