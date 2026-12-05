@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71943
+! Total Channels: 71953
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71959,3 +71959,13 @@
 @The1930sSoundroom
 @zorzimNZ
 @AxiomVoidCosmos
+@WeFoundThis
+@kitchenarytools
+@TechnologyandCodingEnthusiasts
+@thecuriousminds-z9f
+@UnfilmedWorlds-o5p
+@tylermike-s5l
+@H%C3%B6rbuchuniversum-m4j
+@VoridaKelsa
+@FrancesCardenas-f4d
+@1Minutodecuriosidade-x2c
