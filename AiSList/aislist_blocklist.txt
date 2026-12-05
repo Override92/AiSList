@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71635
+! Total Channels: 71645
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71651,3 +71651,13 @@
 @CCA-d8b
 @watchmidnightmike
 @GoldSpecia
+@GoldStandard-b1s
+@TerrariumTech-s7j
+@GoldInherent
+@ZoneRouge-f6c
+@GoldNovaX-j8z
+@GoldQuintess-r2b
+@GoldRitual-y4t
+@Nova8-t2q
+@KRDUET-d2f
+@GoldAureMint
