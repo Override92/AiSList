@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71688
+! Total Channels: 71678
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70631,7 +70631,6 @@
 @inLOGGED
 @GadgetZone-od4wm
 @KanutaJolis
-@winnyfind
 @SmartSelect-c3e
 @NovaGadgt
 @dealdetectives4168
@@ -70640,11 +70639,9 @@
 @ChoiceSmarter
 @thesambasamba
 @theproductdude12
-@twvwaxe
 @mildredm.harrington4445
 @GadgetSphereH2
 @TechNexusL4
-@OpataBoleher
 @NoxWonder
 @jphil-v4q
 @RememberThisTechTV
@@ -70693,7 +70690,6 @@
 @Berlin2050-p4n
 @OtakuPopUniverse
 @MindBlownVidz-v9d
-@PunaPiling
 @rosemaryc.burton4413
 @TheGeniusFactoryy
 @buzzbin12
@@ -70705,7 +70701,6 @@
 @CheatologyHub
 @JaxsonTechVault
 @SmartTechWX14
-@JangkarSame
 @qualityproductinsights
 @topchoicelab3661
 @smartbuyhomee
@@ -70714,8 +70709,6 @@
 @SouzaClassicalSongs
 @CantClockOut-p1v
 @TheClassicLoungeRecords
-@WyattUnbox
-@Susanna-s8o
 @historyhurts-g3i
 @crochetkitchen-x9z
 @leicht-erklart
@@ -70730,7 +70723,6 @@
 @UsaState-k9x
 @sciflo-t9e
 @disneysongs-l4d
-@MartinWeinberg-l1i
 @MochiSaysWhy
 @bestforyouyt
 @TasharWatu
@@ -70738,7 +70730,6 @@
 @GadgetScopeLab
 @nestnook12
 @smartfindsdaily7068
-@ViviaARM
 @naturala3617
 @TechSleuthPro
 @Why_not_What_if
@@ -70746,7 +70737,6 @@
 @UltraRex-u1r
 @FutureGearPicks
 @DrillPressReview-jh3ik
-@CrivoAtemporal
 @PomanHasan
 @kristenschmitz7716
 @EverydayBitesss
