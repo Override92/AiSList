@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71750
+! Total Channels: 71759
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71766,3 +71766,12 @@
 @HumanityProtocol-HP
 @EarthsideHFY
 @AdrianStories-v5t
+@TheLastStarLantern
+@varietique12
+@kaizen-hito
+@TopBrandExplain
+@foliage121
+@AlienTruthChronicles
+@Elite_Audiobooks
+@UnspokenChapters3-m9t
+@StarlitPages-k3v
