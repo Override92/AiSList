@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71906
+! Total Channels: 71913
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71922,3 +71922,10 @@
 @morfilchannel2277
 @PlanetaLetalHFY
 @Arcane_Atlas01
+@watchcosmicthreads
+@TalesofTheKnownReach
+@WiseSelect
+@CatalogSale-168
+@GiftShortlist
+@AssettoModulare
+@explaintopoints
