@@ -81,13 +81,13 @@ jobs:
             const handles = urlHandles.length ? urlHandles : freeHandles;
 
             if (urlHandles.length > 1 || (!urlHandles.length && freeHandles.length > 1)) {
-              return notify('multi', `👀 Multiple channels detected (${handles.join(', ')}). This issue will be reviewed manually. For automatic processing, please open one issue per channel.`);
+              return notify('multi', ` Multiple channels detected (${handles.join(', ')}). This issue will be reviewed manually. For automatic processing, please open one issue per channel.`);
             }
             if (!handles.length && channelIds.length) {
-              return notify('channel-id', `👀 The channel was only given by its ID (\`${channelIds[0]}\`). This issue will be reviewed manually. If possible, please edit the issue and add the channel's @handle.`);
+              return notify('channel-id', ` The channel was only given by its ID (\`${channelIds[0]}\`). This issue will be reviewed manually. If possible, please edit the issue and add the channel's @handle.`);
             }
             if (!handles.length) {
-              return notify('no-handle', '❓ No channel handle found. Please edit the issue and provide the channel as `@handle` or `https://www.youtube.com/@handle`.');
+              return notify('no-handle', ' No channel handle found. Please edit the issue and provide the channel as `@handle` or `https://www.youtube.com/@handle`.');
             }
 
             // Restore original casing of the handle
@@ -102,14 +102,14 @@ jobs:
               !/^@\d+$/.test(handle) &&
               !/\.(com|net|org|de|io|be|tv|me|co)$/i.test(handle);
             if (!validHandle) {
-              return notify('invalid-handle', `❓ The handle \`${handle}\` is invalid (3–30 characters; letters, digits, \`_\`, \`-\`, \`.\`). Please edit the issue and correct it.`);
+              return notify('invalid-handle', ` The handle \`${handle}\` is invalid (3–30 characters; letters, digits, \`_\`, \`-\`, \`.\`). Please edit the issue and correct it.`);
             }
 
             // ---------- Extract + normalize video URL ----------
             const vidRe = /(?<!music\.)(?:https?:\/\/)?(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?(?:[^\s)\]>]*&)?v=|shorts\/)|youtu\.be\/)([\w-]{11})/i;
             const vm = body.match(vidRe) || issue.title.match(vidRe);
             if (!vm) {
-              return notify('no-video', '❓ No evidence video found. Please edit the issue and add a link to a specific video (`youtube.com/watch?v=…`, `youtube.com/shorts/…` or `youtu.be/…`). Screenshots, channel or playlist links are not sufficient.');
+              return notify('no-video', ' No evidence video found. Please edit the issue and add a link to a specific video (`youtube.com/watch?v=…`, `youtube.com/shorts/…` or `youtu.be/…`). Screenshots, channel or playlist links are not sufficient.');
             }
             const videoUrl = /shorts\//i.test(vm[0])
               ? `https://www.youtube.com/shorts/${vm[1]}`
@@ -148,7 +148,7 @@ jobs:
               await comment(`ℹ️ \`${handle}\` has already been submitted.`);
               await close('duplicate');
             } else if (res.status === 400) {
-              await notify('api-400', `❓ The API rejected this submission:\n\n\`\`\`\n${resText}\n\`\`\`\nPlease check the handle and video link and edit the issue.`);
+              await notify('api-400', ` The API rejected this submission:\n\n\`\`\`\n${resText}\n\`\`\`\nPlease check the handle and video link and edit the issue.`);
             } else {
               // Server-side problem: label for the maintainer, no comment to the user
               await label(LBL_FAILED);
