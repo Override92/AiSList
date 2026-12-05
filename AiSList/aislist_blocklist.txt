@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71953
+! Total Channels: 71954
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71969,3 +71969,4 @@
 @VoridaKelsa
 @FrancesCardenas-f4d
 @1Minutodecuriosidade-x2c
+@frenesidiario
