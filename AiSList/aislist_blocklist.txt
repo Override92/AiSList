@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71710
+! Total Channels: 71711
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71726,3 +71726,4 @@
 @nuktabaat
 @pitchchroniclesyt-s4l
 @malaysiacarinsider
+@edgestories-l1p
