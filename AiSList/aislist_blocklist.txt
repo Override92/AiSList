@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71690
+! Total Channels: 71689
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -59288,7 +59288,6 @@
 @mysticeiremelodies-b3w
 @lavozdejesusmedia
 @maevixmusic
-@unlivableyt
 @hoshuna1
 @bluehourrecords_uk
 @plotflipstudios-t9e
