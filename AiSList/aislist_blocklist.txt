@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71704
+! Total Channels: 71702
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -4989,7 +4989,6 @@
 @DeepWaveDiscovery
 @RenovationVision
 @Kuzniaumyslu2
-@ZeroToLuxuryTV
 @HiddenJusticeArchives
 @2ndAmendmentInsights
 @david-_eacock_xtra_m
@@ -24988,7 +24987,6 @@
 @KidsStory-7878
 @lyrastrings.celticmusic
 @crayonkittyjazz
-@pouya.e.t.i
 @MindToAct
 @Psychologymind9
 @fortunestories-k6u
