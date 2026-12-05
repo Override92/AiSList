@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72020
+! Total Channels: 72030
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72036,3 +72036,13 @@
 @NextNewsNetwork
 @TomorrowSky0
 @ScienceActuallyHQ
+@WildographyTV
+@WildDossiers
+@BelowTheFathom
+@OfficialUntoldDepths
+@NMinusOneGrid
+@WaldenHiddenEarth
+@CodingBite
+@naturestepbystep
+@FossilFilesYT
+@ScamBaitCentralExtra
