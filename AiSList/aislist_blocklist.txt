@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71716
+! Total Channels: 71718
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71732,3 +71732,5 @@
 @reekidandwhatever1307
 @InkedEngineering
 @紅妝劇場
+@Youchoose-j9s
+@kidsgaming6M
