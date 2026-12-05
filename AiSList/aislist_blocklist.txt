@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71671
+! Total Channels: 71680
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71687,3 +71687,12 @@
 @ForeverOldies12
 @GoldenOldiesMelody
 @ForeverOldies1221
+@NewRetroEcho
+@DiscoGoldenMemories
+@TheOddlySpecificHistory
+@Dust-Melody8386
+@BestDiscoHits
+@Disco80sRewind86
+@music-g6b1p
+@DiscoMemories-h2
+@Thentom-z6n
