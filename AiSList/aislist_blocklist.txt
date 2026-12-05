@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71708
+! Total Channels: 71706
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -32964,7 +32964,6 @@
 @the_collapse_files_official
 @herosetfiles
 @TheFeudFilesChannel
-@DarkAmericaFiles26
 @BusinessFiles-Co
 @TheDollyFiles
 @ThePaybackFiles-d8g
@@ -45062,7 +45061,6 @@
 @CalmTailsCo
 @indiapurmusic
 @borkly.official
-@Thelivingpast22
 @BehindtheBrands1
 @Dogmuffs1
 @asmraimukbang
