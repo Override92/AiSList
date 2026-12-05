@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71817
+! Total Channels: 71826
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71833,3 +71833,12 @@
 @HotAmazonFinds
 @TerranApexTales
 @wildthing183
+@AstraDominiumAudioNovels
+@Sci-FiDiaries
+@Sci-FiStory1
+@HFYNyrvex
+@HFYTalesToday
+@STARBOUNDHFYSTORIES
+@GunsoftheVoid
+@OrcbornLegends-s2s
+@CitadelTruths-i9b
