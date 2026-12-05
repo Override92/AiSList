@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71711
+! Total Channels: 71709
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -32342,7 +32342,6 @@
 @MirageFrequenciess
 @Monologue_Classic
 @EvelynsAlphaRomanceLibrary
-@WolfSecret-d5o
 @ScriptureLegacy
 @AndroS-o8y
 @omega-romance
@@ -37031,7 +37030,6 @@
 @StoryTimeStudioTV
 @AIAndYourJob
 @AncientStoriesAndMyths
-@ChartTheMoneyTV
 @PocketMoneyAdventures
 @LeonidaLegends-e8u
 @thepasthadissues
