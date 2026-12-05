@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71711
+! Total Channels: 71710
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -52545,7 +52545,6 @@
 @ArchivesofNightLore
 @NatureSecretsRevealedl
 @InTheirBoots33
-@WhatIfYouWereatv
 @Documentary-show
 @AussieMoneyFix
 @MTHEntertainment-US
