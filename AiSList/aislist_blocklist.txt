@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71980
+! Total Channels: 71979
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -62473,7 +62473,6 @@
 @Bigfoot-07
 @AI_Village_Story04
 @shivamshivshorts
-@visitfunnyvlogs2
 @Mr_News_co
 @funnfactory05
 @WeirdStuffYoutube
