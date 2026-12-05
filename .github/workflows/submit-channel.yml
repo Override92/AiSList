@@ -140,7 +140,7 @@ jobs:
             if (res.status === 200) {
               await unlabel(LBL_FAILED);
               await label(LBL_DONE);
-              await comment(`✅ **Submitted**\n\n| Field | Value |\n|---|---|\n| Channel | \`${handle}\` |\n| Video | ${videoUrl} |\n| User | @${issue.user.login} |\n\nYour submission will now be reviewed. Thank you!`);
+              await comment(`**Submitted**\n\n| Field | Value |\n|---|---|\n| Channel | \`${handle}\` |\n| Video | ${videoUrl} |\n| User | @${issue.user.login} |\n\nYour submission will now be reviewed. Thank you!`);
               await close('completed');
             } else if (res.status === 409) {
               await unlabel(LBL_FAILED);
