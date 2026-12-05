@@ -1,0 +1,156 @@
+name: Submit new channel to AiSList API
+
+on:
+  issues:
+    types: [opened, edited, labeled]
+
+permissions:
+  issues: write
+
+concurrency:
+  group: submit-issue-${{ github.event.issue.number }}
+  cancel-in-progress: false   # queue runs; opened+labeled fire together on new issues
+
+jobs:
+  submit:
+    # Label comparison in expressions is case-insensitive
+    if: >
+      github.event.issue.state == 'open' &&
+      contains(github.event.issue.labels.*.name, 'new channel') &&
+      !contains(github.event.issue.labels.*.name, 'submitted') &&
+      (github.event.action != 'labeled' || github.event.label.name == 'new channel')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Parse issue and submit
+        uses: actions/github-script@v7
+        env:
+          API_URL: https://api.aisloplist.com
+        with:
+          script: |
+            // Re-fetch: payload may be stale if a parallel run (opened + labeled) already handled it
+            const { data: issue } = await github.rest.issues.get({ ...context.repo, issue_number: context.payload.issue.number });
+            if (issue.state !== 'open' || issue.labels.some(l => l.name.toLowerCase() === 'submitted')) {
+              core.info('Already processed, skipping.');
+              return;
+            }
+            const nr = issue.number;
+            const repo = context.repo;
+            const body = (issue.body || '').replace(/`/g, '');
+            const text = `${issue.title}\n${body}`;
+
+            const LBL_DONE = 'submitted';
+            const LBL_FAILED = 'submission Failed';
+
+            const comment = (b) => github.rest.issues.createComment({ ...repo, issue_number: nr, body: b });
+            const label = (l) => github.rest.issues.addLabels({ ...repo, issue_number: nr, labels: [l] });
+            const unlabel = async (l) => { try { await github.rest.issues.removeLabel({ ...repo, issue_number: nr, name: l }); } catch {} };
+            const close = (reason) => github.rest.issues.update({ ...repo, issue_number: nr, state: 'closed', state_reason: reason });
+
+            // Post a comment only if the bot's latest comment isn't the same message (avoids spam on edits)
+            const notify = async (key, msg) => {
+              core.notice(msg);
+              const marker = `<!-- aislist-bot:${key} -->`;
+              const comments = await github.paginate(github.rest.issues.listComments, { ...repo, issue_number: nr, per_page: 100 });
+              const last = comments.filter(c => c.body?.includes('<!-- aislist-bot:')).pop();
+              if (last?.body.includes(marker)) return;
+              await comment(`${marker}\n${msg}`);
+            };
+
+            // ---------- YouTube Music: not supported ----------
+            if (/music\.youtube\.com/i.test(text) && !/(?<!music\.)youtube\.com\/(@|watch|shorts|channel)|youtu\.be\//i.test(text)) {
+              await notify('music', 'ℹ️ YouTube Music is currently not supported by AiSList. Please only report regular YouTube channels.');
+              await close('not_planned');
+              return;
+            }
+
+            // ---------- Extract channel ----------
+            const H = '[\\p{L}\\p{N}_.\\-]{2,30}';
+            const handleUrlRe = new RegExp(`(?<!music\\.)youtube\\.com\\/(@${H})`, 'giu');
+            const handleFreeRe = new RegExp(`(?<![\\w/])(@${H})`, 'gu');
+            const channelIdRe = /(?<!music\.)youtube\.com\/channel\/(UC[\w-]{22})/gi;
+
+            const clean = (h) => h.replace(/[.\-]+$/, '');
+            const uniq = (a) => [...new Set(a.map(h => clean(h).toLowerCase()))];
+
+            const urlHandles = uniq([...text.matchAll(handleUrlRe)].map(m => decodeURIComponent(m[1])));
+            const freeHandles = uniq([...body.matchAll(handleFreeRe)].map(m => m[1]))
+              .filter(h => h !== '@channelhandle');
+            const channelIds = [...new Set([...text.matchAll(channelIdRe)].map(m => m[1]))];
+
+            // Prefer handles from channel URLs (free @mentions may be GitHub users)
+            const handles = urlHandles.length ? urlHandles : freeHandles;
+
+            if (urlHandles.length > 1 || (!urlHandles.length && freeHandles.length > 1)) {
+              return notify('multi', `👀 Multiple channels detected (${handles.join(', ')}). This issue will be reviewed manually. For automatic processing, please open one issue per channel.`);
+            }
+            if (!handles.length && channelIds.length) {
+              return notify('channel-id', `👀 The channel was only given by its ID (\`${channelIds[0]}\`). This issue will be reviewed manually. If possible, please edit the issue and add the channel's @handle.`);
+            }
+            if (!handles.length) {
+              return notify('no-handle', '❓ No channel handle found. Please edit the issue and provide the channel as `@handle` or `https://www.youtube.com/@handle`.');
+            }
+
+            // Restore original casing of the handle
+            const pick = handles[0];
+            const handle = [...text.matchAll(new RegExp(`@${H}`, 'gu'))].map(m => clean(m[0]))
+              .find(h => h.toLowerCase() === pick) || pick;
+
+            // ---------- Validation (API rules) ----------
+            const len = [...handle].length;
+            const validHandle = len >= 3 && len <= 30 &&
+              /^@[\p{L}\p{N}_.\-]+$/u.test(handle) &&
+              !/^@\d+$/.test(handle) &&
+              !/\.(com|net|org|de|io|be|tv|me|co)$/i.test(handle);
+            if (!validHandle) {
+              return notify('invalid-handle', `❓ The handle \`${handle}\` is invalid (3–30 characters; letters, digits, \`_\`, \`-\`, \`.\`). Please edit the issue and correct it.`);
+            }
+
+            // ---------- Extract + normalize video URL ----------
+            const vidRe = /(?<!music\.)(?:https?:\/\/)?(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?(?:[^\s)\]>]*&)?v=|shorts\/)|youtu\.be\/)([\w-]{11})/i;
+            const vm = body.match(vidRe) || issue.title.match(vidRe);
+            if (!vm) {
+              return notify('no-video', '❓ No evidence video found. Please edit the issue and add a link to a specific video (`youtube.com/watch?v=…`, `youtube.com/shorts/…` or `youtu.be/…`). Screenshots, channel or playlist links are not sufficient.');
+            }
+            const videoUrl = /shorts\//i.test(vm[0])
+              ? `https://www.youtube.com/shorts/${vm[1]}`
+              : `https://www.youtube.com/watch?v=${vm[1]}`;
+
+            // ---------- Fix issue title (replaces correctIssueTitle.yml) ----------
+            if (/@channelHandle/i.test(issue.title) || !issue.title.toLowerCase().includes(handle.toLowerCase())) {
+              const list = /warnlist/i.test(issue.title) ? 'Warnlist' : 'Blocklist';
+              await github.rest.issues.update({ ...repo, issue_number: nr, title: `Add ${handle} to ${list}` });
+            }
+
+            // ---------- Submit to API ----------
+            const payload = { channel_handle: handle, video_url: videoUrl, username: issue.user.login };
+            core.info(`Payload: ${JSON.stringify(payload)}`);
+            let res, resText;
+            for (let attempt = 1; attempt <= 3; attempt++) {
+              res = await fetch(process.env.API_URL, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload),
+              });
+              resText = await res.text();
+              if (![429, 500].includes(res.status)) break;
+              await new Promise(r => setTimeout(r, attempt * 15000));
+            }
+            core.info(`API ${res.status}: ${resText}`);
+
+            if (res.status === 200) {
+              await unlabel(LBL_FAILED);
+              await label(LBL_DONE);
+              await comment(`✅ **Submitted**\n\n| Field | Value |\n|---|---|\n| Channel | \`${handle}\` |\n| Video | ${videoUrl} |\n| User | @${issue.user.login} |\n\nYour submission will now be reviewed. Thank you!`);
+              await close('completed');
+            } else if (res.status === 409) {
+              await unlabel(LBL_FAILED);
+              await label(LBL_DONE);
+              await comment(`ℹ️ \`${handle}\` has already been submitted.`);
+              await close('duplicate');
+            } else if (res.status === 400) {
+              await notify('api-400', `❓ The API rejected this submission:\n\n\`\`\`\n${resText}\n\`\`\`\nPlease check the handle and video link and edit the issue.`);
+            } else {
+              // Server-side problem: label for the maintainer, no comment to the user
+              await label(LBL_FAILED);
+              core.setFailed(`API ${res.status}: ${resText}`);
+            }
