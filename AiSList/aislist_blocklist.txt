@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71512
+! Total Channels: 71514
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71528,3 +71528,5 @@
 @GoldenAthlete-f2k
 @music-f8c1j
 @TechCompassK7
+@mada_law_wolidt
+@bngstudiobf
