@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71711
+! Total Channels: 71710
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -52905,7 +52905,6 @@
 @mysterybytetech
 @aistory_kids11
 @SapuAngin-r8j
-@DailyDoseofScience_1
 @The_Shortcut_Lab
 @satisfactionoverload07
 @ivan.geoffrey
