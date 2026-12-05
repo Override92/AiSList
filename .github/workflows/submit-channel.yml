@@ -58,7 +58,7 @@ jobs:
 
             // ---------- YouTube Music: not supported ----------
             if (/music\.youtube\.com/i.test(text) && !/(?<!music\.)youtube\.com\/(@|watch|shorts|channel)|youtu\.be\//i.test(text)) {
-              await notify('music', 'ℹ️ YouTube Music is currently not supported by AiSList. Please only report regular YouTube channels.');
+              await notify('music', 'YouTube Music is currently not supported by AiSList. Please only report regular YouTube channels.');
               await close('not_planned');
               return;
             }
@@ -145,7 +145,7 @@ jobs:
             } else if (res.status === 409) {
               await unlabel(LBL_FAILED);
               await label(LBL_DONE);
-              await comment(`ℹ️ \`${handle}\` has already been submitted.`);
+              await comment(` \`${handle}\` has already been submitted.`);
               await close('duplicate');
             } else if (res.status === 400) {
               await notify('api-400', ` The API rejected this submission:\n\n\`\`\`\n${resText}\n\`\`\`\nPlease check the handle and video link and edit the issue.`);
