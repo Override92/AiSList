@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71702
+! Total Channels: 71701
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -41815,7 +41815,6 @@
 @Roran-Fantasy
 @ThriftyMaureen
 @softcatvideo
-@BlackSoulCinema
 @monaco-soul-stories
 @YardDubStation
 @aixiaobao
