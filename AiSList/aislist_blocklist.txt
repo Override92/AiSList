@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71768
+! Total Channels: 71778
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71784,3 +71784,13 @@
 @ShadowChapterAudio
 @LevelVerse-u8m
 @HumanGalacticEmpire
+@SaintAdam01
+@AudioBookRise-US
+@DiariesInfidelity
+@weirarch
+@RedditCheatingChronicles-m9p
+@SkSadik124
+@HFYSciFiTruths
+@HumanStarborn-b6o
+@Tennistalk-e4t
+@TheNewOrderGlobal
