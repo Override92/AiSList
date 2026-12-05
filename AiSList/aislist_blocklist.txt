@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71718
+! Total Channels: 71715
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -67621,7 +67621,6 @@
 @AzureBloxYT
 @21stcentertainment
 @ReelTheory-h2w
-@calebholcomb-k8p
 @a4-efx
 @CutawayHome
 @shyrukiduniay
@@ -67914,7 +67913,6 @@
 @BarryBits
 @DedaandTyler
 @Smigski
-@Life_On_Different_Planets
 @DeadliestChapters
 @TheHiddenFather-b1e
 @felunu
@@ -67969,7 +67967,6 @@
 @ThuyHoang-xg2xu
 @CosmicNights-g1u
 @MidwatchHistory
-@WhatWillAIDoIf
 @StickbyHistory
 @MedievalFantasyMelodies4u
 @ThePsychologyWithMe
