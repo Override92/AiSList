@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71704
+! Total Channels: 71706
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71720,3 +71720,5 @@
 @themissingfile
 @monumental.2
 @redartmedialab
+@f.aseries1718
+@cinebruteai
