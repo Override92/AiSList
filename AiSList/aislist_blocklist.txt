@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71690
+! Total Channels: 71689
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -18810,7 +18810,6 @@
 @Psychfeelings
 @magecrypto420
 @AiyunMusic
-@TheOakenMug
 @hometowntavern
 @TavernPulse
 @Mirthhall
