@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71713
+! Total Channels: 71712
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -10957,7 +10957,6 @@
 @SciFiAdventureX
 @ScienceFictionUPR
 @FantasyWorld-StudioX
-@hindinurseryhhymes
 @stickcomedytime
 @nationfilmsstudio
 @marshalltr-t
