@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71701
+! Total Channels: 71700
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -42395,7 +42395,6 @@
 @MamaCatsDiaryJP
 @AuroraStudioUS
 @1950sAmericanaDreams
-@cdramaaiid
 @JY-KK07
 @AnatolianTunes
 @endroxia41
