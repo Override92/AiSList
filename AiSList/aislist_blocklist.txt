@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 71712
+! Total Channels: 71711
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -26787,7 +26787,6 @@
 @%ED%95%9C%EB%B0%98%EB%8F%84_%EB%B0%B1%EA%B3%BC%EC%82%AC%EC%A0%84
 @DrazExplains
 @HumanlyExplains1
-@thepast-k9f
 @Stickuria
 @TPDossierYT
 @StickifiedExplains
