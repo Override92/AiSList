@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72367
+! Total Channels: 72376
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72383,3 +72383,12 @@
 @AIHORMUSIC-k5k
 @markrespawns
 @AiCoverNavo
+@EmpireAtlasWorldMaps
+@Alex-c2c3w
+@Quvromeki
+@FiresidePostcards
+@PrimeMetricHQ
+@HankDoyleMowersYT
+@GuiaGeekofc
+@Top5-Best-pk
+@BrickByDay
