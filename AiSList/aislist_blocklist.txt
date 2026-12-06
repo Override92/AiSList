@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72332
+! Total Channels: 72331
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -63445,7 +63445,6 @@
 @FoundedOnNothing
 @VrossaStudios
 @rise_of_Giants7
-@EmpireFilesyt78
 @GoldenScopeCinema
 @OriginsToons
 @oliver_b4893
