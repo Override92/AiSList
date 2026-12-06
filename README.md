@@ -31,15 +31,15 @@ Don't forget to set your username in the settings.
 
 | Rank | Contributor | Contributed Channels |
 |------|-------------|---------------|
-| 🥇 1 | [@Thibaultmol](https://github.com/Thibaultmol) | 16787 |
+| 🥇 1 | [@Thibaultmol](https://github.com/Thibaultmol) | 16789 |
 | 🥈 2 | [@crazypillx](https://github.com/crazypillx) | 10874 |
-| 🥉 3 | [@www2](https://github.com/www2) | 5527 |
+| 🥉 3 | [@www2](https://github.com/www2) | 5531 |
 | 4 | [@Robert Ivens](https://github.com/Robert%20Ivens) | 4915 |
-| 5 | [@magikarp](https://github.com/magikarp) | 3171 |
+| 5 | [@magikarp](https://github.com/magikarp) | 3189 |
 | 6 | [@FedupOfAI](https://github.com/FedupOfAI) | 2320 |
-| 7 | [@dv](https://github.com/dv) | 872 |
-| 8 | [@BallsMcTits](https://github.com/BallsMcTits) | 568 |
-| 9 | [@skepticman](https://github.com/skepticman) | 515 |
+| 7 | [@dv](https://github.com/dv) | 874 |
+| 8 | [@skepticman](https://github.com/skepticman) | 682 |
+| 9 | [@BallsMcTits](https://github.com/BallsMcTits) | 568 |
 | 10 | [@Beavermafia](https://github.com/Beavermafia) | 477 |
 
 <!-- LEADERBOARD:END -->
