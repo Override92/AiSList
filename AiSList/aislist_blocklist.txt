@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72297
+! Total Channels: 72307
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72313,3 +72313,13 @@
 @WhereHistoryRests
 @SadiesWesternTales
 @edo_rekishi
+@Lumeriq-f6t
+@AutoEssentialsUS
+@Fylqareth
+@Elvarique-n8e
+@Uqvarielle
+@TenosaMuraipa
+@SacredCatholicChantsHymns
+@quasarbox12
+@SketchyFacts-r7b
+@PrimalParadox-h3t
