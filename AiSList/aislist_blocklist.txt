@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72358
+! Total Channels: 72367
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72374,3 +72374,12 @@
 @UramiHulasi
 @CompraCerteraES
 @OneDayinRome
+@Mapsodia
+@Hypothetica246
+@TooOddtoFake
+@MapBoundHQ
+@MotivationAnimationed
+@primeGMR-z9t
+@AIHORMUSIC-k5k
+@markrespawns
+@AiCoverNavo
