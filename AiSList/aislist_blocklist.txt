@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72198
+! Total Channels: 72208
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72214,3 +72214,13 @@
 @SacredCalm-v8n
 @sleepnchill-k1x
 @quark_quark
+@uchiha_darkness7
+@MegaTopPicks
+@AshveilAfterDark
+@GoldSovereign-l7k
+@GoldRaffine-i2r
+@GoldVerdi
+@GoldViennaX-b9b
+@Ivorquell
+@WoodEyeYt
+@ErdeUndEisen
