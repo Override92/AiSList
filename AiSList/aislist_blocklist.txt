@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72808
+! Total Channels: 72807
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -45141,7 +45141,6 @@
 @EDGY-IProductions-x6l
 @DigitalAlchemyChannel
 @aimotionhub.official
-@MythicAIStudio1
 @sceneberrystudio
 @cosmicnightmares123
 @LuminaAIFilms
