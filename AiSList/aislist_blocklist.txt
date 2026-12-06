@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72818
+! Total Channels: 72814
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -55106,7 +55106,6 @@
 @TheHumanHistory9
 @BeyondCivilization8
 @archaic-explains
-@Dr.Charlesus
 @StickAgeYT
 @TaleOfficer
 @TheCaveSketch
@@ -55124,7 +55123,6 @@
 @TrueNorthPrepared2
 @OfficialVyronex
 @FrankDobbins1
-@Dr.Anthonyus
 @B%C3%B3vedaHist%C3%B3rica
 @AmishGardeningwithElias
 @SuccessMindset-e8w
@@ -55167,7 +55165,6 @@
 @TheDelRasmussen
 @FactWizard021
 @zerosumaudit
-@PaidinSilver
 @TheUntoldHistorySecret
 @Queenstone-l5m
 @Dr.DavidCollins-tv
@@ -55201,7 +55198,6 @@
 @DeeExplains63
 @knowledgeofeli
 @Zee-Explain1
-@RaghuShortsHub
 @XamdiMaxamed34
 @Robert-Grant-1
 @spookzer
