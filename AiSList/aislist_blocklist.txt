@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72307
+! Total Channels: 72317
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72323,3 +72323,13 @@
 @quasarbox12
 @SketchyFacts-r7b
 @PrimalParadox-h3t
+@NordicWarArchives-x9u
+@UncleWolf-d7k
+@Icatmasasi
+@ThePolymathProject-q9u
+@BetterPicksAhead
+@spacesprout12
+@helpfulexpress
+@UnfoughtHistory
+@The.Abyss.Archives
+@pickdecide
