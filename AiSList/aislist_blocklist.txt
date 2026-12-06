@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72802
+! Total Channels: 72800
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -41400,7 +41400,6 @@
 @Officialadepatv1
 @BrickVisionPOV
 @suntvHindi-1
-@Aifuntv-00
 @AnimeSagaYt-l5b
 @Nabin_official01
 @MrCompoundUS
@@ -41803,7 +41802,6 @@
 @FamilytiesDrama-p9i
 @Toon2Real-s1s
 @bgmbottle
-@EthnicMusicSlavic
 @DNSessions_jp
 @BogdanUmbraTronului
 @EmiLiMusic1
