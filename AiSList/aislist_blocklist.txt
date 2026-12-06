@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72739
+! Total Channels: 72738
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -29043,7 +29043,6 @@
 @VictorianEraTales
 @Cozyghiblitales-t2p
 @GaonkiRasoi-f
-@%E5%BF%83%E5%8B%95%E6%BC%AB%E6%98%A0%E5%9D%8A
 @TheAIDramaRealm
 @Sgdramastories
 @StoryNovaAI-h7d
