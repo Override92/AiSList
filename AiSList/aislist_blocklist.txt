@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72317
+! Total Channels: 72318
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -63044,7 +63044,6 @@
 @HotelLobbyLoungeMusic
 @mellowcafebgm-PPP
 @jazznmuse-00
-@MYSTERYARCHITECTURE-l1u
 @BuiltStrange-p9x
 @AmazingFactzCorner
 @Itzzfactss
@@ -72333,3 +72332,5 @@
 @UnfoughtHistory
 @The.Abyss.Archives
 @pickdecide
+@thesnackfiles
+@couldhold
