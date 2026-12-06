@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72820
+! Total Channels: 72819
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -66329,7 +66329,6 @@
 @iamFat_Cat
 @TheMedicalMinuteUS
 @Stickytechyt
-@ScenevsScience
 @FoxyVixyTales
 @ocanaldojames4097
 @SomaSounds.06
