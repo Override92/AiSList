@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72339
+! Total Channels: 72341
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72355,3 +72355,5 @@
 @DoAlicerceaoTelhado
 @CapiFatos-i2l
 @DenysDavydovClips-m1w
+@gege-j2v5i
+@deeptrading-h
