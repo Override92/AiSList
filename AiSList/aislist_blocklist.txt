@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72396
+! Total Channels: 72405
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72412,3 +72412,12 @@
 @DepalJuki
 @WouldYouHaveLivedTV
 @ParutaKolap
+@8BitEngineering
+@Knowneath
+@qualiga12
+@bitewise-u2o
+@ModernDigitalGroup
+@Ingenionip%C3%B3n
+@a1bcver
+@snagswirl12
+@Aqvethra
