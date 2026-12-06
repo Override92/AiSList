@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72227
+! Total Channels: 72237
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72243,3 +72243,13 @@
 @Fenvoriel
 @EliteGadgetFinds
 @aferhuyger
+@lunarasleepchannel
+@YukopNumilas
+@Lightknows
+@GijsbertSRMangin
+@Hollivex
+@thereviewlabchannel
+@TheDrowsyAstronaut
+@HonestTake2.0
+@GadgetsShop-b8p
+@SmartByte-m6p
