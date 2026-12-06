@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72824
+! Total Channels: 72821
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -29211,7 +29211,6 @@
 @ChitchatFinance
 @Mr.ponzifraudfile
 @ApexWealthAmerica
-@EconInPlainSight
 @prashantparab2525
 @POVore
 @GlobalPolicyWatch12
@@ -31778,7 +31777,6 @@
 @Alpha-Mini-Drama
 @ALTER-t12
 @AncientAlps
-@artartai
 @ASMRWeekly
 @australiaorbit
 @AuthorCassieAlexander
@@ -67980,7 +67978,6 @@
 @SmartPickReviews-t6g
 @SuzetteMay-x7j
 @fight_flix
-@ProductUncoveredTV
 @megadocumentary-DT
 @TheFounderFiles-r8q
 @budgetpantryhub
