@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72237
+! Total Channels: 72247
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72253,3 +72253,13 @@
 @HonestTake2.0
 @GadgetsShop-b8p
 @SmartByte-m6p
+@AutomotiveWidgets
+@reviewcorner-y5g
+@ReviewZoneExpress2
+@TheHonestAuto1
+@reviewauthorityhub
+@TOP-PICKS-NOW
+@WuratPakela
+@Techreview-999
+@samplement704
+@ThePeakPicks101
