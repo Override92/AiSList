@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72802
+! Total Channels: 72801
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -34401,7 +34401,6 @@
 @LatidoNoir
 @ValhallaWarMusic
 @nivessamusic
-@nimie_da_mischievous
 @au_ra.lu_me
 @startheinsane9400
 @Loreweavertales
