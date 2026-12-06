@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72814
+! Total Channels: 72812
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -56481,7 +56481,6 @@
 @Ponniyan_AI_Vlogs
 @ZexEdit00
 @Noxyth-c8u
-@FruitsStoryonly
 @Fruitstoriesdrama
 @TinyAIKitchen-z1e
 @noorofislam-n2r
@@ -56726,7 +56725,6 @@
 @itsuncrocco
 @KimmyberiAI
 @aistor-z5j
-@VijaythakorYt1811
 @AtI-ERAHOP
 @Ferozerind
 @Enter-tainmentpk
