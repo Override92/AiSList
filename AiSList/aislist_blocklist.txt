@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72424
+! Total Channels: 72433
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72440,3 +72440,12 @@
 @TechReviewsEasy
 @AutomobileHub-26
 @sparca12
+@PropertyAtlasTV
+@StepByStepClips
+@howreallyvideos
+@Best-Choice-Arena
+@PickCircuit
+@AncientHumans-n4u
+@AkulaBuritna
+@TheHousePicks
+@Aliame-n9k
