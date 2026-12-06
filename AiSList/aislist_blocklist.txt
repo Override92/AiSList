@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72330
+! Total Channels: 72329
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -7598,7 +7598,6 @@
 @bodycamonrecord
 @штучниихіт
 @miniherosia
-@kdhblox
 @anhchanggiaithich
 @thermalrootcause
 @bibliyamusic
