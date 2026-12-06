@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72804
+! Total Channels: 72802
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -15524,7 +15524,6 @@
 @aImagix_studioss
 @Ai_Fi
 @AdaobisafricanFolktales
-@SourabhMamar
 @bowlofai
 @Stone_Shamrock
 @SaharaEchoMusic
@@ -16554,7 +16553,6 @@
 @midnightmanila-j4u
 @ThescienceBunker
 @AIKonovalov
-@Einfach-Logisch
 @Africaswildlife-k7e
 @NEUVERT
 @BlackJusticeLens
