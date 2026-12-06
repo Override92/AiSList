@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72797
+! Total Channels: 72787
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71536,10 +71536,8 @@
 @watchmidnightmike
 @TerrariumTech-s7j
 @ZoneRouge-f6c
-@GoldRitual-y4t
 @Nova8-t2q
 @KRDUET-d2f
-@GoldAureMint
 @curiocorner12
 @SFMusicStudioAI
 @BOOMZY-z5j
@@ -71549,7 +71547,6 @@
 @Timeless50sClassics-h7n
 @Jarviss-y7p
 @SuitTheBlues
-@GoldFormaX
 @CamshaftArray
 @IsItWorthItReviews-o4h
 @baru-d6o
@@ -71562,7 +71559,6 @@
 @OldiesMelody-f1w
 @GoldenOldies-e7c
 @GoldenRomance-q6j
-@cednarciso71
 @ForeverOldies12
 @GoldenOldiesMelody
 @ForeverOldies1221
@@ -71574,7 +71570,6 @@
 @Disco80sRewind86
 @music-g6b1p
 @DiscoMemories-h2
-@Thentom-z6n
 @NSS_Stories-16-DEC
 @iqraummeammaransari
 @%E3%83%87%E3%82%B8%E3%83%A9%E3%83%9C%E7%A0%94%E7%A9%B6%E6%89%80
@@ -71582,7 +71577,6 @@
 @MegaMitti-85
 @ASGhibli-g1c
 @Melodfy-i1j
-@IkantuLohan
 @DecisionsThatMatters
 @PeacefulGhibliCountrysideLife
 @syshack1
@@ -71595,16 +71589,12 @@
 @KaufPilot-k3u
 @StudioSoulfree
 @KPOPCONN
-@GoldThrive
 @RedBraceletMusic
 @TheLoneCrater
-@RankThePaws-24
 @PlotlessPlanet-Science
 @commergo12
 @Future-flux
 @lumaWhisperStudio
-@GoldNomina
-@GoldWellness-z9t
 @GoldReson-b5i
 @GoldVibrance
 @Sflix2Movies
