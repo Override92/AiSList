@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72818
+! Total Channels: 72817
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -54724,7 +54724,6 @@
 @VelvetReelsDrama
 @AncientGreece-p9d
 @SaveWithAnnie
-@starboundwomanhfy
 @JuanZargar
 @HFYSpaceOrcs-v9w
 @Fallout-Lab
@@ -54732,7 +54731,6 @@
 @EchoesofElvis-k1e
 @ThronesAmongStars
 @veksooo
-@EvertoldStoriesOfficial
 @ParisNeverAges
 @TheFountainPenScout
 @mayasatojapanese
@@ -72834,3 +72832,4 @@
 @eniolababajide-q8n
 @griotbykd_history
 @deadcircusyt
+@baekx-strike
