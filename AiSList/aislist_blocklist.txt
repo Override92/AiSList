@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72040
+! Total Channels: 72050
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72056,3 +72056,13 @@
 @DarkPantheon-w9i
 @EmmetHedrick
 @aircraft_101
+@NavalHighCommandWW2
+@EndlessNightmares-l9l
+@WeaponsCard
+@BornBackHistory
+@WaldenLostFiles
+@Extincttoday-c1w
+@mindmathhh
+@UntoldWildChannel
+@FossilVault-my7
+@scarlettuc3
