@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72801
+! Total Channels: 72800
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -58676,7 +58676,6 @@
 @curiousjourneyspace
 @thereckoningbegins-x7d
 @retrofuturaofficial
-@atladotempo
 @Gado-GadoClips-o1b
 @HistoriansFront
 @PastinMinutes-i8j
