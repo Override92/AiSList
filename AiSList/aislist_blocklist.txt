@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72644
+! Total Channels: 72654
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72660,3 +72660,13 @@
 @japanese_horror_story
 @schzul
 @HeistlineDocs
+@PapercraftPast
+@Clashof-h8r
+@TimeLayersFilms
+@AnimasiSurvival
+@RareRevenge-t7r
+@theubcaiguy
+@waggletail12
+@SmartConsumerGuides
+@BestonGadgets
+@SunshineDocket
