@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72674
+! Total Channels: 72672
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -20360,7 +20360,6 @@
 @soulstoriesorg
 @HoaStories-k8
 @neighbordisputestories
-@caughtoncam009
 @HOAStories-10M
 @HoaHieStories
 @HOAstoriesAI
@@ -20400,7 +20399,6 @@
 @corelashkenazi
 @Mega4gus
 @the_house_ofaroma
-@AiEnglishstory-j2k
 @Akbhai-zx
 @Cutekitten-m4k
 @HassanGhallu-c3u
