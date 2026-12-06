@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72800
+! Total Channels: 72799
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -42084,7 +42084,6 @@
 @sabor-latino-radio
 @LumiWispsalada
 @DarkMatterDailyPublisher
-@shelfreadyamerica
 @BollywoodAIDance
 @aoaistudio
 @NeonCircuitFM-ntv
