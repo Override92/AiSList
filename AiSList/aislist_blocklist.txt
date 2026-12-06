@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72806
+! Total Channels: 72804
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -1326,7 +1326,6 @@
 @modernfactoryinsight1
 @modernfactorysecrets-john
 @factorytourprocess
-@modernfactoryprocess-hq
 @insideeveryfactory
 @insidethefactory3.0
 @modernfactoryinsights1102
@@ -31289,7 +31288,6 @@
 @ProcessingAuditor
 @Cartridge-Graveyard
 @arcaneapothecary
-@fileandfield
 @BriefAero
 @IronDoctrine1
 @carcarecompare777
