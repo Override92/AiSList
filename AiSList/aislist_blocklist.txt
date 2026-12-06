@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72795
+! Total Channels: 72785
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71595,21 +71595,15 @@
 @commergo12
 @Future-flux
 @lumaWhisperStudio
-@GoldReson-b5i
-@GoldVibrance
 @Sflix2Movies
-@GoldAria-d7k
 @MasterAntonioArt
 @doctorpause
-@abcverju
 @flickerfin12
-@KanarBesad
 @baronbargain12
 @thriftytails12
 @DevisserSRSchuyler
 @ChooseLikeaPro
 @LePointCle-t4r
-@YubanLopes
 @AliDealsWorld
 @fitgearpickss
 @SubmittedForApproval
@@ -71622,15 +71616,11 @@
 @SpiritualTalks-c3q
 @AuraVerc
 @ModuloReviews
-@GoldMadrid-d4r
-@GoldAureSovereignty
-@GoldAltura-w1k
 @homeshortlist
 @TechDealsHub0
 @PixelPirateMusic
 @Mathora_0
 @AstrumEarth
-@GoldAurelioX
 @Mearge-i1z
 @HumanityProtocol-HP
 @EarthsideHFY
