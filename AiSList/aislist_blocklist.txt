@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72335
+! Total Channels: 72333
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -6759,7 +6759,6 @@
 @wyobrazsobiewszechswiat
 @piotrwegielek
 @ScaleHub-i5z
-@xD_Process
 @AIShortMovie-p7c
 @AIMusicKyra
 @TheKindSoul379
@@ -6772,7 +6771,6 @@
 @RMaddowDailyLiveNews
 @WonderlyAI
 @pintocreation2745
-@RebelBars
 @溫馨講故事
 @LearnAiWithNakshatra
 @AIBubbleShop
