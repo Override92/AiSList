@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72806
+! Total Channels: 72805
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -69789,7 +69789,6 @@
 @hypotheticareal
 @CartoonnimeCentral
 @cjexplainsgaming
-@VenkatesshBodhaa
 @Obscuriumtells
 @OddsAndBytes
 @RenegadeBit
