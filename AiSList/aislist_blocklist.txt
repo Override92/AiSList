@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72803
+! Total Channels: 72802
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -46206,7 +46206,6 @@
 @c.note_official
 @VoxSacraOfficial
 @silverriot_ecr
-@Tolkien.Untold
 @melodyboxhub
 @softghiblistories27
 @Lysonaevision
