@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72287
+! Total Channels: 72297
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72303,3 +72303,13 @@
 @BestTechReview-p4g
 @AminiaSRCongo-s9d
 @toolistry12
+@cleansify12
+@MaryDeveloperHere
+@YardorGarbage
+@shopara12
+@UnamipaHosel
+@EkopanJuliman
+@OkilaNurani
+@WhereHistoryRests
+@SadiesWesternTales
+@edo_rekishi
