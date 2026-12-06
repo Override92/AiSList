@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72813
+! Total Channels: 72814
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -50766,7 +50766,6 @@
 @letzteloyalitat
 @roseecarlatee
 @Chronalia
-@redledger0
 @LittleBeanfilms
 @PleaseStopFilms
 @amiuxmediafilms
@@ -72829,3 +72828,5 @@
 @MiluTech-g9l
 @CelebrityChemistry-l7x
 @rapperswood
+@평양-냉면
+@heroereal
