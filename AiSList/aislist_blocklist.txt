@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72634
+! Total Channels: 72644
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72650,3 +72650,13 @@
 @cuprio-ai
 @Jongie_film
 @ggrtoontv
+@class37toon
+@FrankGallagherUS
+@AI-STORE-5555
+@Grover-v9v
+@AiLabokoikoi
+@TrustTheProcess-m5h
+@horrorsig
+@japanese_horror_story
+@schzul
+@HeistlineDocs
