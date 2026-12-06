@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72654
+! Total Channels: 72664
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72670,3 +72670,13 @@
 @SmartConsumerGuides
 @BestonGadgets
 @SunshineDocket
+@StatesInsight-m1x
+@SimplyHarmonicOfficial
+@Topzario
+@NicoTech-e9v
+@weIcometoamerica
+@quirklet12
+@curiouscarts12
+@artikelvergleich12
+@produitopia12
+@bestunder1000
