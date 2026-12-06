@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72819
+! Total Channels: 72817
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -36744,7 +36744,6 @@
 @Lowfire-History
 @History_Whisper8
 @SleepyTimeHistory11
-@NightfallHistoryHub
 @QuietHistory-1
 @LanternHoursHistory
 @historytime.elsjjer
@@ -44802,7 +44801,6 @@
 @enemovies5
 @dust-saddle
 @insideplans
-@다음생엔고양이다
 @月聲計畫
 @freyvessa
 @阿卿-8663
