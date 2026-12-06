@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72347
+! Total Channels: 72348
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72363,3 +72363,4 @@
 @TheSmartFive69
 @XeratJulinas
 @RobinYuhanis
+@tamies_tv
