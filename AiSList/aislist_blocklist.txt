@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72499
+! Total Channels: 72498
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -11617,7 +11617,6 @@
 @anshujha0098
 @LeavemealoneIamRelaxing
 @WhitePandaStories
-@VloggerBabloo
 @CatLoafClub
 @K.kirashima
 @HrishikeshRoyOfficial
