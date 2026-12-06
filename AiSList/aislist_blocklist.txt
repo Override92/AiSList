@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72805
+! Total Channels: 72804
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -11247,7 +11247,6 @@
 @AI-Jazz-Playlist
 @vorixYT
 @EarthSaveScienceCollaborative
-@nostalgiekuss
 @hardware-b2n
 @miniasmr-x
 @itsmyself
