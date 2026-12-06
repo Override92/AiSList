@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72823
+! Total Channels: 72825
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72839,3 +72839,5 @@
 @russiansto
 @睡前聽完一本書-t3v
 @dreamyhandsstudio-fx
+@arabicmusicdance-b9g
+@歲月從容
