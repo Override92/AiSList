@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72792
+! Total Channels: 72794
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72808,3 +72808,5 @@
 @primetimesatirehub
 @legaluntil
 @jazzporchambiencemusic
+@rifforavaleofficial
+@outdoor_survivor
