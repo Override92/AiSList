@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72888
+! Total Channels: 72898
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72904,3 +72904,13 @@
 @LorienVale-x1q
 @echoes-of-the-forest
 @CelticWaves
+@FirelightRealms
+@ValeofAldenmoor
+@SonaireAmbience
+@Alices_Dream_007
+@wintersnowserenity-28
+@AfterglowJazz-cozy
+@EmberWindow4K
+@CozyMomentsRoom
+@DavidImGuitar
+@HarmoniedeFoi
