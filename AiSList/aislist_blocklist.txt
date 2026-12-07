@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72720
+! Total Channels: 72722
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72736,3 +72736,5 @@
 @sapiensmind1
 @natebellstories
 @folkandfang
+@themoneyfiles-yts
+@framesofsonu
