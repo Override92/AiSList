@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72750
+! Total Channels: 72740
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -69847,7 +69847,6 @@
 @ENIGMAAERIS
 @SoulfireRock-f2c
 @shenztech
-@MidnightRiff-f3e
 @antike.chroniken
 @SchlafloserHistorikerHub
 @ViolinDeepVibes
@@ -72104,10 +72103,6 @@
 @sirshopalot12
 @MarweSRJakande
 @buyrightnow12
-@Shaverves
-@AsanumiKalop
-@agigihuy
-@RatihKimelia
 @HarariInsights-n2f
 @TheBrainDeli
 @deepskyline-n6q
@@ -72116,8 +72111,6 @@
 @techfiesta12
 @comparandoconcuidado12
 @vistalyn121
-@XaberaPanas
-@Blyqorin
 @ArloWhimsy
 @KitchenGuideUSA-2
 @ToolsTaleGlobal
@@ -72133,15 +72126,12 @@
 @MaryDeveloperHere
 @YardorGarbage
 @shopara12
-@UnamipaHosel
 @EkopanJuliman
-@OkilaNurani
 @WhereHistoryRests
 @SadiesWesternTales
 @edo_rekishi
 @Lumeriq-f6t
 @AutoEssentialsUS
-@Fylqareth
 @Elvarique-n8e
 @Uqvarielle
 @TenosaMuraipa
