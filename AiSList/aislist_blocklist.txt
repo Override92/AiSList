@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72939
+! Total Channels: 72938
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -42891,7 +42891,6 @@
 @CyberNuMetal
 @WhyJapanLocal
 @iainfinitaoficial
-@AidolSTAROFF
 @globalnovelinhas
 @OnnaSea
 @FoolishJester-u8i
