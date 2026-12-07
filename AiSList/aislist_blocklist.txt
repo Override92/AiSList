@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72940
+! Total Channels: 72939
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -25869,7 +25869,6 @@
 @YorgunKalbim-v7o
 @TheGuidedAvoidant
 @quietjazzrooms
-@MarkRoberts-w3k
 @AIFlavorStudio
 @novelrextv
 @FishermanSculley
