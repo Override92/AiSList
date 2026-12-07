@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72754
+! Total Channels: 72752
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -50820,7 +50820,6 @@
 @FactLens21
 @theaibeststories
 @NorthShelfPicks
-@WhatWouldHappenSci
 @StaticNoirTV
 @kinlore.official
 @o_sabio_sabia
@@ -50904,7 +50903,6 @@
 @sae9x_official
 @MrVezora
 @Aljaafarladjamatli16
-@frutix._0
 @OceanStrain
 @bildbeweis
 @NeonEclipse-r6z
