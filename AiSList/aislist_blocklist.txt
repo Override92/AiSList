@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72752
+! Total Channels: 72751
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -2064,7 +2064,6 @@
 @cat_pandakitten98
 @akilkhan-o1t
 @sanidahiya-h3s
-@islamicshorttv75
 @nope.1-k3o
 @teamoffgaibandha
 @cartooncraft-e4l
