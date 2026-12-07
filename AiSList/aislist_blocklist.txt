@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72934
+! Total Channels: 72933
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -48301,7 +48301,6 @@
 @FamilyRevengeStoriesUS
 @PASTINCOMMAND-q7e
 @MetaPuppet
-@PsychBackstage
 @AFRICANSTORIESBYMARA
 @Life_science-p4b
 @NovaFrontierChronicles13-n
