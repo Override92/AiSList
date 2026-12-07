@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72748
+! Total Channels: 72749
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72764,3 +72764,4 @@
 @toptalk-k5n
 @rockpicsai
 @survive-the-past-f8q
+@과학적뇌절
