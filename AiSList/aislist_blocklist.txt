@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72935
+! Total Channels: 72934
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -47740,7 +47740,6 @@
 @CANALDASAUDADE
 @shypotato.studio
 @whisperingwavessounds-l7s
-@1000manwonstudio
 @AvelisseDrama123
 @arlenebooktok
 @MaeveMourne
@@ -47909,7 +47908,6 @@
 @MafiaAfrokoreanStories
 @WASPER99
 @AfroKDailyz
-@Topzyreal
 @AfroKoreanConfessionsTV
 @StrangeUpgrade
 @AfroKoreanStories-TV
@@ -72951,3 +72949,4 @@
 @retrotechstoriestrs
 @ajanish1106m7j
 @whatifwizzz
+@neonoireseoul2099
