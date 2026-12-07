@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72722
+! Total Channels: 72721
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -31518,7 +31518,6 @@
 @afroprimetv1
 @revelationofchrist
 @golujholucomedy
-@theyytknow
 @lo-fi-leo
 @oddlystickmannnn
 @quick_bite_kitchen_recipe
