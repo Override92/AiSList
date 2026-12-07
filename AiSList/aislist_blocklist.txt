@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72710
+! Total Channels: 72712
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72726,3 +72726,5 @@
 @totlatalk
 @cronicashfyespanol
 @hfyrelatosepicos
+@tatertron-tv
+@horbuchuniversum-m4j
