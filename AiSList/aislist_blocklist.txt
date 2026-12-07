@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72721
+! Total Channels: 72720
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -16465,7 +16465,6 @@
 @KingCristianoTV
 @GearRise
 @usafinancialdocumentary
-@MiraShyamhub
 @FactoryFocus360
 @NextGenFactoryWorld
 @Process_to_Product
