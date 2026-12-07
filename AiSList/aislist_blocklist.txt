@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72741
+! Total Channels: 72739
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -45188,7 +45188,6 @@
 @LoreTone1
 @HomeBottego
 @theracingguru3271
-@SoulOfStoriess
 @LorneEcho
 @FlixVibes500
 @UnrealRealitiesYT
@@ -45374,7 +45373,6 @@
 @StarStoryUSA-v7k
 @ChiomaHappiness-v8f
 @ChotuCartoonTV-e3n
-@ChrioAiBible
 @ChukuwdumJuliet
 @comedy-pi6w
 @CiliaAfricanTales
