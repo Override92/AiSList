@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72931
+! Total Channels: 72940
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72947,3 +72947,12 @@
 @WhyMenDoThat
 @reggaekingx
 @ayush_raj1418
+@JoseAI11
+@ChatTantrum
+@HelloBitsy
+@thebeigeyears
+@iffydays
+@CardboardBros1
+@PalmenPlantage
+@MatFacts-u5n
+@MindGlitchAnimated
