@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72721
+! Total Channels: 72720
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -50491,7 +50491,6 @@
 @deemix-dee
 @dayerofilm
 @mrrajkotiofficial7622
-@ringsidedebates
 @HumanityRising-x8g
 @EthanReads-p2o
 @FactoFine-e4o
@@ -63392,7 +63391,6 @@
 @tinndtorch
 @moneysimyt
 @사건잇슈
-@thedarkfiles-dp
 @인생15초컷
 @觉醒剧社
 @frontiereeternelle
@@ -72737,3 +72735,4 @@
 @ww2warshiparchive
 @sapiensmind1
 @natebellstories
+@folkandfang
