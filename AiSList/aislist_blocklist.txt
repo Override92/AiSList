@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72942
+! Total Channels: 72940
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -21580,7 +21580,6 @@
 @SunsetDuet-q9j
 @RootsRevivalMusic-j7m
 @ViralBeatsAI
-@ByteBeat_Lab01
 @MicPROStudios
 @cliquebeats
 @ReggaeVibesHub
@@ -22808,7 +22807,6 @@
 @mysticaladdin_stories
 @Winpang25
 @WhispersofMartha-8
-@Oladoja-m1l
 @Hendytsle
 @Cute-Pet-365
 @gamozystudio
