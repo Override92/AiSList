@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72936
+! Total Channels: 72935
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -47427,7 +47427,6 @@
 @Little-Ink-Man
 @AFTERHUSH-x1c
 @QuiteGritfilms
-@rooktries
 @alexexplainsInvesting
 @TheDayZeroShow
 @BigMaybeStudio
