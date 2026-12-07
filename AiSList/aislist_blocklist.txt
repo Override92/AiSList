@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72869
+! Total Channels: 72879
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72885,3 +72885,13 @@
 @ParkersPages
 @SpeakEnglishWithThomasAndGrace
 @ObjectHaveStories
+@English-with-Selena
+@EnglishEasyPractice
+@EnglishAchieversHub-x4c
+@MeryamAli-m1r
+@dawei-f5r
+@SpeakUpSessionsEnglishPodcast
+@PursuitSignal
+@EnglishPodcastUnleashed
+@PattesEtPalettes
+@EnglishStoryReadings-662k
