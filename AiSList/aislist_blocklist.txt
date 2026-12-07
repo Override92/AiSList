@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72939
+! Total Channels: 72937
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -22108,7 +22108,6 @@
 @NillsAIHub
 @MZEYES-3
 @animated-aura-10
-@SeedtoTreee
 @Aihomegeniuss
 @Petalloop_asmr
 @AiQueenx
@@ -41983,7 +41982,6 @@
 @Musical_100ng
 @wedandmore
 @TheSilentFather-i3e
-@psychclems
 @YourMoneyBuddy-official
 @OldieRadioReal
 @ihsancolank
