@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72747
+! Total Channels: 72744
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -54705,7 +54705,6 @@
 @SilasBoone10
 @SkincareWithEmiko
 @PobredeJuizo-ofc
-@StatesVison
 @InsideTheArmor
 @InsideTheAmish
 @AncientDNADecoded
@@ -55092,7 +55091,6 @@
 @TheUntoldHistorySecret
 @Queenstone-l5m
 @Dr.DavidCollins-tv
-@StickStoriessss
 @TomCallahan-x5m
 @Forge.2050
 @drstevecollins
@@ -55137,7 +55135,6 @@
 @Curivooffical
 @axenpov
 @humanexe-m8h
-@Dangermation
 @AnthonyParetta
 @A.PoulMiller
 @HardTimesHandbook1
