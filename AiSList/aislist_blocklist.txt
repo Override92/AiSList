@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72751
+! Total Channels: 72750
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -65119,7 +65119,6 @@
 @BuildersRadar
 @SYNODI12
 @Happiness-444
-@Africanstoryverse-dbs
 @robobeastbattle
 @ternward-music
 @ARCSOUNDST
