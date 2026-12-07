@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72749
+! Total Channels: 72748
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -26717,7 +26717,6 @@
 @ElliottCarver-e8y
 @AnimeHeartstrings-e5c
 @MindStickly
-@nasadocumentary-x9n
 @CuriousEchoes-j4b
 @FinanceCasual-g2l
 @WW2Rewind-i6d
