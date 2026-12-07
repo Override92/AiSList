@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72841
+! Total Channels: 72850
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72857,3 +72857,12 @@
 @EnglishPodcastEasy-m4h1
 @Italiano_vivo
 @cinepals90
+@CinemarGolpo
+@EnjoyEnglishTalks
+@Inkhistory97
+@BuiltThisWay-j6e
+@MoveToReal
+@ChapterbyChapter-m1r
+@livingenglishpodcast
+@LegendVoiceJPOP
+@inkstory97
