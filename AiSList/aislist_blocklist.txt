@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72785
+! Total Channels: 72775
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -66575,7 +66575,6 @@
 @aicretorhud
 @Tirangahub-1
 @ShonaShortsOfficial
-@sheru_bhai_2010
 @kumarsk2124
 @AI.CardboardStudio
 @dolphinbabyforall
@@ -71621,7 +71620,6 @@
 @PixelPirateMusic
 @Mathora_0
 @AstrumEarth
-@Mearge-i1z
 @HumanityProtocol-HP
 @EarthsideHFY
 @AdrianStories-v5t
@@ -71635,7 +71633,6 @@
 @UnspokenChapters3-m9t
 @StarlitPages-k3v
 @SciFiSpaceStories-g2t
-@GoldLiminal
 @BetterSelfAudiobooks7
 @JishinAudiobook
 @AlienRedditStory
@@ -71666,14 +71663,10 @@
 @DailyRevengeDiaries-f9l
 @Globaldailybrief-t3v
 @Sophiesecrets-p8t
-@V%C3%A9rticeCinco
-@DadanMorani
 @ParasiteBirds
 @HIDDENINPLAINSIGHT0-g8y
 @SketchyMoneyHQ-b5w
 @navigatornook12
-@AvubaNamulis
-@awerferiku
 @PixelTechReportSS-e4c
 @Apex-Galaxie
 @asbiula
@@ -71686,7 +71679,6 @@
 @MrQueenUs
 @qualitycorner12
 @bgnuiyre
-@a3bcjuikoe
 @nextgenfinds772
 @ThePowerOfHumanity-l7b
 @HotAmazonFinds
@@ -71707,13 +71699,11 @@
 @T%E1%BB%95ngT%C3%A0iNg%C3%B4nT%C3%ACnh-d4w
 @HumanStarborn-g2h
 @TheFrontlineBrief-d3d
-@AngleCristal
 @TechSpherePro-n9t
 @michaelexplainss
 @EstandarProfesional
 @trendbite12
 @AutomotiveFinds
-@AutoGearInsider
 @RinconUtil-m9p
 @ElAlambiqueModerno
 @TerminalLaw-j5r
