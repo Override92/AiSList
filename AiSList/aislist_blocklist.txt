@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72703
+! Total Channels: 72702
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70885,7 +70885,6 @@
 @ORBIS-o1r
 @PigeonSim-h5n
 @BikeZone-j5s
-@AvengerPrime-w1j
 @Gear-vs-Gear
 @InfiniteTomorrowAI
 @hypetech
