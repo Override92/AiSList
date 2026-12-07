@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72753
+! Total Channels: 72752
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -7149,7 +7149,6 @@
 @Processory-l7g
 @FactoryProcessAI50
 @IndustrialInsiderGlobal
-@Behindprocess07
 @Rowmaxo
 @behindthefactory1
 @NextGenDigitalSystem
