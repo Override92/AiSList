@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72879
+! Total Channels: 72878
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -58119,7 +58119,6 @@
 @HumanLegendsUnbound
 @EchoesofEarth-e7x
 @DeathworldEchoes-w3u
-@MrRehman-y2c
 @LovingThisFood
 @HFYALERT
 @TheSolChroniclesHFY
