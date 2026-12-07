@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72750
+! Total Channels: 72749
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -54269,7 +54269,6 @@
 @aifruits.stories
 @FASFarmAcreStories
 @Ai_fruit_maker
-@BattlefieldDebrief
 @BardFrame
 @LifeTurns888
 @AIFruitVideos-l9g
