@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72942
+! Total Channels: 72941
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -12370,7 +12370,6 @@
 @vanhoile-b5g
 @swietabiblioteka
 @szepczacewierzbyspia
-@niezwyklepociagi
 @cienslawy
 @milczacekrolestwa
 @imfonia
