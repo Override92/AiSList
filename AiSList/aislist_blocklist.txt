@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72704
+! Total Channels: 72703
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -62339,7 +62339,6 @@
 @EverydayProduct-Reviews
 @Catherine-Broome
 @echoestales-u1s
-@wealthnextdoor1
 @여부세요-p6u
 @FosilPedia
 @StoryMovieRecapOfficial
