@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72748
+! Total Channels: 72747
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -27641,7 +27641,6 @@
 @rankingguyreai
 @ProfesorFauna
 @MindfulPawsPsychology
-@Cognipaws
 @everydaymindsyt
 @DaReflectionX
 @Chill-Dude-Unpacks
