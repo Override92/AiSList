@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72724
+! Total Channels: 72723
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -7185,7 +7185,6 @@
 @FlorksHabit
 @BhooBhookidz
 @TacticalHour
-@BuriedFix
 @DailyNewsFrontline
 @mpelembe
 @KRB_761
