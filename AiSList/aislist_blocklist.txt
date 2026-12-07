@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72751
+! Total Channels: 72752
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72767,3 +72767,4 @@
 @oycafricastory
 @tired2026
 @땅따먹지도
+@endlessfrontiertales
