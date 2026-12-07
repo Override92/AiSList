@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72702
+! Total Channels: 72704
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72718,3 +72718,5 @@
 @hfyrelatosepicos
 @tatertron-tv
 @horbuchuniversum-m4j
+@ottosheiztipps
+@tabtwits
