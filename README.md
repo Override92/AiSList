@@ -31,11 +31,11 @@ Don't forget to set your username in the settings.
 
 | Rank | Contributor | Contributed Channels |
 |------|-------------|---------------|
-| 🥇 1 | [@Thibaultmol](https://github.com/Thibaultmol) | 16789 |
+| 🥇 1 | [@Thibaultmol](https://github.com/Thibaultmol) | 16794 |
 | 🥈 2 | [@crazypillx](https://github.com/crazypillx) | 10874 |
-| 🥉 3 | [@www2](https://github.com/www2) | 5531 |
+| 🥉 3 | [@www2](https://github.com/www2) | 5536 |
 | 4 | [@Robert Ivens](https://github.com/Robert%20Ivens) | 4915 |
-| 5 | [@magikarp](https://github.com/magikarp) | 3189 |
+| 5 | [@magikarp](https://github.com/magikarp) | 3190 |
 | 6 | [@FedupOfAI](https://github.com/FedupOfAI) | 2320 |
 | 7 | [@dv](https://github.com/dv) | 874 |
 | 8 | [@skepticman](https://github.com/skepticman) | 682 |
