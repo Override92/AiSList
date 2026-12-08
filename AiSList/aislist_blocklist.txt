@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72931
+! Total Channels: 72933
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72947,3 +72947,5 @@
 @madeinantiquity
 @distantfade
 @SoullessMusicChannel
+@slatefilmkr
+@examnitioffical
