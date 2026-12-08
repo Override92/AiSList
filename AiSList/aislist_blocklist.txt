@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74357
+! Total Channels: 74358
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74373,3 +74373,4 @@
 @Shivdhyansagar
 @tibetanmeditationmusic
 @bhaktidharamusic123
+@animefansdaily
