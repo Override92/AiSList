@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73693
+! Total Channels: 73703
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73709,3 +73709,13 @@
 @TheUnfiledChapter
 @TheTerranUltimatum
 @HumanDominanceHfy
+@HumanityRisesSci-if
+@HumanStrikeSci-if
+@EarthStrikesHFY
+@EarthUnleashedHFY
+@EndlessSci-FiTales
+@RumboEstelarHFY
+@SciFiVerseEspa%C3%B1ol
+@HFYVelthraExtra
+@StarfrontStoriesss
+@ReadyHFY
