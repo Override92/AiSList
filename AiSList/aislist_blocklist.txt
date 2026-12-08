@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74116
+! Total Channels: 74126
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74132,3 +74132,13 @@
 @Whatverselegit
 @Finn.Infinite
 @Cosmihaos
+@InfiniteScale6
+@Oopsiverse.101
+@chathistory-j8b
+@CosmicallyExplained1
+@What-if-its-really
+@KarakulyaExplainsReality
+@youdecidestoriees
+@NearsideYT
+@dreadifymain
+@SkillySurvives
