@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72979
+! Total Channels: 72989
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72995,3 +72995,13 @@
 @VersusVerseFilms
 @ArtificialLightPixels
 @ThePLHStudio
+@Goomba-w1u
+@Brutal_TV
+@IronRevivalHQ
+@NEXMAIStudio
+@IronAwakening
+@IronveilStudioss
+@AICinemaClub-1
+@Docx.11
+@EVANSCINEMATICSTUDIOS
+@Ghostline_protocol
