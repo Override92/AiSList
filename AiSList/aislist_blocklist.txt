@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72912
+! Total Channels: 72911
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -65219,7 +65219,6 @@
 @DreamJoy-12
 @kingVon64-t9j6y
 @Kaito.Kitchen
-@Miniaturecarworld-Ai
 @PocketAICooking
 @storyverse_95v3
 @NirmalMahantaVlogs
