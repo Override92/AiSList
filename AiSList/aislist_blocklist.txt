@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73713
+! Total Channels: 73723
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73729,3 +73729,13 @@
 @LaGalaxiaC%C3%B3smica
 @TerranBattleArchives
 @GalacticPrincessTales
+@TerranSignalHFY
+@HFYCosmicSpace
+@NeedleDominic
+@HerFinalCommand
+@AlienFearStories
+@HFYHumanityLastStand
+@TerranFleetLogsHFY
+@EarthDefiantHFY
+@HumanWarriorHFY
+@DarkCosmosHFY
