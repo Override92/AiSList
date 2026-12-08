@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72908
+! Total Channels: 72907
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -8754,7 +8754,6 @@
 @TheCelebStory-official
 @primeprogress_09
 @learnlib
-@AncientWorldSleepDocs
 @FaunaFieldnotes
 @FoodExplainedDaily
 @GrimlyOfficialYT
