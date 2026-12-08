@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72920
+! Total Channels: 72919
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -50178,7 +50178,6 @@
 @RetroSong1970
 @Ikonachannel
 @BennuComicDrama
-@Bachhe_Ki_masti
 @FusselmanVenessa
 @littleheartbeats90
 @BirdsPlanet-101
