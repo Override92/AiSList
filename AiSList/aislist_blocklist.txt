@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74126
+! Total Channels: 74136
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74142,3 +74142,13 @@
 @NearsideYT
 @dreadifymain
 @SkillySurvives
+@factsbhidu-24
+@ChadSheppardAI
+@WhatIfHappensYT
+@WhatWorld-If
+@scinfo2466
+@ShurikenArena
+@DiscordGlitchy
+@PlanetIFTV
+@HowItGotItsStart
+@alter-earth
