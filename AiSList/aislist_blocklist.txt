@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73136
+! Total Channels: 73138
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73152,3 +73152,5 @@
 @sadiebeiler-q9t
 @FathersHonorstudios
 @amina_aistudio
+@Against-TheWild
+@RealAifilm_1
