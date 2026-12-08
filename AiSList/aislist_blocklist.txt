@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72929
+! Total Channels: 72928
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -61701,7 +61701,6 @@
 @NorthforgedMusiclab
 @MiniFarmhouseBuilds
 @TurboAiGarage30
-@factxzubair37
 @Indianmonkey01
 @ModelCarASMR-x3p
 @BiBLECRYPT26
