@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72911
+! Total Channels: 72910
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -65685,7 +65685,6 @@
 @MellowBloom-w9h
 @fardostudio
 @CelebChaos-t4m
-@ThereallaquineGreer
 @Zero4Racer
 @undertheoldhood
 @PaperMindsyt
