@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74036
+! Total Channels: 74046
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74052,3 +74052,13 @@
 @ConstellationHFY
 @TheExiledEmpress
 @DanielMartin-w6s
+@Human-Vs-Aliens
+@HFY-Ascension
+@Voidbound-HFY
+@HFYGenesis3
+@Sci-FiGuy_
+@zashtozashto4230
+@TallowTwist
+@HFYCast
+@TheLastStarwarden
+@HumanityUnleashedtv
