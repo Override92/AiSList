@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74016
+! Total Channels: 74026
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74032,3 +74032,13 @@
 @dacote
 @HFYFactor
 @NEOHFYCODEX
+@HFYRealms
+@HFYDominion-0
+@HFYSovereignOfficial
+@mysterystorygalaxy
+@ewtqtah
+@HoH%E1%BB%93Ho%C3%A0ngTi%E1%BA%BFnNhi%C3%AAn
+@Adulthfystories
+@TheSleepTheorist
+@XenonAliens
+@HFYLustrum
