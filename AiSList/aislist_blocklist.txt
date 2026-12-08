@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72932
+! Total Channels: 72931
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -34834,7 +34834,6 @@
 @LaOlaCreative
 @FreydisThorvaldsson
 @gidsworld
-@VickFussionFilms
 @AfricanLegendsUnbound
 @MythofTheMzungu
 @RUTENA-f2m
