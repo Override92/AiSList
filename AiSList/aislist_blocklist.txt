@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74225
+! Total Channels: 74224
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -13313,7 +13313,6 @@
 @ShortDrama_Time
 @SparkShortDrama
 @MoralLessonStories
-@CrushLoopTV
 @Africantalesbywisdomite
 @africanfolktalesstories-by-nne
 @africantalesbyVC
