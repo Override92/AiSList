@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73407
+! Total Channels: 73417
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73423,3 +73423,13 @@
 @Di%C3%A1rioAutom%C3%B3vel
 @ThrottleAndRoast
 @BritishToolsUncovered
+@Dummy_Rides
+@PortugalSemEmbalagem
+@PorTr%C3%A1sdoPre%C3%A7oPortugal
+@MAMotoWorld
+@BikeZone_USA
+@Tech_news_MI
+@Leiarotuloportugal
+@rolfridesbmw
+@WW2AftermathYT
+@TheEntireWar
