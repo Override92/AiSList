@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73328
+! Total Channels: 73331
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73344,3 +73344,6 @@
 @BehindtheVerdict-r1u
 @SECONDFATE-r1u
 @WorldsofWisdom-o8p
+@Life3.0Pictures_en
+@HazesClips
+@AnimationexplainScience
