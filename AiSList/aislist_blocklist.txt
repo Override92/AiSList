@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74087
+! Total Channels: 74096
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74103,3 +74103,12 @@
 @Star-CrossedLogs
 @NyxterranHFY
 @TerravyrnHFY
+@Vexaltron
+@atlasofhabits
+@CrypticGrape
+@LegendBro-j8u
+@MidnightScience-l4g
+@TechUnpackedYT
+@GleefulReacts
+@behind_the_numbers_yt
+@StickManBoy989
