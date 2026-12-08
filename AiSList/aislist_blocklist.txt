@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73545
+! Total Channels: 73555
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73561,3 +73561,13 @@
 @The_Sci-Fi_Child_tales
 @SpaceStoryNexus
 @MidnightWhispersNew
+@AIJunctionSciFi
+@GalacticVerdict-t3d
+@LovelightYears
+@UnrankedHFY
+@HFYTimeline
+@HomoInvictusHFY
+@GravityDefiantHFY-f5o
+@HumanityStrikesBack-j1b
+@HFYCosmicTales-s5o
+@LASTSTAND-q6i
