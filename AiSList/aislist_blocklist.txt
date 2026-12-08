@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73372
+! Total Channels: 73374
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73388,3 +73388,5 @@
 @EverythingFinance.Economics
 @Sci-FiStation12
 @alessandro125100
+@theeconomics_vault
+@stickmancomedy-t7x
