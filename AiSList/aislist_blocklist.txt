@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73605
+! Total Channels: 73615
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73621,3 +73621,13 @@
 @terranlegendshfy-v8s
 @VoidbornLegends-u5z
 @CosmicTribunal_u1k
+@LoveCosmic-w3l
+@Scifilovestory-d5l
+@GalacticPulse-g4o
+@LoveAcrossDimensions-h5x
+@%E4%BA%91%E6%B1%90%E5%89%A7%E5%9C%BA-q3e
+@StellarReckoning-d5o
+@CosmicEmbrace-o6g
+@ForgottenTerrans-g1m
+@KingdomMindset-t4f
+@AlienBond-47
