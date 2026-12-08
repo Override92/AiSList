@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72918
+! Total Channels: 72917
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -23973,7 +23973,6 @@
 @StoryBotAI-p9w
 @DemonbirdAIProject
 @Livecaughtai
-@tiny_Ai_Art
 @surrealfablesAI
 @AIDisasterFilms
 @miakhalifaailife
