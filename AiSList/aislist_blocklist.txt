@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73776
+! Total Channels: 73786
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73792,3 +73792,13 @@
 @HFYMiVampiraEspacial
 @VelmiraHFY
 @StoryHeritage-n6e
+@ZoralythUniverse
+@baseballplayer1462
+@booielynn
+@HFYEryxios
+@ForbiddenGalacticLove
+@singularityfeed
+@MemeForgeHFY
+@FidelaDesutter
+@AI_melodrama-w6d
+@WardensofSol
