@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73957
+! Total Channels: 73967
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73973,3 +73973,13 @@
 @HFYShadowCaptain
 @HFYWrath
 @HFYStarfireTales
+@Neon-Glaxy
+@HFYAlienvault
+@hfylasthope01
+@StarsBowtoEarth
+@ladkobra6447
+@khanhtoan5645
+@HistoriasSci-Fi-es7vf
+@HumanVerseHFY
+@HFYInfinity1
+@HumanidadSupremaHFY-f8
