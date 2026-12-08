@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73038
+! Total Channels: 73048
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73054,3 +73054,13 @@
 @j1aanne
 @elevenoonestudios
 @Mythsopolis
+@ShowFactoryAI
+@SorenBuildsAI
+@SIAFILMSTUDIO
+@FiveStar_Cinema
+@MythboundCinema
+@UnfilmedVault
+@NoirHollows
+@fearfilesrealNightmares
+@DalamarStudio
+@WildlifeChronicles-z2y
