@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73019
+! Total Channels: 73029
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73035,3 +73035,13 @@
 @AnimaStudiosTV
 @morrowspan
 @GreatGalacticWarOfficial
+@KEPLERFRAMES
+@dzx-x2u
+@VelvetGoodbyes
+@HiddenChapters76
+@DynafiX1
+@MedicalHeroesFilms
+@Famechronicle8
+@spofilmstudios
+@HiddenWorthYouTube
+@JulieCinemaFilms
