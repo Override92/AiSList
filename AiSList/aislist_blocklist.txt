@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74046
+! Total Channels: 74045
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -25595,7 +25595,6 @@
 @tiengtrung.lychee
 @cinetoonofficial
 @africabeyondthe_headlines
-@pastpractices
 @tabahivlogs_an
 @stickwiseexplainer
 @deepradar1
