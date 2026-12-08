@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72911
+! Total Channels: 72920
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72927,3 +72927,12 @@
 @Powerfulcuriosity
 @DanisKifaPedia
 @pathogenparade
+@SeasonsSound2306
+@CalmCozyFall
+@quarville12
+@faufli12
+@moxiro12
+@FaktenFinder-l4b
+@GadgetRadarQF1701
+@SelectCrest
+@rankaim-m1s
