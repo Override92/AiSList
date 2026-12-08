@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72909
+! Total Channels: 72910
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72925,3 +72925,4 @@
 @dorothywisdomtv
 @manhuastudiocn
 @ladyofvalehaven
+@letaitry
