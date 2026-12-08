@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73048
+! Total Channels: 73049
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -59429,7 +59429,7 @@
 @ProjectOSAI
 @BASUDEV.REELS-B
 @AiModFy
-@adaptify_tech
+@the_bat_marketing_com
 @woodcarvingai1
 @learn_withtechai
 @Fruitcutting-t3b
@@ -73064,3 +73064,4 @@
 @fearfilesrealNightmares
 @DalamarStudio
 @WildlifeChronicles-z2y
+@turn-j4d
