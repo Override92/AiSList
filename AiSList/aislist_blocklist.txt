@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73635
+! Total Channels: 73643
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73651,3 +73651,11 @@
 @StrangeAliensHFY
 @tempestBrandauer
 @GalacticHumanLegends-x4r
+@AscensionHFY-u3u
+@TheLastSurvivor-t2s
+@StarAssembly-k6s
+@IvoryReckoning-j1v
+@NoxUnfiltered-r4y
+@TheHumanFactor-k6p
+@LarryShanley-o3f
+@HumanLegend-d8p
