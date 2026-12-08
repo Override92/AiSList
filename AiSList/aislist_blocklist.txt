@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73837
+! Total Channels: 73847
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73853,3 +73853,13 @@
 @StickmanHistory-f5o
 @candlelit_history
 @CronacheGalattiche-j9n
+@TheSciFiAdventures
+@HFYWrathborn
+@TheIronArmada
+@soccerfanlin
+@HFYBeyond2
+@HFYPulsar
+@ehon_yomi
+@ChatarrayEstrellas
+@galactictaleshubhfy
+@HfyErythos
