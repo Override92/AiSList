@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72913
+! Total Channels: 72912
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -69401,7 +69401,6 @@
 @gfunkrastafara
 @patrick-t3d6v
 @lc666-v1u
-@pinkusapwala
 @taccuinodelviandante
 @cosmicbloom-fm
 @dramastoriesbylockedin
