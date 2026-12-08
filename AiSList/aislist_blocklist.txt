@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72920
+! Total Channels: 72919
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -63796,7 +63796,6 @@
 @Kingsultanshortfilms
 @SilkenMeow
 @CrazyAICreation-k7k
-@SkitzoAI
 @CONTENT--X01
 @TimelapseFloraAI
 @TheGoodStories15
