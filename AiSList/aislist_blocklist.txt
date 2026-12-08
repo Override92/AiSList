@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74256
+! Total Channels: 74266
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74272,3 +74272,13 @@
 @RoyalStory-z1m
 @placeofhistory-1
 @ShadowsoftheThrone-y4l
+@DiiconicMomentia-h6j
+@KentCanCook
+@RustlineSurvival
+@Linha-do-tempoOficial
+@entreeras-1
+@BehindtheTreaty
+@RetroVix1
+@TerraVox.Official
+@bytesxplorer
+@VanguardiaHist%C3%B3rica
