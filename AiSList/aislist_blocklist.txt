@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73756
+! Total Channels: 73766
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73772,3 +73772,13 @@
 @TuanPhan-mm3lx
 @GalacticHumanForce
 @VoidspireStories
+@BeyondThePlotFiction
+@DarkstarHFY
+@earthbornempire
+@Xenovaryn
+@StarlightSci-FiStories
+@LoveBeyondEarthUS
+@HFYInfiniteWorlds
+@voidsenate
+@TerranSkyforge
+@HFYChronovex
