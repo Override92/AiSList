@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74026
+! Total Channels: 74036
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74042,3 +74042,13 @@
 @TheSleepTheorist
 @XenonAliens
 @HFYLustrum
+@CurrencyProJon-AG
+@HFYPeakHumanity
+@HFYGalacticShadow
+@hfywarseries
+@Sci-FiHunter
+@AlienHFYStoriesUS
+@AwsomeHFY
+@ConstellationHFY
+@TheExiledEmpress
+@DanielMartin-w6s
