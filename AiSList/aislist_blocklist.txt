@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74252
+! Total Channels: 74251
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -33558,7 +33558,6 @@
 @elzoratv
 @clone.creatives
 @fellnahde
-@GetPuzzleNest
 @merryspark.official
 @aiunlocked19-f1f
 @cosmicsoundmeditation
