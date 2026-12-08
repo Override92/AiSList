@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72925
+! Total Channels: 72920
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -2231,7 +2231,6 @@
 @ai-cat-e
 @cat-ai99
 @aicat-tisoy
-@aicatfamily-p6e
 @aikitten-0
 @aistoryhungama
 @ai_family_1
@@ -4036,7 +4035,6 @@
 @SuperKidsRhymes-s9r
 @rhymerealkids
 @VoidOfFears
-@TheTwistedDream
 @TeenStorySchool
 @IndustrialDecayUSA
 @ECHOESOFWWII-q8s
@@ -30128,7 +30126,6 @@
 @AfricanFolkTales-by-Nikky21
 @talesbymorgan-z4s
 @AfricanInkTales
-@SingleDadTales-1a
 @MythicalTalesFolklore
 @EllasHeartboundTales
 @GoldenAfricTales-t3x
@@ -51859,7 +51856,6 @@
 @The_Sticker_is_here
 @Dr.LawsonHealth-Tv
 @MaxDoziy
-@YassineChallaoui
 @losttradestv
 @FirstEra-official
 @Sci-FiExploreX
@@ -71953,7 +71949,6 @@
 @ReliveHistoria
 @Fenvoriel
 @EliteGadgetFinds
-@aferhuyger
 @lunarasleepchannel
 @Lightknows
 @GijsbertSRMangin
