@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72911
+! Total Channels: 72910
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -31920,7 +31920,6 @@
 @Legend-Anime-o2r
 @IAparalelo
 @AiPetLegends
-@TopTailClips
 @HeavenlySoul-j1d
 @nmcmusic6991
 @Aeysamusic
