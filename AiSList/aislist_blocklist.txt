@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73976
+! Total Channels: 73986
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73992,3 +73992,13 @@
 @HFYSci-FiZyrax
 @HFYHORIZONBLAZE
 @StellarHumanFrontier
+@OrionEmberStories
+@ZyphiraStarworld
+@TheAlienHeaven
+@DISTANTSCIFISTORIES
+@LilyParallelLove
+@HFYVastArchive
+@HFYGalacticHumans
+@IronStation
+@HFYQorvantis
+@SecretGalaxyHFY
