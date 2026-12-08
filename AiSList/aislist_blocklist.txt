@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73786
+! Total Channels: 73796
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73802,3 +73802,13 @@
 @FidelaDesutter
 @AI_melodrama-w6d
 @WardensofSol
+@%E0%B9%80%E0%B8%A7%E0%B8%AB%E0%B8%B2%E0%B8%A0%E0%B8%B2%E0%B8%9C%E0%B8%A5
+@TerranStation
+@TheStoryofaTerrifyingNight
+@HFYHumanVerse
+@HFYPrincessStories
+@HeroicsofHumanity
+@TheLastRule09
+@MortalDominion
+@TheirWorstMistake
+@hfystorie
