@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73194
+! Total Channels: 73196
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73210,3 +73210,5 @@
 @stickvalleytv
 @WestboundWonders
 @AnimalHeroesStories
+@madanscourtroom
+@loveframestudio44
