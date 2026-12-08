@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74294
+! Total Channels: 74293
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -17810,7 +17810,6 @@
 @NovaToneID
 @salaarhussain1177
 @BrahmaputraEntertainmentAi
-@tarona_ai
 @AISantalibro
 @AyoDularMusic
 @FreeMyanmarLyric
