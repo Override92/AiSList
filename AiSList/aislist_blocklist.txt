@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74349
+! Total Channels: 74348
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -68972,7 +68972,6 @@
 @unraveledtv1
 @crafteddreams4877
 @africanstoriestv23
-@lorecrafthindi
 @famebuzz-w2l
 @georgethesadhistorian
 @usamusicflowai
