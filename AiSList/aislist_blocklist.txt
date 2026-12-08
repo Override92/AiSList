@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73947
+! Total Channels: 73957
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73963,3 +73963,13 @@
 @IncredibleStoriesOfficial
 @GreenSeahorse7744
 @rhythmmotionzone
+@HFYNEXUSSTARBOUND9
+@HFYZeinth
+@GalacticHumanity18
+@HFY-Codex
+@HFYTerraVortex
+@OgdenBurstone
+@StarSlurr
+@HFYShadowCaptain
+@HFYWrath
+@HFYStarfireTales
