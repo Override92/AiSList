@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74085
+! Total Channels: 74087
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74101,3 +74101,5 @@
 @CosmicTemptationTales
 @BigFables
 @Star-CrossedLogs
+@NyxterranHFY
+@TerravyrnHFY
