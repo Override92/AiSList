@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72927
+! Total Channels: 72925
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -10073,7 +10073,6 @@
 @Mind_Drift_ASMR
 @ASMR_WORLD_YouTube
 @DreamyBed787
-@hatena-shokai
 @DreamFluxASMR
 @miramakesai
 @YtSeva
@@ -16430,7 +16429,6 @@
 @latinomix7
 @SajidulHasan-s4v
 @Jimrohnmotivationfans
-@Vancarter001
 @FunkCanvas
 @Sheldonthedramaking
 @TheReggaeOdyssey
