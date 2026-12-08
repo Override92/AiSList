@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73516
+! Total Channels: 73525
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73532,3 +73532,12 @@
 @MithraChroniclesHFY
 @HFYGalaxyChronicles
 @AlienLoveChronicles-h2y
+@DeathworldDominion-z3w
+@DeathworldDominion-f3y
+@DeathworldRising-d9m
+@HFYDeathworldRising
+@DeathworlderDominion
+@Class12Deathworld
+@DeathworlderNexusHfy
+@DeathworldDaughterHFY
+@DeathworldInfinity
