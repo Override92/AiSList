@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73595
+! Total Channels: 73605
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73611,3 +73611,13 @@
 @HFYHunterPlus-f2t
 @HFYVoidborn-i8f
 @HumanParadox-x9p
+@StoryHearth-m8i
+@VoidbornHumanity-u2u
+@CosmicHumanity-j7h
+@FahadMalik-m3h7x
+@%EB%82%98%EC%A0%95%ED%98%84-t4e
+@RiseofHumanity-c1j
+@Sci-FiStoryverse-c8k
+@terranlegendshfy-v8s
+@VoidbornLegends-u5z
+@CosmicTribunal_u1k
