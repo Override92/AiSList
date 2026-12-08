@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74224
+! Total Channels: 74234
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74240,3 +74240,13 @@
 @SleepyNewYorker
 @TheSpiritOfTheTavern
 @SulitMeterPH
+@ESExplainOfficial
+@KamoteFreePH
+@thetopgears
+@CrunchyFall
+@NoxaScience
+@ridddlen
+@LetMeExplainGaming
+@RealHistoryNerds
+@motospecsph
+@popskya
