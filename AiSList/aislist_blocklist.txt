@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72925
+! Total Channels: 72927
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72941,3 +72941,5 @@
 @animalwwetv
 @trapverseworld
 @desktoplore
+@smugnik
+@dramamaxai
