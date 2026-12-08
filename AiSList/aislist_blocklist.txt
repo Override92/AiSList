@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74186
+! Total Channels: 74196
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74202,3 +74202,13 @@
 @EasyJapaneseMethods
 @PaolaFashion1
 @OzzyLegacyYT
+@WatchUpperClass
+@the-japanese-style
+@SalRizzoFish
+@WalterCanadaLAW
+@italianmethod
+@KeikoMoriYT
+@TheEVHubYT
+@odyssey_orch
+@ArthurWhitcombe
+@AnniesDutchPlants
