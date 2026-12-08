@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73049
+! Total Channels: 73058
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73065,3 +73065,12 @@
 @DalamarStudio
 @WildlifeChronicles-z2y
 @turn-j4d
+@WildPOV-o5b
+@LegendsBeforeNow
+@glimmerstudio2026
+@made_by_tris8582
+@Skitterwise
+@SurviveInsideTV
+@BrainSpoonYT
+@HarvestTitans-b3c
+@SavannahKingdom-e2b
