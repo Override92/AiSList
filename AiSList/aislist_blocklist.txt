@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74266
+! Total Channels: 74276
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74282,3 +74282,13 @@
 @TerraVox.Official
 @bytesxplorer
 @VanguardiaHist%C3%B3rica
+@courtlier
+@WW2DocumentaryForSleep
+@HistoryTillDawn
+@HeiresssWardrobe
+@GameOfPresidents-n
+@OldMysteries-u2l
+@Sceptra01
+@RealSignalWatch
+@TheUnseenTimelineEN
+@TheOriginFilesX
