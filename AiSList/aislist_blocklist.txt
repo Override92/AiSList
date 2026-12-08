@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73827
+! Total Channels: 73837
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73843,3 +73843,13 @@
 @StarvoltHFY
 @NexaVortexSci-Fi
 @OrbitalTerranTales
+@StarboundKinship
+@CosmicVanguardVault
+@choedpongy
+@EarthHiddenFleet
+@deskhand-dot-ca
+@SupernovaProtocolLore
+@PlatinumAliens
+@StickmanHistory-f5o
+@candlelit_history
+@CronacheGalattiche-j9n
