@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73304
+! Total Channels: 73310
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73320,3 +73320,9 @@
 @ZenoExplains76
 @specpedia
 @JacobAI12
+@movie-scifi
+@iFilmology
+@Liwanag-l8t
+@MeganLynch-q6o
+@BunniUniverse
+@superaichannel1
