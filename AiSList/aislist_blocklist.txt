@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73009
+! Total Channels: 73019
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73025,3 +73025,13 @@
 @NicoMotionStudios
 @FORREEL-g9b
 @FRAMEBORNEFILMS
+@FlipPlot
+@24FrameStudio
+@Tianguang-t9c
+@Humanisgaia
+@ApocalypseZonePictures
+@bybfilm
+@ObaWave
+@AnimaStudiosTV
+@morrowspan
+@GreatGalacticWarOfficial
