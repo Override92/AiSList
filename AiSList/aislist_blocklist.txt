@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72999
+! Total Channels: 73009
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73015,3 +73015,13 @@
 @OasisRiver
 @EmberwildPictures
 @FableheartFilms
+@99cinemachannel
+@AngysStudio
+@GBBUniverse
+@KindnessRepaidStories
+@MoonOutlaw
+@Kinesis_Nova_Pictures
+@TearlightStoriesTV
+@NicoMotionStudios
+@FORREEL-g9b
+@FRAMEBORNEFILMS
