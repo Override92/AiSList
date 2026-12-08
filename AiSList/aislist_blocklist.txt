@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74196
+! Total Channels: 74206
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74212,3 +74212,13 @@
 @odyssey_orch
 @ArthurWhitcombe
 @AnniesDutchPlants
+@BridgetJimoh
+@FrenchChicAmericanLife
+@HoroDecoded
+@Study_pf
+@sandglasshistory
+@LooksSimple
+@WarmlyElegant
+@drhenryjason
+@MASUDMia-x4i
+@gunbo683
