@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72971
+! Total Channels: 72981
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72987,3 +72987,13 @@
 @thedeeptimelog
 @StoneboundArchive
 @TeethAndTundra
+@EvolusStudios
+@UnrealVerse-mz2tw
+@movienerds798
+@AI_NEOBOB
+@SyamFilm
+@squatchcontrol
+@DragonlanceFanSeries
+@VersusVerseFilms
+@ArtificialLightPixels
+@ThePLHStudio
