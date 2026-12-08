@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73268
+! Total Channels: 73278
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73284,3 +73284,13 @@
 @Bruno4madz
 @NaturesTether
 @wild.animaljourneys
+@WadeJonesSailing
+@ScepterTV
+@Animalworld-fr4li
+@MythborneFilms1
+@QLCinema
+@AlemDaPaginaHistorias
+@VsFilms87
+@AdamMinnesota
+@CinematicApex
+@undertheprairiesky
