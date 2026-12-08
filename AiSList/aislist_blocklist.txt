@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74065
+! Total Channels: 74075
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74081,3 +74081,13 @@
 @HfyDragonLegends
 @%D9%85%D8%A7%D9%84%D9%83%D9%85%D8%AD%D9%85%D8%AF-%D9%848%D9%879%D8%AE
 @TheStoryDenTales
+@fraudwatchreport
+@VOIDFRONTCHRONICLE
+@BeyondTerraTales
+@anthroforge29
+@Galactic.HFYStories
+@GalacticRiseHFY
+@HFYStalkerzs
+@VioraCosmicTales
+@Sci-FiWarExtra
+@Sci-fiLoveStory
