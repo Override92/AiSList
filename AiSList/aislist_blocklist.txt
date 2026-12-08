@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72904
+! Total Channels: 72903
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -53572,7 +53572,6 @@
 @BuildInSecondsss
 @michaeldon007
 @AnimeBoyAadi
-@TheBrandEconomist1
 @JakeInReal
 @MargiePrescott
 @DanielOjih-j1g
