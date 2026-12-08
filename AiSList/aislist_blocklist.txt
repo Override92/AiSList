@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73653
+! Total Channels: 73663
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73669,3 +73669,13 @@
 @RisingDragonkind-j6j
 @DragonTalesMagic-g7t
 @StarsAndCrownsHFY
+@GalaxyForgeHFY
+@HFYHistoriasenEspa%C3%B1ol-d2w4k
+@DragonheartRomance-g1q
+@StellarFrontier-k6w
+@HeroesofEarth-f5v
+@HumanityUniverse-g6m
+@ProCaptainHFY-d7t
+@HFYVeltharaSci-Fi-v9d
+@XerionHFY-h1t
+@HFYGalacticHorizons-w9i
