@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73986
+! Total Channels: 73996
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74002,3 +74002,13 @@
 @IronStation
 @HFYQorvantis
 @SecretGalaxyHFY
+@CosmicThroneTales
+@AlienStoriesHFY
+@AlienBonds
+@EarthsHiddenPower
+@FusionTerranTales
+@HumanitysCosmicLegends-k91
+@GALAXYUNBOUND
+@WhenDragonsChoseHumans
+@TheShockingDetail
+@cameroncowan4050
