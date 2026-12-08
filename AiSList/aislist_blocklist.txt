@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73867
+! Total Channels: 73877
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73883,3 +73883,13 @@
 @HFYPlanetfall
 @StarlightDragonStories
 @WildVanguardMyths
+@Echonoia
+@CosmicVanguardTales
+@HFYUniversoLus%C3%B3fono
+@El-ascenso-de-los-alien%C3%ADgenas
+@LA-GALAXIA-HFY
+@DominaHFY
+@Cr%C3%B3nicassHFY
+@HFY-HUB
+@smashthehouse
+@OnceUponaTusk
