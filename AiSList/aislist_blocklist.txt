@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74245
+! Total Channels: 74252
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74261,3 +74261,10 @@
 @Bolet%C3%ADnMotor
 @ElLadoOscurodelaFamilia
 @chrisrowsanexplains
+@OmeraIbarra
+@HogaryCoraz%C3%B3n
+@cuentosdevidaMX
+@M%C3%A9xicoHistoriaOculta
+@ListenUpEnglish7
+@Keddyman-o1t
+@90plussminutess
