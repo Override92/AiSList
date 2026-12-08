@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72933
+! Total Channels: 72932
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -49021,7 +49021,6 @@
 @AI_FUNTUBE_777
 @aicreations7099
 @erbass19
-@Shadow-Businesses
 @Ant4God
 @FactoryDiscovery_01
 @AscendantRealm-p4w
