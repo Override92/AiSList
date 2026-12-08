@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73535
+! Total Channels: 73545
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73551,3 +73551,13 @@
 @GalacticEchoHFYy
 @ShortFilmFantasy
 @sleepingbookshop
+@InsomniacStoryTeller
+@StarkeeperFilms
+@scifi-hfy2
+@SamStoriesHFY
+@AlienGlamora
+@AhmadAhmad-b9d7b
+@EmberScale-n1y
+@The_Sci-Fi_Child_tales
+@SpaceStoryNexus
+@MidnightWhispersNew
