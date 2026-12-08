@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73506
+! Total Channels: 73516
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73522,3 +73522,13 @@
 @NovaheartChronicles
 @GalacticWarChronicles-m5b
 @EpicVoidChronicles
+@HFYDeathworldChronicles2
+@OrcChronicles-m3c
+@TerranWarChronicles-b8p
+@XenelleStarChronicles
+@HFYChronicles-z2o
+@EarthveilChronicles
+@VoidfireChronicles
+@MithraChroniclesHFY
+@HFYGalaxyChronicles
+@AlienLoveChronicles-h2y
