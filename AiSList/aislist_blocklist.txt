@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73196
+! Total Channels: 73188
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -16146,7 +16146,6 @@
 @TinyFoodStories-t6e
 @MiniCooking-t6h
 @Cena-Honoru
-@Podcast2-h7h
 @MubTime
 @unraveledancestors
 @SnuggleStoriesTime
@@ -21967,7 +21966,6 @@
 @timinglinestories
 @KinoderSchatten
 @JaydenKeva
-@AlphaOmegaTales26
 @kaye_creative
 @Crescent_Shadow_Tales
 @EbonyBillionaireDrama
@@ -22653,7 +22651,6 @@
 @PAEVORA_MUSIC
 @BloodMoonlightTV
 @DadEnigma
-@AetherDramas
 @aimovies-films
 @Tanhaimelodys
 @LastconfessionStudio
@@ -42274,7 +42271,6 @@
 @SingaporeFinanceWithJim
 @jaafHikmahStudio
 @%EB%B3%84%EB%B3%84%ED%95%84%EB%A6%84byeolbyeolfilms
-@Alan-Watts-Awake
 @Soundkeyio
 @TorresMusicRecords
 @webdot3
@@ -42816,7 +42812,6 @@
 @ShaEmaMusic
 @private_banking
 @AmericanSpotlight-z8b
-@KarmaRift
 @TheForgottenFrame247
 @promptsig
 @Sons_do_Futuro
@@ -46130,7 +46125,6 @@
 @CaspianWren-y2i
 @LegadoYVerdad
 @Eva_Lan
-@JayShetty84
 @GMB-Records
 @sparksoflightmusic333
 @Mystic%C3%89ireMelodies-b3w
@@ -46432,7 +46426,6 @@
 @ExistenceFootage
 @koutsoujim
 @Qiopy-MidnightVinylCafe
-@Potteria_World
 @StrongDuchessLoveStories
 @FallSerenity9488
 @subcatmeowwich
@@ -61659,7 +61652,6 @@
 @MK2_MANISH_95
 @Mr.Gabriel-Jesus
 @Daine_Muddaa
-@MiniVerse-z
 @PoojanVlogger
 @FilmSetInsider12
 @colorsfunworld
