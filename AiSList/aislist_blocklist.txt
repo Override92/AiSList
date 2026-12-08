@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74276
+! Total Channels: 74275
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -27180,7 +27180,6 @@
 @ChandreshMachhi-v5u
 @HerzensGeschichten-g2j
 @BehindTheStory-r9p
-@The-v9o
 @TheLastRestoration-r7g
 @RealTales-b9i
 @HOAPaybackDaily-72
