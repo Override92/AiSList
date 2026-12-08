@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72981
+! Total Channels: 72979
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -38636,7 +38636,6 @@
 @primitiveblend
 @OldMansVerdict
 @Innerly-g5k
-@Arka-b.2t
 @aidreamscapes
 @Flox3r
 @GlobalFootballFiles
@@ -38721,7 +38720,6 @@
 @vandcmusic
 @AncientHumansFaith
 @TheQuietOutlaw-k4n
-@soft404error
 @StickGraffiti
 @SoldiersLegacy-c7c
 @hardwarenexus-p6k
