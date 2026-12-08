@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 73288
+! Total Channels: 73298
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73304,3 +73304,13 @@
 @BetrayalStoriesYT
 @vinny.generates
 @antonydoer.aifilmaker
+@AncientCosmosTAC
+@GROVOproduction
+@traditionalvaluesus
+@GBUSTERtales
+@MegaNetFishing
+@CyberCowboy404
+@greatrevolt
+@NiaMonroeBlues
+@jamesleefilms
+@savagenature
