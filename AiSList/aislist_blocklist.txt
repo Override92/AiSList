@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72910
+! Total Channels: 72909
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -67258,7 +67258,6 @@
 @ANNUNAKITRACKS
 @RydTheWheel
 @AIandRy
-@NadeemKhanCyber
 @celestemonroe-blues
 @BrendenStevens-p2e
 @VelvetChanson-s9i
