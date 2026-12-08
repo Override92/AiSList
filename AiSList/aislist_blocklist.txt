@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72920
+! Total Channels: 72930
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -72936,3 +72936,13 @@
 @GadgetRadarQF1701
 @SelectCrest
 @rankaim-m1s
+@BazarBuzz1
+@comprasaurio12
+@smartmania12
+@afankara
+@pawtropolis12
+@PicksOneTV
+@ViralPicksHubN1
+@theclevergoose12
+@frameoratech
+@PrimeAbode
