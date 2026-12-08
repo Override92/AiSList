@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 72910
+! Total Channels: 72909
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -31950,7 +31950,6 @@
 @TrailermovieHDDC
 @amenfilm-s1c
 @JumpCut-Film
-@somnusspace
 @Real-Anime-X
 @SelectosDE
 @SoulTapeArchives
