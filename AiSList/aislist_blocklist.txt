@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 75548
+! Total Channels: 75557
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -75564,3 +75564,12 @@
 @ReelQuest-f1l
 @ZenvoraFilms-w5t
 @%E9%A2%91%E9%81%9336-q5b
+@AlasyPatas-z1b
+@MarioDrama-c8p
+@DramaHub-v1n
+@DramaHavenTv-z4w
+@LegendaryFigures-c7f
+@DailyDramaVerse-v5b
+@Hero-m1b1b
+@HorizonteC%C3%B3smico-h8x
+@AliyahFlorissa-z9p
