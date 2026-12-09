@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74366
+! Total Channels: 74365
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -36417,7 +36417,6 @@
 @Orhan-p2m
 @pulse-m3g
 @Andrew-n5g4h
-@retro_ai_stadio
 @WhispersoftheOldWest-k9q
 @JBUNIVERSESTUDIOS
 @RealVerseChannel
