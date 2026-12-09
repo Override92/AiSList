@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74383
+! Total Channels: 74382
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -28920,7 +28920,6 @@
 @UniVersalThoughtStories
 @Hinarys
 @rasoikiyaadein26
-@TheDeadBardsJournal
 @HiddenCrownTales-USA
 @The-QuietVirtue
 @TheUnseenHero-g2j
