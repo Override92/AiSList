@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74654
+! Total Channels: 74664
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74670,3 +74670,13 @@
 @ministryofsmallmaps
 @historyansweredtv
 @growingwithmaryy
+@f0rsakenafter
+@FadingDuskMusic
+@EpicRealmsCinematicMusic
+@LofiRhythmLounge-md
+@LorehushMelodies
+@LakesideCampfire
+@JAZZCOFFEEMUSIC-s2l
+@joaoalui
+@VIOXXESEXY
+@OrinAero
