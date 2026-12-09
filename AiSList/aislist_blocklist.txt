@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 75393
+! Total Channels: 75403
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -75409,3 +75409,13 @@
 @CorporateFirewall-z5s
 @TheSoloCodex-f8p
 @TipsTricks-e7o
+@AnimeinRealLifeAI
+@MSNB1234-c4t
+@lowkeymediafeeds
+@FunnyPawsTV123
+@alexlane100
+@ElevateChronicles
+@Shnowbrick
+@UseToto
+@AlertaPortugal-u5e
+@TrendFlux1319
