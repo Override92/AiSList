@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74570
+! Total Channels: 74580
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74586,3 +74586,13 @@
 @Bonesdj-Music
 @BossaforFocus
 @BreezyPawss
+@beyondreamscape
+@CafeQuietJazz
+@cajukebox
+@calmjazzambiencemusic
+@Celticspace
+@Chillmoods8
+@ChillNightMood
+@ChillSavepoint
+@ChronicleCortex
+@ColdfireAmbientSciFi
