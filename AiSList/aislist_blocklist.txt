@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74374
+! Total Channels: 74375
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74390,3 +74390,4 @@
 @HollowArmor
 @Wasstecktdrin-i5p6i
 @HolidayGlowMusic2902-TM
+@CatchingSoulsMusic
