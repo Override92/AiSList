@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74908
+! Total Channels: 74918
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74924,3 +74924,13 @@
 @howish_why
 @curoxsight
 @LofiCty
+@ainewsme
+@zorothewiz
+@SebastienJefferies
+@promptvara
+@zhentanai
+@JasonGandy
+@SaraNguyen
+@WinasBlog
+@TheGrowAI_Official
+@Mimikhan5
