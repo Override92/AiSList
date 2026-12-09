@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76224
+! Total Channels: 76233
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76240,3 +76240,12 @@
 @FatebelleReel
 @AIRomanceDramaVault
 @MiniCdrama2026
+@Sarostv_Official
+@LunarFateStories
+@TheAlphaKingsStoryUS
+@TheAlphaKingSaga57
+@DietDrama-u1b
+@AlphaLegendsRealm
+@MidnightRomanceTV
+@Lunawritesstuff
+@TheAlphaChroniclesUS
