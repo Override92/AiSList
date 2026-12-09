@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74382
+! Total Channels: 74381
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -55202,7 +55202,6 @@
 @shushantlakhyani
 @archeoexplains
 @ArkivetDanmark
-@ArchivDeutschlandTV
 @ArkivetSverige
 @ArkistoSuomiyt
 @TheArchivebrand
