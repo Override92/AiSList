@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74392
+! Total Channels: 74391
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71445,7 +71445,6 @@
 @SkSadik124
 @HFYSciFiTruths
 @HumanStarborn-b6o
-@Tennistalk-e4t
 @TheNewOrderGlobal
 @LeyoAi7
 @TimelessGentleman-k2y
