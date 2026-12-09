@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74377
+! Total Channels: 74376
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -46569,7 +46569,6 @@
 @deadridersbr
 @SteelAndFreedomMusic
 @AzureBossa-r3u
-@SacredEchoesGregorianChoir
 @ResonantSix
 @QuantumAlphaKing
 @tranquilforeststudio
