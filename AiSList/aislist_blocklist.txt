@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74650
+! Total Channels: 74654
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74666,3 +74666,7 @@
 @ORGAVEMmix
 @cozyemberjazz
 @Cyber_City_Moods
+@theverdictvaultofficial_usa
+@ministryofsmallmaps
+@historyansweredtv
+@growingwithmaryy
