@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76159
+! Total Channels: 76169
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76175,3 +76175,13 @@
 @GalaxyKidsLearningp
 @AfricanSuperheroesLeague
 @SleeplyWanderer
+@SleepingThroughHistoryChannel
+@SleepStories-i9w
+@SleeplessHistorianSports
+@SleepyEchoesUnwind
+@SleepyCatLibrary
+@SleepHistory-z
+@Warically
+@Skyrimsleepstories
+@SledgehammerSciFi
+@SleepyEgypt
