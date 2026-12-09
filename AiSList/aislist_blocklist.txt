@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 75432
+! Total Channels: 75442
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -75448,3 +75448,13 @@
 @lincecaza12
 @DramaCut-m5q
 @Lightyear-r9p
+@EverlyDrama-r5c
+@PulseDrama-y3m
+@ShortScene_Studio-s7k
+@darkswoon-l6y
+@DramaLabel-s4c
+@DramaKitty-t5o
+@FlickReelsShortTV
+@CineCritique-q5s
+@DramaDash-t1t
+@DramaRoot-m7k
