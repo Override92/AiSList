@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74373
+! Total Channels: 74375
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74389,3 +74389,5 @@
 @YourMechanicFriend
 @GABRIELTHEO-u3u
 @Buddy1970-g4j
+@LuciaFerri-u9b
+@LetMeExplain-m4y
