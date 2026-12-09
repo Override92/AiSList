@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74694
+! Total Channels: 74704
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74710,3 +74710,13 @@
 @VintageBeagleBeats
 @VintageAmbienceCafe
 @VICERUSHFM
+@VibeMuseMusic
+@VelvetWindowJazz89
+@VelvetWeatherStudio
+@VelvetEmber-l2t
+@VELVETRITUALL
+@velvetdesire-p3l
+@velurasynthwave
+@user-savyn
+@UndeadMinstrel
+@VelvetCathedral-q2g
