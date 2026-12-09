@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74811
+! Total Channels: 74821
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74827,3 +74827,13 @@
 @TheMidnightArchive-z6q
 @Mubashir-x5y
 @TheExplainer101-w8x
+@BRAINMYSTERY-z6u
+@PoorlyDrawnEconomics
+@CurioBitStudio
+@4CHANStoriesDaily
+@pov-businessdecoded
+@ApexMind-j7u
+@RedditChronicles-k6p
+@InkHistoryExplained96
+@MythonRecord
+@TheClockwiseChronicles
