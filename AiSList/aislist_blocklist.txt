@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74375
+! Total Channels: 74374
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -47373,7 +47373,6 @@
 @BigMaybeStudio
 @leonytubbey
 @Nurmillion-nb7zq
-@the10weirdfacts
 @livingsingularity
 @SomedayStudio-s
 @DM_Spacy
