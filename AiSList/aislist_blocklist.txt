@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74938
+! Total Channels: 74947
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74954,3 +74954,12 @@
 @TechTuta
 @ColeConnor
 @oopsitsai
+@aiadvantage
+@AIAnytime
+@supermaxai
+@Inside_Q
+@a1.republic
+@angelhilton
+@aiJamesxi
+@AI-AcademyOfficial
+@jonesmbuso
