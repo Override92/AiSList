@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 75908
+! Total Channels: 75910
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -75924,3 +75924,5 @@
 @ancientsleepstoriesyt
 @AncientStoriesToSleep
 @AngelSleep-t6b
+@smartspherepicks
+@nyitottmotorhazteto-t9e
