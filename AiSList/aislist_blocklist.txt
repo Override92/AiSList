@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74379
+! Total Channels: 74377
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -47671,7 +47671,6 @@
 @PsychologyHub92
 @DontLookBack03
 @ifoids
-@2ImMiLO
 @ifthiswasthat_official
 @TrueIfs
 @Godvion
@@ -48021,7 +48020,6 @@
 @rulezerostories
 @Biblewithlife
 @AfroKoreanRomanceHub-g5b
-@ClayExplains365
 @WonderStudiosOfficial
 @AfroSeoulMafiaStories
 @HeavenMessage777
