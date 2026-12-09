@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74997
+! Total Channels: 74998
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -61021,7 +61021,6 @@
 @srishtiAIworld98
 @EpicStoryFilms.cinema
 @polaraifilms
-@DeepCraftStudio44
 @KhusiyokiVishalDuniya
 @AIMagicTales-k4f
 @VELMORA.76
@@ -75013,3 +75012,5 @@
 @ArtofKi
 @keshabagouda1904
 @mahmoudkhidrAi
+@planeteocean1
+@augmented_archive_history
