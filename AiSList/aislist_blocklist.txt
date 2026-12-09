@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76214
+! Total Channels: 76224
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76230,3 +76230,13 @@
 @ElricStudioFilm
 @Anneepicfilms
 @evermoredramahub
+@Zavira_Movies
+@ZamaniFilms
+@Aistoryplug
+@AfroTalesBeats
+@AdrielMediaTV
+@GoldenReelsStories
+@LoveDramaTwist
+@FatebelleReel
+@AIRomanceDramaVault
+@MiniCdrama2026
