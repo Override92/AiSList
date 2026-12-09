@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 75086
+! Total Channels: 75096
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -75102,3 +75102,13 @@
 @Africanaistoriesnew
 @africandatingstoriesai
 @AfricanFunStudios
+@AfricanHorrorTales-e4m
+@AfricanmysticalAI
+@Africanstories-t1n
+@AfricanStoriesAnimated3
+@AfricanStoryRealm-h6d
+@AfricanStoryVlt
+@africantalesbyfasii
+@AfricanTalesbyObas-vw5sd
+@AHMASTITV
+@AI_Animation_HUB_54
