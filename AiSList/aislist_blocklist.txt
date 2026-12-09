@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74998
+! Total Channels: 75008
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -75014,3 +75014,13 @@
 @mahmoudkhidrAi
 @planeteocean1
 @augmented_archive_history
+@aiwithjoseph
+@raspakui_ai
+@lunasmagickitchen1
+@ThegiantandtheLittles
+@fastfood-k5i
+@AnniisFoodieVerse
+@ironiasurreale
+@atdigit
+@AlanMartins-IA
+@bogiinya_energy
