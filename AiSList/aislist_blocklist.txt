@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76344
+! Total Channels: 76354
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76360,3 +76360,13 @@
 @CartoonGamesRussian
 @CryoFeedStudios
 @TheForgottenLores
+@eyeffects
+@SkullTowns
+@ardainspired
+@QuantumLore-z2g
+@alvaropi92
+@PixelForgeAdventures7
+@Littlefairyworld-h7f
+@PacificSentinel-w3c
+@StatesideTech-q7c
+@sharktortoiseAI
