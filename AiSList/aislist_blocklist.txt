@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74435
+! Total Channels: 74434
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -57518,7 +57518,6 @@
 @EpochenDeutschlands
 @LullaloopASMR
 @softcrunchshorts
-@curyfilms
 @POPMP4
 @TimmyGlesel
 @blutideboys
