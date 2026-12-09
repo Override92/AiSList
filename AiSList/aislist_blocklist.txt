@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74377
+! Total Channels: 74379
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74393,3 +74393,5 @@
 @Ritmuri-ca-Alt%C4%83dat%C4%83
 @WildGuardianStories-t3c
 @Historae-x4m
+@RustHeritageGarage
+@CARPECINEMAS
