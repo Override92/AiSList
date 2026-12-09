@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74957
+! Total Channels: 74967
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74973,3 +74973,13 @@
 @MonzonMedia
 @SuuRecapManga
 @AIStoryWorld-p2n
+@chrisfirst
+@rpgmovietrailers
+@FutuTek
+@zen_dreamnaut
+@poprimu
+@LeverageEdu
+@vividcore_ai
+@Everythingwithai-o2x
+@dallyai-2k
+@AIVideeo_22
