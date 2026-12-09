@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 75709
+! Total Channels: 75719
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -75725,3 +75725,13 @@
 @AnimeSleepChannel
 @Getstoriessleepy
 @SleepingStor
+@FootballAsleep
+@thecoziestsleepstories
+@SleepyStoriesWithSam
+@WesternSleepStories
+@SleepStories-forU
+@Perfectsleepstory
+@Sleepy_Tides
+@TwinklingTales-SleepStories
+@TheSleepHistorian-12
+@sleep-deeply-v6u
