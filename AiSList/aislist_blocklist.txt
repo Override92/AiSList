@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74674
+! Total Channels: 74684
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74690,3 +74690,13 @@
 @PSYCHEDELICDUNEODYSSEY
 @PSYCHEDELICGROOVEDRIVE
 @QuestNRest
+@QuietAuthorityBlues
+@rainyjazzsounds
+@RainyNightDrift9
+@QuillAndDiceMusic
+@questcoreambience
+@WarmHearthCinema
+@WhatsYourVibeTodayx
+@WhisperingSeasonsGlow
+@WhisperingEmberJazz
+@vr-m9
