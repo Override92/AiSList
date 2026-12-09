@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76334
+! Total Channels: 76344
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76350,3 +76350,13 @@
 @romancegirlielibrary_werewolf
 @FMPICTURES-z2x
 @ChroniclesOfTheCreated
+@UncleNixon
+@BrandDoodlesTV
+@UnpackedMythLore
+@StarScreamReee
+@TimelessLore0
+@FarmerMaggot-f1o
+@AIperations
+@CartoonGamesRussian
+@CryoFeedStudios
+@TheForgottenLores
