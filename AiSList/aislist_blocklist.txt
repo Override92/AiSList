@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74421
+! Total Channels: 74423
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74437,3 +74437,5 @@
 @4ztax
 @BlueRegga
 @Techfusion98
+@TechPoint-123
+@IslandoraMusicReggae
