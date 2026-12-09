@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74382
+! Total Channels: 74381
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -65433,7 +65433,6 @@
 @GhibliVillageLife-2026
 @Purrfectnarratives
 @FutureVlogger11
-@LuzEteernaa
 @Clips67123
 @minimakerstudio03
 @Theunknownfiles21-k9l
