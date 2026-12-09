@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74783
+! Total Channels: 74793
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74799,3 +74799,13 @@
 @Racc00n-ntt
 @Collin101-c6n
 @secondact-s8g
+@MarioStoryWorld-b6z
+@ItsGamePlayer-1
+@WeMakesSense
+@TabernaDeDrak
+@MoggedKaisen
+@Tinawolfe-g3h
+@Stickvengers
+@MomsBestRecipesCom
+@TheFictionExplained
+@JoanneChenTips
