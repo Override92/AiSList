@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 75462
+! Total Channels: 75469
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -75478,3 +75478,10 @@
 @ReelGlitzDrama
 @FlickReelsDramaOfficial
 @RealmOfRomanceFSZCF
+@VERTEXDRAMA
+@TheLastBreakfast
+@H2Dramas
+@ReelDrama-Max
+@PeakPeakDrama
+@FlickReelsShortDrama
+@DJ_LOVER__PM
