@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74390
+! Total Channels: 74389
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -59845,7 +59845,6 @@
 @animekitchenking
 @RiseMusic01
 @cookverse-d3c
-@AfricanTalesTV13
 @ChefNovaKitchen114
 @Hammu_vlogg
 @najafqasim
