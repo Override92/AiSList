@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76283
+! Total Channels: 76293
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76299,3 +76299,13 @@
 @BoWilderStories
 @UntoldGhosts
 @DarthHolocrons
+@Space_Rocker_Dude
+@StormzMonkStudios
+@TombiASMR
+@BossMusic-u4j
+@brainrottunes02
+@DuckieBrainrot
+@CrashBeam.master
+@animationAI-k1k
+@BrainRotEntertainment-vn
+@BrainrotAnimes
