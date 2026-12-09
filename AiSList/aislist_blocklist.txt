@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76454
+! Total Channels: 76464
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76470,3 +76470,13 @@
 @Musiccountry-Music
 @Aify-u2k
 @aifruby
+@OanhoanhNguyen-kx4nj
+@TheRustedFrontier-n4z
+@BavoASMR
+@AKidsWorld1
+@GameReality1
+@hiddeworldsasmr
+@ZoyaLovesASMR
+@ASMRuniverse-e8e
+@EveryMomentMatters-d3p
+@ApexHumanity-i7d
