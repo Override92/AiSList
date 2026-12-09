@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76233
+! Total Channels: 76243
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76249,3 +76249,13 @@
 @MidnightRomanceTV
 @Lunawritesstuff
 @TheAlphaChroniclesUS
+@Snifferbeastt
+@novelnights04
+@FloraRomanceTales
+@EverAfterDrama-01
+@DragonMomStories
+@ReviewRomanceChronicles
+@AudiobookRomanceTales
+@MoonlitLoveUSs
+@SweetFlick
+@alphakingarchive
