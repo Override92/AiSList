@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 75058
+! Total Channels: 75067
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -75074,3 +75074,12 @@
 @Grimepooch
 @Aikidsstory1-w5m
 @marciapsamuels
+@pixelarfilms
+@cuddlecloudAI
+@amyalyamyly4675
+@MiniChefAI22
+@8SecPrompt
+@AI_KimchSong
+@wonlabai
+@TinyEngineLabOfficial
+@Valerian89
