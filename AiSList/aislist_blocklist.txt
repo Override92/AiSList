@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74388
+! Total Channels: 74387
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -59141,7 +59141,6 @@
 @arcane-x-yt
 @stay-alivestories
 @maxresiste
-@mightyarsenal4
 @ماذا_لو-577
 @memorialhistoire
 @theastralproductions
