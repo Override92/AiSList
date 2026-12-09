@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74390
+! Total Channels: 74389
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -22682,7 +22682,6 @@
 @agewithstyle
 @childrenoflordyeshua
 @ChuchuArt266
-@BreakTheMatrixs
 @BoetezzPort
 @BlackandWhiteBible
 @AmbientNites
