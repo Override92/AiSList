@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74383
+! Total Channels: 74386
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74399,3 +74399,6 @@
 @planetsimulation
 @no-fluff-military
 @waseemvlogs786-k7j
+@crucefrateleadrian
+@mr.fearmark
+@thealgorithmsentyou
