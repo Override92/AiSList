@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74841
+! Total Channels: 74851
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74857,3 +74857,13 @@
 @RuthsRestingPlaces
 @RomantasyBookBites
 @SlideHistory
+@ChrononautChronicles
+@KindsExplained
+@GirlYnShibuya
+@Chapter11Story
+@RESTINMYSTERY
+@SleepyMajesty
+@WalterRetracesExpeditions
+@dafiyutup
+@SecretVisionTv
+@SpawnedinLore..1
