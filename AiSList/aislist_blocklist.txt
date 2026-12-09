@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76273
+! Total Channels: 76283
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76289,3 +76289,13 @@
 @npcclipsreal
 @QuzlyVideos
 @AdamTake
+@EconomicsofEverything-f2r
+@PokemonRager
+@KSL-KH-News
+@ApolloThink
+@UTubeTv-77
+@jofreltenda
+@ZQ2026-Cyan
+@BoWilderStories
+@UntoldGhosts
+@DarthHolocrons
