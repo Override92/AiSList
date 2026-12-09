@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74393
+! Total Channels: 74395
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74409,3 +74409,5 @@
 @BroaderBeing
 @bru3D
 @lainasoul
+@GunversityBrand-t5q
+@DramaKita-d6r
