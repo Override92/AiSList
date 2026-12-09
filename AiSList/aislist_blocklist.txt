@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74630
+! Total Channels: 74640
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74646,3 +74646,13 @@
 @KalenUnderforge
 @LIVOXMUSIC
 @lofi-cozy-musics
+@LoveSlow-x
+@LunaMG_LO
+@malf-the-bard
+@MellowJazzCafe777
+@MidnightHeart-5
+@mhjazzlounge
+@MidNightThrottle_0
+@Moon_Night_Heaven
+@MoonlitWonderer1
+@MysticDreamscapeHaven
