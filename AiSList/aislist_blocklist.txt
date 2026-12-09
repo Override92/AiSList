@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 75758
+! Total Channels: 75768
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -75774,3 +75774,13 @@
 @The-Sleep-Atlas
 @The-Sleep-Chamber
 @TheSleepyHistorian25
+@MoonlitSleepStoriess
+@SleepyHumanHistory
+@SleepyVoyages
+@SlowHistoryforSleep-x7j
+@SleepHistorywithSikandar
+@LostCivilizationsforSleep
+@StoriesBeforeSleep88
+@MysterySleepChronicles
+@MoonlitSleepStoriesTV
+@MidnightHistory-4Sleep
