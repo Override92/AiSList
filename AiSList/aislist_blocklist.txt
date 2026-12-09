@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76263
+! Total Channels: 76273
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76279,3 +76279,13 @@
 @HFYGalaxyStories
 @HFYStarUniverse
 @ZynthTales
+@thelastharbor-US
+@HFYGrit
+@The_Dragon_Queen-Tale
+@HFYMultiverse-d2d
+@B%E1%BA%A3ngL%C3%A0mm%E1%BB%9Bi
+@inkloreDune
+@Brainrotcapo
+@npcclipsreal
+@QuzlyVideos
+@AdamTake
