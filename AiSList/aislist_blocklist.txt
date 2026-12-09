@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 75479
+! Total Channels: 75489
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -75495,3 +75495,13 @@
 @RoseDog-vn2ky
 @HistoryUncoveredEveryday
 @driveerpmbrasil
+@GYMIQ.training
+@Lonvora
+@IronAnatomy3D
+@ScientificThinks
+@AnilPal-z7f
+@nourtalen
+@STEMSparkZone
+@Kancartoons
+@StableUniverseAi
+@Benjamin-v2c9v
