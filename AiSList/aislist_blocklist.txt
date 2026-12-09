@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74363
+! Total Channels: 74362
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -55100,7 +55100,6 @@
 @AncientHumansJournal
 @wilson-insights
 @AncientAlvin
-@PrimalExplainerHQ
 @Ancientaurax1
 @JoeyExplainer
 @BeforeUs1st
