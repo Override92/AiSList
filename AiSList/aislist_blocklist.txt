@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74704
+! Total Channels: 74714
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74720,3 +74720,13 @@
 @user-savyn
 @UndeadMinstrel
 @VelvetCathedral-q2g
+@TravelerMage
+@tranquilljazzmelody
+@TranquilCozyJazz
+@WoodlandCabinJazz234
+@SilentWorkspace-88
+@RetrowaveTapes
+@SoulRiverie
+@synthkrone
+@SilentRoninZen
+@SensualVibes12
