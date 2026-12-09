@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74419
+! Total Channels: 74421
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74435,3 +74435,5 @@
 @CouldYouSurviveHistoryTV
 @DisneyMagicalSymphony
 @4ztax
+@BlueRegga
+@Techfusion98
