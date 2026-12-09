@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74362
+! Total Channels: 74361
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -32059,7 +32059,6 @@
 @dgeggi
 @TSUKIAURA-41k
 @NordicSilenceMusic
-@MiddleEarthLegends
 @Passingrain123
 @afterdauwpop
 @cozywarmambience0818
