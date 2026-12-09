@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74901
+! Total Channels: 74908
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74917,3 +74917,10 @@
 @OneByOneExplainedYT
 @UnlitHuman
 @GeoCelebrityHub
+@entresense-youtube
+@TapisNature
+@YTHistoryToday
+@CrimeLimeOfficial
+@howish_why
+@curoxsight
+@LofiCty
