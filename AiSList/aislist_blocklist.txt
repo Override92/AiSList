@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 75738
+! Total Channels: 75748
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -75754,3 +75754,13 @@
 @spacesleepchannel
 @TheSleepyWonders
 @ScienceStudySleep
+@SleepAIOfficial
+@good_sleep_stories
+@PeacefulSleep-o6w
+@SleepDexLore
+@Bhailamiya01
+@TheSleepySafari
+@while-you-drift-for-sleep
+@SoftMotionSleep
+@SleepNowReal
+@DeepSleepScience-YT
