@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74610
+! Total Channels: 74620
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74626,3 +74626,13 @@
 @ElderBastion
 @Eldoria-Sounds
 @EmberloreSoundscapes
+@EndlessJourneyLofi
+@epicbattlemusic88
+@EpicWaveJourney
+@Eternal-FM
+@ExpandedSilence
+@FiresideRealm
+@FluxwaveFM
+@FM-KITSUN%C3%89
+@FrequencyRetro-like
+@Funkymoire
