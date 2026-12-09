@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74370
+! Total Channels: 74368
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -29589,7 +29589,6 @@
 @TheAnimalPerson
 @FolktaleSparkLandTV
 @TheKindnessRoad
-@AfricanTalesByHeart
 @EarthRebornHFY
 @AfroKoreanStoryDramaTales
 @WildWestLoveTales-7p
@@ -29667,7 +29666,6 @@
 @TalesfromanAfricandrum
 @TalesbyUgo-v3q
 @AfroKTalesChronicles
-@SapphicSleepTales
 @OrcHearthglowTales
 @LitAfricanFolktales
 @TalesForTeens1
