@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 75529
+! Total Channels: 75539
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -75545,3 +75545,13 @@
 @SweetFateTheatre
 @ReignRushClub
 @CosmosConfirmed
+@SecretChapters-10
+@ZakazanaHistoriaPolski-v5s
+@LUMANOVA-d3f
+@EightDistrict-z7q
+@VelvetSoulRevival-i2e
+@MIDNIGHTSTORIESTV-u5k
+@EmbersongRecords-y5m
+@BloodofTheNorth-l1z
+@StormboundChants-c7p4w
+@Jimjimmovich-u8i
