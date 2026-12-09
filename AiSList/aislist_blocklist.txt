@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74392
+! Total Channels: 74391
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -61949,7 +61949,6 @@
 @bablooo_vlogger_odia
 @EpoxyStudio-w6p
 @childrenscity3687
-@Raxofax
 @JeanPhil.official
 @don.fluff_AI
 @Surprise-u2
