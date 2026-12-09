@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74381
+! Total Channels: 74386
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74397,3 +74397,8 @@
 @marginread
 @%D9%81%D9%83%D8%B1%D8%A9%D9%88%D8%B1%D8%B3%D9%85%D8%A9-%D8%B88%D8%B0
 @NikandrSurkov
+@NickAutoStuff
+@StreetFighterHUBTV
+@justiora-s6h
+@NetworkChuck
+@114BMC
