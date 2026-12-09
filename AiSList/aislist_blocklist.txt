@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74744
+! Total Channels: 74754
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74760,3 +74760,13 @@
 @Rustichavenjazz0
 @ShadowveilSanctum
 @OfficialQuietWorlds
+@TheEmeraldCall
+@orgasvm
+@MistyLodgeJazz
+@MechacoreMusic
+@TheRedRoofRadio
+@luvessa_music
+@RPGDungeonMusic
+@ReadWithFantasy
+@TavernsMuse
+@retrofunky
