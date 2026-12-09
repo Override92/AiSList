@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74734
+! Total Channels: 74744
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74750,3 +74750,13 @@
 @TheRealmofElderwyn
 @SnoopyMood01
 @MoonflowSleep
+@starlinesignal
+@SyntheticSunset-z
+@RockinCadillacStation
+@symphony_of_the_knight
+@SnoozeJazz
+@thejazzcure
+@StillRoomOfficialMusic
+@Rustichavenjazz0
+@ShadowveilSanctum
+@OfficialQuietWorlds
