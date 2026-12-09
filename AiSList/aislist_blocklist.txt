@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74394
+! Total Channels: 74393
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -16729,7 +16729,6 @@
 @Curiosity-Orbit
 @corazondebolero-1992
 @AnishaMovieReview
-@ruthchristieyt
 @marginiq
 @bestlifemovies
 @blindajedivino1
