@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 75246
+! Total Channels: 75256
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -75262,3 +75262,13 @@
 @Priestley_a
 @MiraxStudio
 @ShamilaLengsfeld
+@andreivrancianu
+@AnthonyImplements
+@audreyjoel1
+@formastudiopost
+@styx_7prod
+@BehindTheShadows-u8w
+@DreamVibesFilms
+@soegimitroBOOM
+@antonioeduardovfx
+@himil.zungal
