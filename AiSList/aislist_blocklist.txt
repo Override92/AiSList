@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74416
+! Total Channels: 74418
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74432,3 +74432,5 @@
 @%EA%B2%BD%EC%A0%9C%EB%A5%BC%EC%95%8C%EB%A6%AC%EC%9E%90
 @Wisteria_Drama
 @the-backstory-01
+@CouldYouSurviveHistoryTV
+@DisneyMagicalSymphony
