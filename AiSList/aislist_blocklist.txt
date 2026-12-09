@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74362
+! Total Channels: 74361
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -32527,7 +32527,6 @@
 @Sleepy.Mystery.Channel
 @Quante-k8g
 @HumanAscendancyYT
-@TheFinalRevenge-r5f
 @FortifiedMindstory-g5i3m
 @HumanReign
 @MrBack-e6o
