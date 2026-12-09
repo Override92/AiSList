@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74390
+! Total Channels: 74389
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -43173,7 +43173,6 @@
 @AfricanStoriesByDaks
 @nadorich-f4y
 @SunsetAfricanStories
-@TheVelvetMoon-f9t
 @ZamiraFolktales
 @vikingwolvesmusic
 @RealStick-i8x
