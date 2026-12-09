@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74389
+! Total Channels: 74390
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74405,3 +74405,4 @@
 @VintageChristmasVault
 @JazzySlacks
 @%ED%95%A0%EB%A7%8C%ED%95%9C%EA%B0%80
+@JUNGLEEMPIRE-b2o
