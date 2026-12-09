@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 74378
+! Total Channels: 74377
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -42726,7 +42726,6 @@
 @LunaDeVirgo85
 @Double-Tap-i2k
 @StayAskew
-@TinfoilTheory
 @HomelabTheRightWay
 @TheMachinesOfHistory
 @Heleryon
