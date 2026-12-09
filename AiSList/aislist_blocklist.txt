@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 75499
+! Total Channels: 75509
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -75515,3 +75515,13 @@
 @aromat_kazana
 @MollucanStaycation
 @BGMAESTHETIC
+@UnknownEra-j4k
+@okaymam07
+@nomuexplains
+@Warshi99
+@GetYr_ECE
+@FatCatAuto
+@PoPoDramaMania
+@FolkBeatsAI-2
+@folk_love_PL
+@fsicon
