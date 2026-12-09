@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 75469
+! Total Channels: 75479
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -75485,3 +75485,13 @@
 @DJ_LOVER__PM
 @오래된설계도
 @漫剧星球_aigc
+@VidVaultDrama
+@Mapledrama-g3d
+@AsuraShortDrama
+@MABOYORU
+@FarSignalOpen
+@Mystivaro
+@NeonBlade82
+@RoseDog-vn2ky
+@HistoryUncoveredEveryday
+@driveerpmbrasil
