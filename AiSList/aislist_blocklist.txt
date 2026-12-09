@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 75126
+! Total Channels: 75136
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -75142,3 +75142,13 @@
 @Anavaicartoon
 @ANIMATEDAIKIDSCARTOONS
 @ANIMATIONAI-k4i
+@AnujPlayverseUSA
+@balmitra_aicartoon
+@Betweentheframes001
+@bhaveshGour-007
+@kidstimeABC1
+@BibleComicsAI
+@BibleTreasuresNow
+@BISHUBAIAICARTOON05
+@catloveSJ_studio
+@CritterTalesAIHd
