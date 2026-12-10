@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 77372
+! Total Channels: 77382
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77388,3 +77388,13 @@
 @SnowlumeChristmasMusic
 @history_beyond_ar
 @WesterosEchoes
+@RelaxingChristmasAI
+@HeartstringsDrama-u8b
+@BookCharactersAIVersion
+@TheJoyJingles
+@CrystalMurrrr
+@FluffyMeowVillage
+@JetDon9
+@SkylineBoss9
+@DarkTitan-h2d4r
+@RedBoss9
