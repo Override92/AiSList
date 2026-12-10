@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81541
+! Total Channels: 81551
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81557,3 +81557,13 @@
 @ForgeofMetal
 @StoryNova-831
 @AbibigroKids
+@MugDice
+@rebecca-c1i5b
+@MysticRealm-A
+@ItsArbitrax
+@HFYGreetings
+@MoralStoriesStudio-21
+@officialtalesbyochanya
+@FolktalesGrandCollection
+@uzdragons
+@K-ReelProductions10
