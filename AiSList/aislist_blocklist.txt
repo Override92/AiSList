@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 77927
+! Total Channels: 77937
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77943,3 +77943,13 @@
 @LesMythesDuSommeil
 @DozeNestStories
 @AuralinNights
+@CrimsonMafiaBoss
+@CatFamily68
+@TheKrylixSci-Fi
+@VoidwakeSci-Fi
+@SilentLoveStoriesz
+@AncientNights-h6c
+@IsmrabPack
+@RejectedandReborn
+@LDSLINEASMR
+@InsparktionStudio
