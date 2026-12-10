@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 77103
+! Total Channels: 77113
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77119,3 +77119,13 @@
 @Unclejani-q4x
 @RatatouAI
 @weststorieslove
+@MindDecoded53
+@AcappellaLab
+@HeartsOaths
+@aicoversongs-n4q
+@HighlyQuestionableAI
+@RamjeetEkkamusic7870
+@BlackMountainStories
+@MUZCOVERKG
+@AnimationRP77
+@MetalWorshipLab
