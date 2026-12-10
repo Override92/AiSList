@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 77012
+! Total Channels: 77013
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77028,3 +77028,4 @@
 @MR-clips-x7g
 @RoyalLore-q7j
 @VelvetPromises-k8m
+@navegarhistorico
