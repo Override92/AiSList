@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78767
+! Total Channels: 78777
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78783,3 +78783,13 @@
 @LegendsofWest
 @WhispersattheBall
 @MonicaFavaretto1
+@KaysWerewolfRomanceLibrary
+@MonicawolfQueen
+@ShadowAlpha-x6j
+@AlphaMateConfessions
+@GoldenCowboy-a1
+@ObsidianCrownStories
+@MyStoriesTube
+@VenomandVelvetstories
+@loresmidnight
+@CanyonLore9
