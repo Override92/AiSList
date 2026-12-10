@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78232
+! Total Channels: 78242
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78248,3 +78248,13 @@
 @Dolcerror
 @AuthenticWesternStories
 @DustHonorStoriesUS
+@WildWestLove-a1
+@SecretLoveStories-r1s
+@ShadowfangChronicles
+@MeowwGalaxy
+@Green_Harry
+@cartoonFearLab
+@Min-Drama%E5%88%86%E7%A7%92%E5%8A%87%E5%A0%B4
+@BloodOathStories77
+@HisNameinMyHeart
+@omasstorynookjr
