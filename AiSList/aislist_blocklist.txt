@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80204
+! Total Channels: 80214
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80220,3 +80220,13 @@
 @tales2rutime
 @CrownBetrayalStories-t2g
 @FMSTORYHUB__2.0
+@RomanceBeyondTime
+@TheHFYArchiver
+@UntamedFrontierLove
+@DureQueen-w1b
+@The500HQ
+@KindnessCornerOfficial1
+@elizabethflorez1592
+@FireplaceStories1
+@Lulukids7592
+@AlphaLoveStoriesUS
