@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80105
+! Total Channels: 80115
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80121,3 +80121,13 @@
 @Cinorix-w6h
 @AnimatedFlixStudio
 @ManhwaUniversz
+@GeoLocus-y7o
+@MidnightHeartVault
+@ChicShortDrama
+@Mr.LucyStories
+@%E5%B0%8F%E7%94%9C%E6%95%85%E4%BA%8B-y8p
+@khanhle-z6s7e
+@LanLe-ch8vl
+@HFYStoryVault-o2p
+@AlienHFY-d9v
+@EchoesofEverywhere-p9f
