@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82737
+! Total Channels: 82735
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -38047,7 +38047,6 @@
 @HumanUnchanged
 @MintedHistory
 @MasterK-e3d
-@POVNICOFINANCE
 @historyawn
 @HistorySleepYT
 @HistoryBedtimeStories_0
@@ -47304,7 +47303,7 @@
 @Blink_Explains
 @Claude-x5z
 @Curious_Kitty_official
-@beyondif22
+@theknownprophet1
 @Blizzard_Pizza
 @PlotX15
 @tenfoldscale
@@ -57072,7 +57071,6 @@
 @PEPPER_FILMS
 @jovelyngonzales751
 @MiloTaza
-@anime_AIWORLD
 @eonvoro
 @ghiblicookingvideos
 @Nikhil-gh5so
