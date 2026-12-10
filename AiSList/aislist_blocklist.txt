@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78556
+! Total Channels: 78566
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78572,3 +78572,13 @@
 @RuthlessMystique
 @satimusicstudio
 @archive.whispers
+@TheRomanceArchive-o2m
+@MafiaHistories
+@TheNightLore2
+@FrozenCrownStories
+@JmcSamsel
+@CowboyLoveChronicles-f5t
+@Prisma-y2h
+@TheAlphasTrueMate
+@MoonHeartLibrary
+@DarkFamilyStories-h2
