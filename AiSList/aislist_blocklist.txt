@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78655
+! Total Channels: 78665
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78671,3 +78671,13 @@
 @ForcedLoveChronicles
 @BoringMyths
 @StoryVaultChronicles-w5n
+@NamelessGunmanStories
+@De-AngelaTv
+@WesternOutlawStories
+@HaChu-pv8px
+@AncientSlumberYT
+@mafiamusevelvet
+@CloaksScrolls
+@mystic_divinejbp
+@Drama_Dex
+@TheUnwrittenPast-t6w
