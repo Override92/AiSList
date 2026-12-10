@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79017
+! Total Channels: 79027
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79033,3 +79033,13 @@
 @LegendsofHumanity-l6q
 @MafiaSecretLibrary
 @EvilStudio95
+@BigxXxMistake
+@MafiaEmpireStories-b4p
+@EmmasStoryVault
+@ThornHeartRomance
+@trunglequang-me6gp
+@NovelStoryMylife
+@franmartucci3462
+@LunaRomanceLibrary-f9v
+@EternalBLAudio
+@CrimsonBondOmegaverse
