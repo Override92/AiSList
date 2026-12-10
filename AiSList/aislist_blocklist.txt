@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80460
+! Total Channels: 80470
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80476,3 +80476,13 @@
 @MrRyanStories-8e
 @SutterLongfellow
 @HitunDrama
+@StarlightArmada
+@silentstoryhouseg6s1t
+@CowboyWhispers
+@jarnsagamusic
+@OtherWorld-r6d
+@cinematic-orchestral-music
+@GalacticTitanHFY
+@StarboundStories
+@Theboss-Stories-x4i
+@cole.history
