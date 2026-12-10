@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79928
+! Total Channels: 79938
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79944,3 +79944,13 @@
 @HFYMOVE-o7e
 @HFYOnslaught
 @VillageFrame122
+@IronVanguardHFY-o8g
+@DramaZone24-i8r
+@LiveManiaRomanceShorts
+@ConsumerLantern
+@TRVevorReview
+@owntimestory
+@TKVevorReview
+@TheHiddenchapters267
+@GalacticWarVault
+@TigaExplains
