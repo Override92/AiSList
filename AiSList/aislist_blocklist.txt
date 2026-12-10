@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80837
+! Total Channels: 80847
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80853,3 +80853,13 @@
 @DreamIgniters-d8o
 @WerewolfMoonveilStories1
 @HeirsandHeartbreak
+@CandlelitHearts
+@vestaniche
+@EchoesoftheGods-tv
+@DivineDrowsing
+@HFYGalacticTales-r8h
+@AsadHussain-n9j
+@NebulaNarratives-v4p
+@TerranApex-v3z
+@MafiaBossStories-q9d
+@LoveStoryLounge-n9s
