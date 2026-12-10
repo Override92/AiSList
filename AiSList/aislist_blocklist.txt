@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81851
+! Total Channels: 81861
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81867,3 +81867,13 @@
 @MafiaStoriesBoss-u6o
 @OmegaHeartsBLStories
 @ZubbyAnimation
+@HumanityWarArchivesHFY
+@THERHUMBAARCHIVES
+@b.justbe
+@ShadowwSyndicate
+@RedditXAlpha
+@TheSketchyDood
+@NobresDesires
+@wildwestworld-j5s
+@MythosChroniclesX
+@TheCowboysHeart-w1s
