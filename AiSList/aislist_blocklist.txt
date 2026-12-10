@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79360
+! Total Channels: 79362
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79376,3 +79376,5 @@
 @MiraLoveStories
 @everafterstories-ad
 @Rainbow_BeeL
+@เวหาภาผล
+@historypageofficial123
