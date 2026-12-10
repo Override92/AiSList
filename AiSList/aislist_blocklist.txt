@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76716
+! Total Channels: 76726
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76732,3 +76732,13 @@
 @cena_ia
 @Legendary-Tech-l9n
 @HFYChor
+@aikabeh
+@GalacticSecrets-o4l
+@deal-scope
+@HumanityAscends-d6h
+@Sci-FiGalaxyWars
+@PooPooFun04
+@StudioBanglaYT
+@EchoRiot-p9h
+@GodsoftheWorldStoriesHQ
+@SilentLoveStories786
