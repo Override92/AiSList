@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 77917
+! Total Channels: 77927
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77933,3 +77933,13 @@
 @Thestory-room8-girl
 @NgozisMoonlitStories
 @BeyondBiology-x3n
+@HomiiDrama
+@NyxarWarsHFY
+@CinematicPopReggeae
+@FamilydramaShows
+@CreaturesofDesire
+@ColdForgeHFY
+@MoonlitAlphaVibes
+@LesMythesDuSommeil
+@DozeNestStories
+@AuralinNights
