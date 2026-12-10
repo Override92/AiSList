@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79779
+! Total Channels: 79778
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -71615,7 +71615,6 @@
 @OddBargains
 @GrimArchives07
 @altargods
-@streetcatslife
 @Gyaanbhakti-j5o
 @NASCARRacingCentral
 @GoldenHourCovers-p9l
