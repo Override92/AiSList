@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 77877
+! Total Channels: 77887
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77893,3 +77893,13 @@
 @TheAlphaKingsStories
 @AlphaKingsEmpire-l4h
 @mimismidnightromance
+@GalacticColdHFY
+@moonfang_romance
+@TheAlphaRomanceLibrary
+@DigitalMagma
+@TheBoringHistory01
+@ThinkPast50
+@MusaVelvetBonds
+@Tralaco_Studio
+@FireZXtra
+@DoctrineXHFY
