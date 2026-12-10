@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76657
+! Total Channels: 76667
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76673,3 +76673,13 @@
 @Learn-Arabic-Fast
 @MuntahaFairyTales
 @HumanitysRoarOfficial
+@Narrixa-e1v
+@BolafadAI
+@gabrielavalles6889
+@RikBolware
+@TheHiddenEmpire-m9k
+@MindMythsWithGracie
+@EverAfterFilmStudios
+@Epic-StoryVault
+@Myths_Melodies
+@TheHypeCheck-u1d
