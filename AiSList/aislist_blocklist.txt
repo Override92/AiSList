@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83348
+! Total Channels: 83358
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83364,3 +83364,13 @@
 @TheIdleAtlas
 @ChristianKidsBooks
 @MeadowStoriesyt
+@whereheartsrestaudio
+@ancestoraltar
+@hierarkiyafilms
+@AfterMoonNostalgia
+@historyincognito
+@FrontierHearts-l2t
+@CowboyChronicles-t3q
+@RhymeyStoriesHFY
+@StoriesWithIfy
+@gameofaithrones
