@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79170
+! Total Channels: 79180
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79186,3 +79186,13 @@
 @ScholastumProvost
 @LianaRomanceLibrary
 @MoonNoirLoveStories-r6x
+@WestveraStudio
+@VelvetReggaeSoul
+@AmbroseNightLecture
+@HearthsofMyths
+@THEFORGOTTENSTORIES-222
+@BLACKINSEOULTV
+@BuddhaCoha
+@Mafia-Curves-YT
+@BzlHFY
+@InterstellarHumanity
