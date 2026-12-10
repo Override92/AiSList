@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81035
+! Total Channels: 81045
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81051,3 +81051,13 @@
 @VintageDonStories
 @CruelBossStories
 @SeoulHiddenHearts
+@EmpireofDestiny-t2r
+@FatherFigureStories
+@ApacheWarriorHearts
+@WildCowboyNights
+@AmericanStoryworld-t1
+@MafiaMansionStories
+@WolfEnigma
+@TheMidnightMythsChannel
+@NacidosCarta
+@TheUnbrokenLine-b4v
