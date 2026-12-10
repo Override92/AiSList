@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78383
+! Total Channels: 78393
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78399,3 +78399,13 @@
 @kaleni-off
 @HerHiddenHeartStories1
 @theplumcourt
+@DreamSummaries
+@knseditor-b8n
+@T.MNyxenAudiobooks
+@VesperByCandlelight
+@kimi_no_eiga
+@MobMythos
+@LittleKindHearts-r4l
+@ShelfofDestiny
+@StoriesByMartha
+@BlossomStories-c4d
