@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82002
+! Total Channels: 82012
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82018,3 +82018,13 @@
 @chroniclesandrealms
 @Zollo-g8s
 @congtran228
+@SugarAuthor
+@BillionaireRomance-g1c
+@Zurikora
+@HiddenRealmTV-03
+@Thestorylounge1923
+@BooksCloud
+@RalphGibson-j2v
+@GuidedbytheWordUS
+@TheDragonRealmHFY
+@BedtimeDiscover
