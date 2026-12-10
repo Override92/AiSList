@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80135
+! Total Channels: 80145
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80151,3 +80151,13 @@
 @infinitehistory1-2
 @MergenTheStorytealer
 @Story42telling
+@Revnreason
+@Midnight-Narrate
+@NightfallHistory-YT
+@BlackRoom-b3u
+@CosmicHorizons-o6l
+@TartarusSymphonia
+@DrowsyDiscovery
+@DreamHarbor-u9f
+@The_Great_Myths
+@TheCandlelitHistorian
