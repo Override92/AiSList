@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82581
+! Total Channels: 82580
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -32573,7 +32573,6 @@
 @SoraTori
 @DramaFlow_Global
 @SyntheticProfessorArt
-@josemiguelmoreno.higgsfield
 @Sadrican
 @powerfulaivids
 @Realframeyt
