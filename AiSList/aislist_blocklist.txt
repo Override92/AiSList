@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80488
+! Total Channels: 80498
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80504,3 +80504,13 @@
 @Annstories-u4
 @LoveBehindWealth
 @EliteSecretsSociety
+@WesternVignettes
+@TheGunslingersOath
+@InnocentCowboy
+@GhostTrailBallads
+@HFYJuggernaut
+@LOLA-h5s3o
+@SeoulPromiseDiaries
+@CowboyHeritage-d9s
+@ForgottenFables-c2r
+@GoldenSaddleStories-t8i
