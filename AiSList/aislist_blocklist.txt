@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81422
+! Total Channels: 81421
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -51434,7 +51434,6 @@
 @thebilliondollarempire
 @2Beyondascension
 @Explore-The-Netherlands
-@stickmancoo
 @jfeguy
 @Gadgets_Tonic
 @ryan_investing
