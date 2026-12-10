@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78049
+! Total Channels: 78059
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78065,3 +78065,13 @@
 @CNNPAKNews
 @SomnoraArchive
 @MemeDrift-m6f
+@BeWafaAshna-u6l
+@RailwayRecords
+@GermanEveryday1
+@BoringbyDesign-kw3
+@SamarpanKarjeeOfficial
+@Toonbit_tv
+@GodsinStone
+@chaos-u7u
+@Echoesoftheancestors-u8r
+@AiRoleplay-fun
