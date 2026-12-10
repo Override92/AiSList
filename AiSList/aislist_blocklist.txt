@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78907
+! Total Channels: 78917
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78923,3 +78923,13 @@
 @TwistCDrama
 @NoraJoeentertainment
 @StoryGlint-w3o
+@CinematicReggae
+@Bloodboundmoonstories
+@Brittneyromancelibary
+@ClassicChristmasSongss
+@MovieRecapsHubPodcast
+@mafiaromancemultiverse
+@Rstory600
+@CatTouchy
+@TheNodyssey
+@blu_beeL
