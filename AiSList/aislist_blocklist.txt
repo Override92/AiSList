@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78463
+! Total Channels: 78473
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78479,3 +78479,13 @@
 @MinLwin-n5q
 @noctarynlore
 @DonsCurvyMuse
+@AMBWMafiaStories
+@BossLove-k1
+@DarkCradle-i2e
+@Ailegendstory-k4o
+@GeneralLoveStories
+@BlackDonStories
+@BrainRotLandia
+@RegencyRomance-YT
+@TheForgottenPast-YT
+@HP_Story1
