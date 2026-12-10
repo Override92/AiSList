@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76706
+! Total Channels: 76716
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76722,3 +76722,13 @@
 @TheMythPro
 @TheIrishArchive
 @Digivyx-q4e
+@BeforeYouBuy-h8d
+@WesterosChronicles7
+@TechNest-v6t
+@PickofthePack-e1x
+@MacroMatrix-j7g
+@Sci-FiOrbit
+@HFYXith
+@cena_ia
+@Legendary-Tech-l9n
+@HFYChor
