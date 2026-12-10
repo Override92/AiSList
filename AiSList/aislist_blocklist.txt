@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80243
+! Total Channels: 80253
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80259,3 +80259,13 @@
 @tick-hunter-official
 @QuickSave-e2c
 @HFYWarlord
+@AncientMythos074
+@SweetDramaMedia
+@fmkahani-h7b
+@TalesbyJuliet
+@PlotMotion-01
+@RunaAndEirik
+@CowBoyStoryDaily
+@EliteVendetta-h9n
+@DreamVerseBL38
+@CayJay
