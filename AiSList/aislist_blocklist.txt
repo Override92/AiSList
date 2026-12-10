@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79781
+! Total Channels: 79782
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79797,3 +79797,4 @@
 @bluefoldercrime
 @bot_plot
 @مالكمحمد-ل8ه9خ
+@idolosaldivan
