@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83168
+! Total Channels: 83178
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83184,3 +83184,13 @@
 @WildWestDiaries-z2b
 @MoonlightMateStories
 @WestwardEmber
+@CalmDreamStory
+@MistandFire
+@blwithoulables
+@ChimpanziniBananiniAi
+@MindCraftedPsy
+@Talesbymera
+@WildWestVixens
+@THESTORYBAOBAB
+@MysticalMusicCeltic
+@Som_nirel
