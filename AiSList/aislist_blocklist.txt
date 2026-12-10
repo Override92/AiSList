@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76922
+! Total Channels: 76932
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76938,3 +76938,13 @@
 @ProductBeacon-Gen26
 @SmartheSelects
 @Top5TechGiant
+@ZomiAIStudio
+@TopProductPicks2
+@PracticalPicksUSA
+@USTrendWatch-n5w
+@TipaulaBoiMuzik10
+@Gre-m6m
+@TrellisArray
+@AI_cover-2026to
+@meghasaren
+@Aklmelody
