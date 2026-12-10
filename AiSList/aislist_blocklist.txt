@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82805
+! Total Channels: 82815
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82821,3 +82821,13 @@
 @teddyenglishstories
 @JasperNorman-v7n
 @hiroshibi
+@HFYAristarianChronicles
+@Dreamscout
+@MysticEgyptSounds1999
+@DesertLanternMusic
+@alderpikin
+@CrownedPrayerproduction
+@MythicOfficialChannel
+@Monogog
+@DramaMirage
+@MythicRest
