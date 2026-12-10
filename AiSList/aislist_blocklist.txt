@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78857
+! Total Channels: 78867
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78873,3 +78873,13 @@
 @ValyrianDreams-p8x
 @RealmsOfSilenceMusic
 @FORCE-LORE
+@HuntCinemaTV
+@dragonking.romance
+@KingofthePack-c5r
+@HawthorneStories-y5p
+@History-For-Hours
+@JusticeTrialFiles-s8f
+@KoreanMafiaKingdom
+@SacredSignal-j1g
+@zayabldiaries
+@PlotWaveDramas
