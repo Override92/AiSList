@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80957
+! Total Channels: 80966
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80973,3 +80973,12 @@
 @StoryHaven-us
 @SpinNova-c5w
 @SkeletonAILab
+@robinhood-i5p
+@MafiaoraStories
+@Mythic_Arcc
+@RomanceStoriesbyEmma
+@Rules_and_Silence
+@TheFreedomArchivesYT
+@TheQuietHistorian0
+@CleopatraVII-b2z
+@New_Pocket_FM_Story011
