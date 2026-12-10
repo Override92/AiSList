@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79802
+! Total Channels: 79812
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79818,3 +79818,13 @@
 @TheKingsBeloved-y5g
 @DramaPlanet-k8z
 @RevengeWithinTheFamily-l8v
+@ClaraRomance-v8m
+@RomanceLily-f8d
+@HistoriaYPasado-b4z
+@AlphaDrama-h3h
+@RajuT-l8j
+@HiddenBillionaireStoriesH
+@DramaQueenStories-c7m
+@JusticeStory-w4k
+@Cherinntales-j3s
+@StoryCafeHindi-p1x
