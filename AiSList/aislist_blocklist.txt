@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82845
+! Total Channels: 82855
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82861,3 +82861,13 @@
 @MoonlitPassages
 @HistoryScrollsTV
 @78destiny1
+@Loreveil-TV
+@EngineerUncivil
+@mubexplain
+@FortunefolktaleTV
+@Selinastorytime1
+@Dj_Nemu_Sagarpur
+@DreamcoreDrama
+@Uniquenaps
+@lucashey9767
+@KimiRecap
