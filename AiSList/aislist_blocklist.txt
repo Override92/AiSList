@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81144
+! Total Channels: 81154
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81160,3 +81160,13 @@
 @MidnightRoseWaves
 @writtenbyVishpooh
 @JawManhwa
+@retro-reroll
+@Calm_MomStories
+@thedadstoryhub
+@UndertheGrid_1
+@WesternJourneys
+@Lonely-Dad
+@bez_paniki_remont
+@YearsInHours
+@SapphicStoryRomance
+@StorytimeWithJoeAndJenn
