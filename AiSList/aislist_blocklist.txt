@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80579
+! Total Channels: 80589
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80595,3 +80595,13 @@
 @EasyFinance-d4j
 @DreamStoryAi-r8k
 @sixstarsx2
+@YURIVIBES-n2e
+@VINTAGEMAFIA-b1t
+@SinfulHeartsStories-u2s
+@MoonlitDiaries-e2v
+@YuvrajGhodke-d8p
+@TheMafiaStoryRoom-f7i
+@HOACompilation
+@Western-t6e
+@PhantomDonStories
+@TheSilentDon-y5i
