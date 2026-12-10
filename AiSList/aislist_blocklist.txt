@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82183
+! Total Channels: 82193
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82199,3 +82199,13 @@
 @QuietMomentsSpeak
 @Obsession_and_Devotion
 @StoriesHub-2
+@FlourishUdam-f6e
+@janebeelaudiostories
+@MafiaBossStoriesLove
+@Naomiromance_studio
+@thepatmorechronicles
+@WildFrontierStories-k9y
+@TheMafiaDiaries-e1
+@BAOBABQUEEN
+@AuroraofAsgard
+@ScapegoatStories2003
