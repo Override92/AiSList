@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80125
+! Total Channels: 80135
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80141,3 +80141,13 @@
 @themoneyseat
 @WaatMaat
 @Sagaeon
+@MoneOnDaBeat
+@AftertheNeon
+@Neontech123
+@Ulioyoreelworld
+@mythologyvault.official
+@FolkloreOfTheMotherLand
+@FaithVia1
+@infinitehistory1-2
+@MergenTheStorytealer
+@Story42telling
