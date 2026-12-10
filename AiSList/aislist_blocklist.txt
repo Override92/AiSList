@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82391
+! Total Channels: 82401
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82407,3 +82407,13 @@
 @IronSkald4027
 @SkyHollowsSounds
 @BlackQueenStories2026
+@DirtyRoadandDivineLove
+@AmericanBillionaireStories
+@Mindosophy.Official
+@stateoffilm
+@Mythic_Realms_00
+@LycanReignOfficial
+@MegaDrama-sa
+@Oldstoriesandproverbs
+@MaisonStories
+@Everydaexplained
