@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78473
+! Total Channels: 78483
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78489,3 +78489,13 @@
 @RegencyRomance-YT
 @TheForgottenPast-YT
 @HP_Story1
+@EllasRomanceChronicles
+@Mr.BRAINROT-d7p
+@ArturLionheart
+@GadgetKorean
+@FamilyBedTimeStoriesPod
+@TheLastMythologistFU
+@DriftWithMyths
+@mindspets
+@BL_Stories_Crown_Claws
+@Valentineswrites
