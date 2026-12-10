@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80629
+! Total Channels: 80639
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80645,3 +80645,13 @@
 @NinjaExplains-k1z
 @DeepExplain-r5v
 @TheHumanCode-m6f
+@Explainer-y4k
+@Rockwell-v9z
+@TherollinghomeTV
+@TheExplanationguy-u9n
+@Afaf-m1g4p
+@HiddenEngines-l5e
+@fgawfwafg
+@TorqueTheory-k2w
+@thecosmicindex-e9u
+@CraveExplained-r2r
