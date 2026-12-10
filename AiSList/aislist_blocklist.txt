@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79851
+! Total Channels: 79861
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79867,3 +79867,13 @@
 @KUDStories
 @Tales_by_Kween
 @LifeStories-ls8
+@VictoriaRomance
+@feralthronestories
+@BlackIAmStories-d9w
+@HFYGalacticTales-b3p
+@HFYGalacticLegends-k6f
+@CosmicFiction-s5l
+@SignalsFS-i2g
+@LastBastionHFY-x8e
+@SecretStories-n2o
+@GalacticApexHFY-q6i
