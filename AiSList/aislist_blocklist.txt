@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79432
+! Total Channels: 79442
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79448,3 +79448,13 @@
 @darkmoonromance
 @MidnightCarriages
 @perfectblackstories
+@lydiawerewolfromance
+@starbornehfy
+@eternityart3568
+@hungryminded
+@RockestraSymphony
+@LePactedeCendres
+@UnhingedHistory-1m
+@FolktaleByTimmy
+@myafrofolktales
+@dragonblood_romance
