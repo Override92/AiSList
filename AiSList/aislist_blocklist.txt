@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80480
+! Total Channels: 80478
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -50527,7 +50527,6 @@
 @CuriousEnough001
 @WhatIfMaxVideos
 @TheAgent405
-@CannotExplainHub
 @Whatif-f6t
 @EndworldData
 @smartsparks12345
@@ -50535,7 +50534,6 @@
 @beyond_imagination_into_motion
 @Burrowwly
 @HugBuddy-w1z
-@Merrymaslatte
 @groompulse
 @SeenPup
 @The_Cozelle
