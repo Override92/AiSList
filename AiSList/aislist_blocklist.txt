@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80717
+! Total Channels: 80727
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80733,3 +80733,13 @@
 @AlphaKingTales-m8o
 @DramaDose-n8h
 @AlphaKingChronicles-j2e
+@GiraffeTheater-n9p
+@ReelRealms-s2i
+@CrownStories-k2z
+@EvelynDreams-c8k
+@echo01_log
+@TwistFrame-r5l
+@AImovieclub-c3j
+@draftspec
+@AlphaKingsHeart-d4d
+@WhisperingMoonTales-t3s
