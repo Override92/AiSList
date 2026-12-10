@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80302
+! Total Channels: 80312
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80318,3 +80318,13 @@
 @EarthofSavanna
 @HistorianInPajamas
 @NightWatchHistory
+@TheBygoneHour
+@HiddenFrame2121
+@ZuluLoveWaves
+@Vibescape-n7y
+@thelullandlore
+@thequiethours-34
+@TheNightlyUnknown
+@runeterratavern
+@OrdinaryAges
+@1chronovault
