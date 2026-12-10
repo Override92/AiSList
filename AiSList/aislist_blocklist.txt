@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79783
+! Total Channels: 79782
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -58974,7 +58974,6 @@
 @viraldosese
 @sandra_ai_stories
 @ai_asmr_minecraft_steve
-@brickbycentury-4k
 @REBUILDPOP
 @whatversezone
 @code89files
