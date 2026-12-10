@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79037
+! Total Channels: 79040
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79053,3 +79053,6 @@
 @sageofgod68
 @primm.studios
 @BeforeYouExisted-Explainer
+@novastory_films
+@streetsmartgear
+@bodycamspeaks
