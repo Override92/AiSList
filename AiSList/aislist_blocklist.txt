@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82875
+! Total Channels: 82885
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82891,3 +82891,13 @@
 @soothing.christmascarol
 @TimelineExplained1921
 @Feliciastorytime-16g
+@MythicWhispersChannel
+@overthinkerit
+@RequiemDesire
+@ABOStorytime
+@TheBlackRancher
+@HeartBoundStoryTV
+@HeartHomeYT
+@AnghamCollection
+@WildFrontierStoriess
+@ItsOurWorld1988
