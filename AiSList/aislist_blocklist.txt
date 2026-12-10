@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82626
+! Total Channels: 82628
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82642,3 +82642,5 @@
 @Whispers-at-Almacks
 @glitchbao
 @فكرةورسمة-ظ8ذ
+@secretbuildfiles
+@nornor_studio
