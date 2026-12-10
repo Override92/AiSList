@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78887
+! Total Channels: 78897
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78903,3 +78903,13 @@
 @TheCozy_Storytime
 @LoveStorywithMasha
 @VoidcrestSci-Fi
+@Romances-da-Matilha
+@HFYRescueFleet
+@NeverForgottenStory
+@GalacticApexHFY
+@LegacyOfNations-e1k
+@InkandQuietHearts
+@BLBloom-f3c
+@YiyagiFriends
+@MythosUnveiled_MU
+@ForbiddenStoryDiaries
