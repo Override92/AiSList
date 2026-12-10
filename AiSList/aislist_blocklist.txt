@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80727
+! Total Channels: 80737
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80743,3 +80743,13 @@
 @draftspec
 @AlphaKingsHeart-d4d
 @WhisperingMoonTales-t3s
+@PowerBetrayalandForbiddenRoman
+@AriasStoryVault
+@PowerRealm-x4p
+@AdamAlpha-x9g
+@H_Storyworlds
+@cozyghibliicorner
+@THELOSTPRINCECHRONICLES-US
+@HumoriXFI
+@StoryVault550
+@PAPi-Dish
