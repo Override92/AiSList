@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81831
+! Total Channels: 81841
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81847,3 +81847,13 @@
 @WildWestChronicles_VN
 @EmotionalStories_channel
 @c%C6%B0%E1%BB%9Dng-u2f
+@Veynoxexplain01
+@WhispersTales-Davyte
+@MakopA-l9o
+@DragonVaultTV
+@SilverSorrow-c4d
+@MafiaLovesCurves
+@DukeStoriesList
+@CowboyLoveStories-g3b
+@DreamLoreYT
+@SecretRainbowHearts
