@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76882
+! Total Channels: 76892
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76898,3 +76898,13 @@
 @ARCUUSMUSIC1
 @thecastnow
 @RedLanternRec
+@ZMNMusic-i6y
+@murmukuriproduction26
+@PMGRUSIKAOFFICIAL
+@shrabankisku1
+@Seraphyra_off
+@NagVibeMusic
+@RealWildWest-r3f
+@LegendsoftheFrontier-k7n
+@WildWestStories-g1q
+@wildWestLoveStory2-m1e
