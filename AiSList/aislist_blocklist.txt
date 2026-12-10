@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78129
+! Total Channels: 78139
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78145,3 +78145,13 @@
 @AIGeniusX
 @AfricanSecretStories-x7j
 @cookinganimated-g8e
+@animatedworld-m5b
+@LifeVerseAnimated
+@ArchivistsLore
+@LilysLoveLibrary
+@MCDonkeshiTV
+@koreanromance27
+@HFYChronicles221B
+@KinFolk411
+@ApexDominion-r6e
+@TheMoonboundCrownStories
