@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80440
+! Total Channels: 80450
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80456,3 +80456,13 @@
 @FateFeelings
 @Celtia_EDM
 @SweetGL-m4z
+@NorthwindSagas
+@ZuluSerenity
+@TheLoreDen
+@TheLazyHistorian11
+@WisdomLantern-n6i
+@LittleHeroStories-7
+@CompassionStoriesYT
+@KUSStory333
+@OurBLDiary
+@CowboyAmbience
