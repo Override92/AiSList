@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78827
+! Total Channels: 78837
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78843,3 +78843,13 @@
 @HFYSurgeX
 @AlienTaleX
 @EnyeneabasiUbaha
+@HfySci-FiLegacy
+@BlackKarmaTales-l9l
+@EmpireofDesire-k9z
+@HeroesNeverFall-i3y
+@GILDEDHEARTSTORIES-u2o
+@TrueBlackVoices-s2y
+@TwistedRomance-z9f
+@AuroraWerewolfRomance-m2k
+@OdetteMitchell06
+@EviesRomance
