@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82620
+! Total Channels: 82624
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82636,3 +82636,7 @@
 @DominanceDecay
 @Kabooo-m9u
 @Riponmurmu-u6j
+@Historyintheshadow-u8s
+@HiddenMysteryStories-r9o
+@GBRANA-y3r
+@Whispers-at-Almacks
