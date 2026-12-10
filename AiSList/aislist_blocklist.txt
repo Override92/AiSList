@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81204
+! Total Channels: 81214
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81220,3 +81220,13 @@
 @NexodelViejoOeste
 @MotorLegends-stories
 @BL_Enchanting
+@OrcWhisperSaga
+@MagicForest20
+@TheNoirDon
+@BillionareLoveRegret
+@StoriesbyFD
+@mirjambloemhoff350
+@MillionaireLifestyleStories
+@WildCreekCountry
+@WesternHeartlineStories
+@BeyondDadLife
