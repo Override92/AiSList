@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81283
+! Total Channels: 81293
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81299,3 +81299,13 @@
 @KORAITALLES
 @CHARLESSERVEDCOLD
 @ticahouseaudio
+@DieKatzenkiste
+@mythsofthenight
+@BloomWLWstories
+@OrcGirlSaga
+@Skald_Thunder
+@LegendsoftheWest-n6n
+@almahistorias-x7c
+@TianqiaoDrama
+@HistoricDreamer
+@the_midnight_codex
