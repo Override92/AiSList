@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 77252
+! Total Channels: 77262
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77268,3 +77268,13 @@
 @TrueHeartStories-f9e
 @TheHiddenEnding-g5i
 @BupStories-p3p
+@STORIESWEDONTTELL-m1q
+@DadsRevengeTales-m7p
+@VelvetRomanceStudio-p9c
+@MillionaireJourneys-b8t
+@BookRadiance-g2c
+@AlphaKingChronicles-e1fUS
+@VerseX-w7f
+@MysteryChronicles-u4t
+@MewPewRich_US
+@KittyCapersFriends
