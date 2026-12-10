@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79707
+! Total Channels: 79717
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79723,3 +79723,13 @@
 @PromptLab-e2d
 @ghibli-s4c
 @EagleEyeApache-u4w
+@BoldBattalion-w7j
+@EpicWestStories-g1w
+@FrontierLegends-r8s
+@FrontierEchoes-q8y
+@WildwestStories-w6g
+@Fgggfg-c6o
+@mountainman-v5b
+@TWISTTHEORY-p1p
+@UrbanWhisperStories-o3v
+@blakehunter-g9s
