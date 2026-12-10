@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82243
+! Total Channels: 82253
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82259,3 +82259,13 @@
 @secondchancecatsUS
 @TheShireStoryteller
 @Everluxestories
+@WesternShortStories12
+@Historianmyths
+@ORCBOUNDLEGACY
+@FamilyStoriesbyQais
+@FiresideGentleStories
+@contentsector
+@WhisperbyEbu
+@TheSentinelX-p1p12
+@chapterhidden-p1d
+@Geschichten88-a
