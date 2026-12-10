@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79791
+! Total Channels: 79793
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79807,3 +79807,5 @@
 @elviajebiblico-y3s
 @yazgiisiltisi
 @dramabitesdaily-s9w
+@펭귄의시선-p7q
+@조근수-s1t
