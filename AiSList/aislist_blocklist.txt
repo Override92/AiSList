@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80007
+! Total Channels: 80016
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80023,3 +80023,12 @@
 @SlumberEchoes-u3z
 @CanadaCarReport
 @SlumberMist012
+@ainflliateinfo
+@nebularity12
+@ShopfloorVerdict01
+@EmpiresinSlumber
+@MythicSlumber1
+@slumber.scrolls1
+@MythsAndSlumber
+@Slumberian-r1w
+@OldWestSlumber
