@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 77153
+! Total Channels: 77162
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77169,3 +77169,12 @@
 @RelicHunter-US
 @NadunDickwella
 @ElroiAnointed
+@MinionEffects-k4p
+@SanthaliCraze
+@powermanranger
+@matjikmedia
+@NMVibes-7
+@asmrnr124
+@cozystorystudiocorp
+@AudioVibeDJ
+@ASMRBodyParts
