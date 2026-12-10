@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79532
+! Total Channels: 79542
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79548,3 +79548,13 @@
 @Obli.MusicYT
 @MythsforMorpheus
 @SoYouBuilt3D
+@HiddenPassionStories
+@JanesRomanceCollections
+@Silkarae
+@GraceStewartMoonboundRomance
+@CrossoverHarry
+@Hiddeninstinct-w5k
+@AvalonWorld09
+@RegencyListeningLibrary
+@%E5%BF%83%E6%BC%BE%E7%9F%AD%E5%89%A7
+@SKIB_99xx
