@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78523
+! Total Channels: 78526
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78539,3 +78539,6 @@
 @EpicRomanticWesternStories
 @XenophiliaHFY
 @KenfackLeonelKenely-x6r
+@scifiverseespanol
+@askmrsterlingarchive
+@lagalaxiacosmica
