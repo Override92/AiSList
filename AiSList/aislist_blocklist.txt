@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79632
+! Total Channels: 79637
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79648,3 +79648,8 @@
 @DecodedDishes
 @ToolboxDecodedOfficial
 @SkyDdecoded
+@hfyuniversolusofono
+@el-ascenso-de-los-alienigenas
+@cronicasshfy
+@dominioedesejo
+@scifihistorias
