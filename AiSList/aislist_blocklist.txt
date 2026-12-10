@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80767
+! Total Channels: 80777
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80783,3 +80783,13 @@
 @HFYSci-FiTales-w8r
 @WorldAffairsHQ-s8r
 @HumanWarChronicles-k4l
+@HFYStarforge-s6u
+@GalacticHumanLegends-p5l
+@HFYAscendant-t8q
+@DarkUniverseStories-x8z
+@TheHumanException-d6g
+@HFYGalacticTales-q4f
+@HFYUnbound-y2p
+@SlopFictionAI
+@LavenderDrama-923
+@RiyazKhank26
