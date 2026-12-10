@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80689
+! Total Channels: 80688
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -65855,7 +65855,6 @@
 @npl-k2n
 @RoyalHFYChronicles
 @MoneyDrawnOutDaily
-@BubbleNBust-d4q
 @sagasexplained
 @ScenesWeNeverSaw
 @HappyMeow86
