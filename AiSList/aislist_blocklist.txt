@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79958
+! Total Channels: 79957
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -24521,7 +24521,6 @@
 @TheNetExplainer
 @SilentSweetRevengeUS
 @strong_cider
-@드라마민작가
 @leosynthess
 @SUEH84-e8y
 @ThePixelSurgeon67
