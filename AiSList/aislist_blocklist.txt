@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81134
+! Total Channels: 81144
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81150,3 +81150,13 @@
 @justicestoryhq
 @Black_Suit_Boss
 @TakiyaDrama
+@prettyinpinksquares-h2c
+@JenniferMmadu
+@UnderTheGridUSMap
+@Silkandreckoning
+@NomadBossStories
+@MidnightSilkStories
+@BolterBlade
+@MidnightRoseWaves
+@writtenbyVishpooh
+@JawManhwa
