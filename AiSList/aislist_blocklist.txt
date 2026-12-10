@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79782
+! Total Channels: 79780
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -17962,7 +17962,6 @@
 @storylandofluna
 @StoryVerse11-x1c
 @hammadhammad-r9d1c
-@movies.hub.orignal
 @HFYRG-h9l
 @OrcStormheartTales
 @CasualStoriesRR
@@ -42848,7 +42847,6 @@
 @POVFinanceWealth-US
 @AmericanFinancewithJohn1
 @TheMoneyAxiom
-@RootCauseArchive
 @POVInside-pi
 @EliasYoderPredictions
 @POVTheFortuneSecret
