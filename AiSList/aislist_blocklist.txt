@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82301
+! Total Channels: 82311
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82317,3 +82317,13 @@
 @Legi%C3%A3oGaia
 @DragonWorld123
 @ourSeoullove
+@DyaKuu
+@EpicLegendsSound8668
+@TalesfromtheDustyTrail
+@WonderHistorian
+@MythicMysteries01
+@WhisperingFrontiers
+@HearthofLove
+@ShadowNarrate
+@HiddenHeartsStoriesByY99
+@MysticMedieval-Ambiente
