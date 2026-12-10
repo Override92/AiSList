@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80897
+! Total Channels: 80907
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80913,3 +80913,13 @@
 @PuddingShorties
 @ClearcutMachines
 @HFYCodexYT
+@ChillDudeKnowledge-x9o
+@AdamClark-e2v
+@AlphaKingStoriesUS-133
+@HistoryAndHaven
+@MFlixUltra
+@TheFifthLantern
+@WARZONEINSIGHT-s4t
+@BigDaddyLore
+@CosmicConflictChronicles
+@CosmicWars-l2y
