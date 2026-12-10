@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81891
+! Total Channels: 81901
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81907,3 +81907,13 @@
 @TitanForce-o1l
 @StoryVerseTV-f7z
 @CrimsonHearts-u4u
+@SparrowHouseStories
+@GrimdarkAscent40K
+@PhantomLoreHub
+@UsacontentYoutube
+@HistoryDreams_NN
+@kavangosoul
+@TheSilentCapo
+@ShadowLoreArchives
+@NOCHESENCALMA-j8b
+@Unitedhistorian
