@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82173
+! Total Channels: 82183
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82189,3 +82189,13 @@
 @DanielosStoryPlanet
 @TNRecapFamilyGuy
 @MidnightStoryTavern
+@ImanisLovebook
+@Legacy_ofThe_Storm
+@FallahNyandemor-n9i
+@wildwestcowboystories-l8f
+@IronHeartDad
+@MafiaStoriesbox
+@elf_music_13
+@QuietMomentsSpeak
+@Obsession_and_Devotion
+@StoriesHub-2
