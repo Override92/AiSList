@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80085
+! Total Channels: 80095
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80101,3 +80101,13 @@
 @preciousgallery12
 @toppicks94
 @MrFaithStory
+@frizzstories-z11
+@TalesbyNG
+@DeepCut.Explained
+@TrueStories-x7n
+@OnyinyeSussan-x9u
+@IzindabaZobumnyama
+@Onyeuwaoma
+@FatafinKids
+@MidnightBonds-v3r
+@BeingLoved-BLGLStories
