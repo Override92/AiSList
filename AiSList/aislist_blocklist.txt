@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79782
+! Total Channels: 79781
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -35164,7 +35164,6 @@
 @BjornWavesRoar
 @Yolada_In_The_Void
 @noctivonmusic
-@celticmythology
 @BreatheFocusAmbience
 @qleya
 @TheStarbornChronicals-n9u
