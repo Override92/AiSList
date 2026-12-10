@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78513
+! Total Channels: 78523
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78529,3 +78529,13 @@
 @BikeBrotherhoodGarage
 @TalenZo-i4u
 @HotstarStudioFilms
+@WolfheartLibrary
+@P-MusicStudio
+@WanderingHistorianYT
+@YaoiRecap25
+@Saibi-AI
+@rikelynnn
+@NirvanaFM-Audiobooks
+@EpicRomanticWesternStories
+@XenophiliaHFY
+@KenfackLeonelKenely-x6r
