@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80659
+! Total Channels: 80669
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80675,3 +80675,13 @@
 @JohnUpdates-q2z
 @manhwastorys-f1z
 @MoonlightStories-d7q
+@LoveLies-u2d
+@Revengecafe-p2o
+@SmartDigitalTV-i1c
+@GrimdarkLives40K
+@MythosUntold-o5p
+@FLOWCAST-p4p
+@Mythora-f8o
+@AfricanWisdomStories-d3q
+@IDEMUDIAEFOSA-w8h
+@Unspokentales-k3d
