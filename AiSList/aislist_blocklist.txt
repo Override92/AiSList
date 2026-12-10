@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82072
+! Total Channels: 82082
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82088,3 +82088,13 @@
 @Talesofafricabyliker
 @LimerenceDrama
 @Storiesimperium
+@SweetChaosShortDrama
+@Mdidb
+@HistoryCompanion-z6p
+@StickLoreChannel
+@TheStoryWithin-m9d
+@VishuAivideos
+@Serra-s5t
+@mysteryVibes93
+@ExplainedPlanet1
+@grandpa_stories7
