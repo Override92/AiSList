@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76776
+! Total Channels: 76786
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76792,3 +76792,13 @@
 @HFYBeaconFronts
 @HFYLastServant
 @VoixInspir%C3%A9eFR
+@Difficulty927Official
+@ContentBillionaireFilms
+@sbpayal
+@LanternLightWesterns
+@%C3%86ryn-Cinematic-Music
+@ClassicCountryGold
+@RustedSaddleRecords
+@EchoesofStories-k8y
+@Storyvana1
+@hfy_universe_69
