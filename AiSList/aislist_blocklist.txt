@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79782
+! Total Channels: 79781
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -4746,7 +4746,6 @@
 @AgEconomy
 @FeynmanLightFiles
 @Unveiling_Science
-@physicsdailychannel
 @Mathproven
 @bruceleediaries
 @BruceLeeTheDragonsChronicles
