@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80312
+! Total Channels: 80322
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80328,3 +80328,13 @@
 @runeterratavern
 @OrdinaryAges
 @1chronovault
+@WhispersOfWesteros1
+@BeatoraVynx0306
+@dramini_community
+@BrokenRevengeUS-1
+@LoveTwistCentral123
+@ColdLoveStories
+@fairytails-n5s
+@SoulHealingTaless
+@Anniecinematics
+@muhamedabas4330
