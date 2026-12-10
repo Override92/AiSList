@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80508
+! Total Channels: 80518
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80524,3 +80524,13 @@
 @BootsStringsMusic
 @WarriorsHonor
 @LinkingX
+@WildWestWhispers2
+@CanyonWhispers_VN
+@WesternStories-c7d
+@Prairie-Echo
+@KindnesswithMrKhan
+@EmberSoulSessions
+@DustLegends00
+@JamSadique-l7e
+@WildWestGlory-f5b
+@WildWestHearts-b7d
