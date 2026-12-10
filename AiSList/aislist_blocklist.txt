@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83368
+! Total Channels: 83378
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83384,3 +83384,13 @@
 @MasterArabicNow
 @AnshTuri-l1k7n
 @MafiaMercyStory
+@TheSealoftheBible
+@AlphaOmegaLuvDiary
+@MythUndone
+@betterdreamers
+@Heartmeltstories
+@DarkThoth
+@SophiesRomaceCollection
+@BlStoriesHub
+@EchoCountryMusic
+@SiyahIshq
