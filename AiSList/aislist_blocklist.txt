@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81482
+! Total Channels: 81492
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81498,3 +81498,13 @@
 @TheHiddenChaptertv-t8x
 @African-GriotTales
 @OdaaroTales
+@FolktalesKH
+@TalesAcrossLandsStudio
+@MoonlitFantasyTales
+@ChiefOfficermng
+@AlphaMoonStories-h1o
+@pictropicture
+@InfiniteTaleWorld
+@MoonveilRomance-f9e
+@ShadowWolfTales-f4o
+@HeartboundRomance-p8y
