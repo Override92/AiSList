@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82042
+! Total Channels: 82052
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82058,3 +82058,13 @@
 @N.StoryLand
 @OrcWorldStories
 @innerclairstory
+@STORYTELLING-7-c4
+@StoryMandal-100k
+@FactLayere1
+@Riley-z5t
+@SylviaTales
+@TalessbyRachy
+@theseoulobsession
+@asmitmoralstories
+@SoulJusticeStories
+@FolkloreVaultNG
