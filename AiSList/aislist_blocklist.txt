@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80907
+! Total Channels: 80916
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80923,3 +80923,12 @@
 @BigDaddyLore
 @CosmicConflictChronicles
 @CosmicWars-l2y
+@ASMRFables
+@EchoesofHope-r1k
+@Rewynd3D
+@GoldenCrownFilms
+@Chamber313
+@SecretDramaStories
+@NileEchoesYT
+@History_Chart
+@DustandThrone
