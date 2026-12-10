@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79841
+! Total Channels: 79851
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79857,3 +79857,13 @@
 @CrownoftheLuna
 @MythoriaStudiosTv
 @VSHYTiles
+@DramaObsessionReels
+@NachtwolfLegende
+@ProudlyBlackStories-009
+@RobloxLucky-r3z
+@a1story-teller
+@TheAlphaStor%C3%ADeLibrary
+@LOSENCUENTROSMASOSCUROS
+@KUDStories
+@Tales_by_Kween
+@LifeStories-ls8
