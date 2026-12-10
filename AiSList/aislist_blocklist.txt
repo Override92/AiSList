@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81611
+! Total Channels: 81621
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81627,3 +81627,13 @@
 @Rizwan-h8u
 @BLStoryVault-k9g
 @AliensGirlsHFY
+@GrimWarpExplains
+@OrcPromiseSaga
+@OrcVeilOfLove
+@OrcTuskedDevotion
+@OrcForbiddenLove
+@DukeloveDiaries
+@AFRICANELDERS-FOLKTALES
+@OrcTenderSaga
+@ButterflyDreamTheater
+@OrcBondedFlame
