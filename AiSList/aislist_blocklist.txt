@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81961
+! Total Channels: 81971
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81977,3 +81977,13 @@
 @CELOFLAME
 @AlphaKingWorld
 @theedgeofmemory
+@LATStoryWorld
+@OscarAwardTv
+@PrimeCompanyYT
+@TheBedtimeHistorian-zzz
+@quietnestaudio-i5g
+@galacticzenthHFY
+@LamplightLore-w9m
+@WesternSociety931
+@LovingLumens
+@Familylighttruth
