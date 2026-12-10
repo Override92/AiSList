@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 77957
+! Total Channels: 77967
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77973,3 +77973,13 @@
 @ForbiddenMateStories
 @MichaelKendyVance
 @TinyTotsTv-a
+@StolenHowls
+@EivangerEng
+@wido3471
+@Hanstorism
+@AThousandGoodbyes
+@BrainrotFamilia
+@BossLore-e2d
+@khangduong-t7q
+@AlphaKingFate
+@StoriesOfHisReign
