@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80688
+! Total Channels: 80698
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80704,3 +80704,13 @@
 @ADMRewind
 @GeographyCode
 @MrBallenFanArchive
+@GhibliVillageVlog
+@Ghibli_arni
+@omgoswamitech00
+@EliasMercerStories
+@IgorEckert
+@HerenciadeAcero-f5t
+@mathsacademyAUS
+@HeartfeltFamilyStories-l6u
+@UntoldBillionaireStories-d2i
+@HiddenMafiaLove-d8z
