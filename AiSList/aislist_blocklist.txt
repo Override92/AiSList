@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 77474
+! Total Channels: 77481
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77490,3 +77490,10 @@
 @NoWayLegends
 @softhistorystories-v
 @ecozora
+@ChaseMusic-j8b
+@TheQuietHistorian-b9k
+@ShadowDrama-n3k
+@ramram-u9v
+@TheKingsSolace-y2r
+@BlackRoseStories-r7q
+@LoveBossChronicles-v2k
