@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82944
+! Total Channels: 82954
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82960,3 +82960,13 @@
 @MrMafiaBoss_7x
 @MagnificentStorie
 @TailTreeMedia
+@OrcStormboundHearts
+@OrcLanternVows
+@CarlTheGriot
+@TivHeritageStories
+@AdekoyaPeter.YouTube
+@Alphaarchives-n9m
+@GalacticHomoSapiens
+@WhisperingLanternn
+@bl_haven
+@BLAnimeHaven
