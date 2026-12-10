@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81861
+! Total Channels: 81871
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81877,3 +81877,13 @@
 @wildwestworld-j5s
 @MythosChroniclesX
 @TheCowboysHeart-w1s
+@TheNaturesArtisan
+@NativeWomenSurvivalstories
+@LittleWonderfulNest
+@WisdomTales-j5d
+@beyondthefame-t5l
+@WillandRiseStories
+@Lilylearningland
+@MafiaHeart-US3
+@marcelinjerry276
+@BingeWorthyHistory
