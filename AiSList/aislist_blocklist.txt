@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80639
+! Total Channels: 80649
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80655,3 +80655,13 @@
 @TorqueTheory-k2w
 @thecosmicindex-e9u
 @CraveExplained-r2r
+@EveryType-j5i
+@BeautyExplained-x2y
+@MindSnack-o9v
+@Velora-n5s
+@SmartFacts-l3e
+@RankedandBuried-f6q
+@freedominthought-p3q
+@3DLabsDiY-l4d
+@oldcarsexplained-e9p
+@ExplainerStick-t3x
