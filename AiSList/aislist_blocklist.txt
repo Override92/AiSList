@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79781
+! Total Channels: 79779
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -3777,7 +3777,6 @@
 @MoneyMovesDaily
 @izzygoeswest8603
 @KuwaitMoneyHub
-@psicologicamente-reflexivo
 @SabiduriaInterior20
 @IngenieríaTrascendental
 @MÁSCARAALMA
@@ -12575,7 +12574,6 @@
 @EpicPokeMusic
 @AI_Verse_Music
 @J-POP-AI-MetalCover
-@EchoForge-Mythos
 @AI-MUSIC-BOX-d4s6x
 @AI音楽-c1b
 @StudySounds-l1m
@@ -63111,7 +63109,6 @@
 @lecarnetdesoeurmadeleine
 @BrandChapters
 @Capital_Uncovered_Off
-@thedoodletherapist-d5h
 @TheHistoryWindow-p5h
 @undertheempire-tv
 @EmpireOrigins.01
@@ -79797,3 +79794,4 @@
 @matriarch011
 @nofaceunlimited
 @pixpretty-zero
+@linhchineeee
