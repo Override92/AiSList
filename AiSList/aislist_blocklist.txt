@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78413
+! Total Channels: 78423
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78429,3 +78429,13 @@
 @MelodyOfHeroes2025
 @StevenRoss546
 @BolajiTechAI
+@final-descent1
+@ShadowBossStoriesTV
+@WesternDustfall
+@TheAlphaCode-w9w
+@AlphaWarriorStories
+@VelvetShadowStories77
+@DarkStardom
+@HFYStories-JN
+@BellaRomanceLibrary2
+@truemafiastories
