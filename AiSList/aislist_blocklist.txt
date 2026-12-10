@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76791
+! Total Channels: 76801
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76807,3 +76807,13 @@
 @HiddenFem
 @AlphaKingSecrets-f1j
 @OldWestCountryMusic
+@DreamyLoveStories-r3u
+@BrokenFrontier
+@HerEmpireStories-k3r
+@DestinyHeartStories
+@HFYTruth
+@FantasyStory_xyz
+@HFYIronstar
+@GoldenFrontierLegends
+@LunorixChronicles3
+@ObsessionBL
