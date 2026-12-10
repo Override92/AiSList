@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81441
+! Total Channels: 81451
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81457,3 +81457,13 @@
 @MadTavern
 @LunaDravenAuthor
 @inkquake
+@remedionstorytelling
+@TheGildedGriffinTavern
+@MythicanumLore
+@HFYChronicles-o8m
+@FinishLineNews-q5s
+@Insidethewesteros
+@Odhdh-v9t
+@nazim-t2o7d
+@theorcsaga
+@theorcshonor
