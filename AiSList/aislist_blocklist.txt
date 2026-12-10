@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 77601
+! Total Channels: 77611
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77617,3 +77617,13 @@
 @thelastcreditor
 @DragonBoundRomance-v4c
 @QueensStory-m4t
+@SSNovel_podcast
+@MafiaStoryTV
+@HFYPinnacle
+@MafiaEmpireStories-v5j
+@AsirArakita
+@MidnightCurves-u1f
+@listenersukoon-i8n
+@MafiaKingStories-v9b
+@FedoraKing6
+@BlueLord6
