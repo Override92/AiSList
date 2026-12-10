@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83158
+! Total Channels: 83168
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83174,3 +83174,13 @@
 @TheWildOldStory-n4f
 @LegendaryWestStories
 @FrontierLegendTVs8
+@wildwestlovestories6
+@dharmannclipsai
+@KatesRomanceCollection
+@KMythNight
+@Juliet_familydiary
+@FolkoreFrontier
+@ClarasConfessionssss
+@WildWestDiaries-z2b
+@MoonlightMateStories
+@WestwardEmber
