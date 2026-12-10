@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80827
+! Total Channels: 80837
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80843,3 +80843,13 @@
 @HFYConquest
 @AlphaHumanityHFY
 @WhisperofDruids
+@JameAndy-vm6qi
+@AstraOrchestral
+@OrchestraVibes14
+@UbuntuVoicesChoir-r1y
+@AfricanMoonlightStories-u8x
+@TalesofAfricanstories-m62
+@NnajioforOnyedika-x4m
+@DreamIgniters-d8o
+@WerewolfMoonveilStories1
+@HeirsandHeartbreak
