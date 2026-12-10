@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82610
+! Total Channels: 82620
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82626,3 +82626,13 @@
 @SectorExplain
 @Feravoxx
 @Africanstories111
+@AfricanFireside
+@TheHFYDefender
+@BackboneStories-b
+@eiranorth
+@realafricantalesbyzion
+@Lull-Stories
+@DramivoStories
+@DominanceDecay
+@Kabooo-m9u
+@Riponmurmu-u6j
