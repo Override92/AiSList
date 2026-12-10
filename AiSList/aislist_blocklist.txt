@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79007
+! Total Channels: 79017
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79023,3 +79023,13 @@
 @VelvetFallout-s3w
 @Jadestories-t5g
 @SecretsUncovered-e5e
+@BehindtheVows-j1y
+@VeronicaVillanueva-y7o
+@SilentQueensReckoning-c5k
+@VoicesUntold-s9x
+@RosehavenStories-r8v
+@RejectedLoveClassic
+@TheDukesHiddenStories-01
+@LegendsofHumanity-l6q
+@MafiaSecretLibrary
+@EvilStudio95
