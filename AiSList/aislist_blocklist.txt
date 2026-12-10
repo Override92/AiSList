@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82628
+! Total Channels: 82627
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -20575,7 +20575,6 @@
 @perioddramaa
 @asmrsufi-t5s
 @ancientfrequency2026
-@everlightproductionsunfold
 @exposedlive-1
 @sdkmedia-f9b
 @arozcombat
