@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80066
+! Total Channels: 80065
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -26544,7 +26544,6 @@
 @TheMacroscopeTV
 @RefreshingAILatest
 @LiorTimes
-@unrealfight.league
 @cloutcoroner
 @ziggyfunny-zf
 @naimationstory
