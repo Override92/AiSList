@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79779
+! Total Channels: 79782
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79795,3 +79795,6 @@
 @ayyahnarratives
 @spookyepisode
 @folder378
+@aelevenmedia
+@aelevenvevo
+@StickSapiens-e4x
