@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83328
+! Total Channels: 83338
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83344,3 +83344,13 @@
 @alphasvault
 @BensFrontierChronicles
 @mafiahiddenlove
+@TheBossChoseHer
+@blloveraudiostories
+@softmythicstories
+@Bruzzay1
+@Myth_and_Legend
+@MoonlightHistoriesOfficial
+@Histaleon
+@thebrokenoaks
+@OrcWhisperedHearts
+@VintageShortFlick
