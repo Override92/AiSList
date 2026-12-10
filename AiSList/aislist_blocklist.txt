@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81502
+! Total Channels: 81512
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81518,3 +81518,13 @@
 @ORCFLAMESTORIES
 @MyBooksss
 @AICartoonFactory-z9h
+@hfystudio
+@DoctorWhoPalingenesis
+@AfricanRoyalTales0
+@Sonoramovies
+@ChroniclesHFY
+@BetweenPalaceWalls
+@Galaxytaleshfy-q9p
+@VeloraChillMood
+@PromptBeatsOfficial
+@TheDragonScribe1
