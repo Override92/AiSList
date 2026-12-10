@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78937
+! Total Channels: 78947
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78953,3 +78953,13 @@
 @WhisperHeartStories
 @CrushMini
 @MidnightMonarch-h7c
+@BoringHiddenLeaf
+@VelvetMobStories
+@BLOmegaverseChronicles
+@HouseOfQuietHours
+@Seoulmafiaomance
+@Luestories
+@jorgealgua
+@CherryShortDrama-s4y
+@WispDrama
+@BlissKissDrama
