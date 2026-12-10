@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82253
+! Total Channels: 82263
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82269,3 +82269,13 @@
 @TheSentinelX-p1p12
 @chapterhidden-p1d
 @Geschichten88-a
+@HIS-HistoryInShorts
+@BlackLasso9
+@TheodoreWhitmoreAudiobooks
+@FatedHeartsDrama
+@OrcBoundHearts
+@FoodFilterr
+@dawning_historian
+@PantheonoftheNile
+@AnansiFolkStories
+@HistoriesatDusk
