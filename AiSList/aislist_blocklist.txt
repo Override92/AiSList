@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82132
+! Total Channels: 82133
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -54897,7 +54897,6 @@
 @CanadianCarLife-yt
 @OtisFreemanOfficial
 @Dr.HudsonYT
-@StickmanExplainer.Official
 @AmarjeetSingh-je7xs
 @JohnHomeSafety
 @DeclassifiedYTT
@@ -82148,3 +82147,5 @@
 @TimeFrameHistories
 @CalmScienceHistory
 @worldtourenglish4k
+@disciplinelabvault
+@thesmallpottable
