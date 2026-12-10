@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80155
+! Total Channels: 80165
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80171,3 +80171,13 @@
 @ReelDramaRoom-f2b
 @AlphaKingSecrets-g9p
 @Golden-Love-Stories-f8w
+@TheHumanSaga-q9m
+@DeathworldChronicles-tv
+@DeathworldHumanTales
+@DeathworldSci-FiStory
+@DeathWorldDesigns
+@DeathworldHumans
+@DeathworldTalesHFY
+@TheDeathworlder
+@TheCasualDeathworlder
+@Valkyrja-Calling
