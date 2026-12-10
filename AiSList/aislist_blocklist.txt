@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80351
+! Total Channels: 80361
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80367,3 +80367,13 @@
 @BoringHistoryChannels
 @odogwuofheaven
 @hfyscifitv
+@WeatherZone-n1p
+@ChroniclesofArda-x6b
+@StandFirmFacts
+@H.chronicle
+@CelticFantasyBGM-w2n
+@LoreofAeloria
+@Noxlurin
+@StorylineMoviesTV
+@LongNightsOldWorlds
+@Built-Ahead
