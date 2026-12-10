@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79948
+! Total Channels: 79958
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79964,3 +79964,13 @@
 @NightFrameCinema
 @CartoonWorldTV-007
 @Hfygalaxytales-z7s
+@DukoriaStories
+@HearthstoneStories-d8t
+@DukeRomanceStudio
+@lifevibes-s4m
+@JOHNSRUPPERSTORIES
+@LongRoadStory
+@TalhaArain-z8m6q
+@RealStoriesOfDuke
+@TalhaArain-g6k
+@DramaStories-l9k
