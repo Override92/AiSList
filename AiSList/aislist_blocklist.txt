@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79737
+! Total Channels: 79747
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79753,3 +79753,13 @@
 @HeartStringsStories-e3b
 @WildWestRealStories-y5t
 @WhispersfromtheEast-k9e
+@UntamedHearts-v9e
+@LostStories-z5d
+@wildwestEnglishstories-k8y
+@FrontierStories-b7c
+@WesternEchoes1850
+@RealLifeStories-h9w
+@WildWestStories-d1j
+@KevinRiser-r2b
+@TheFrontierCompass-x5q
+@WildFrontierHearts-l4s
