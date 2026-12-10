@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78039
+! Total Channels: 78049
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78055,3 +78055,13 @@
 @ForgeHFY
 @VoidLegionHFY-o7x
 @IsasWerewolfStories
+@MoonCrownChronicles
+@HFYRealms-j5m
+@KyotoRhythm
+@LoloLittleWorld
+@VoiceTruth1
+@Ghn-v87
+@GoyBen
+@CNNPAKNews
+@SomnoraArchive
+@MemeDrift-m6f
