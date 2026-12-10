@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79542
+! Total Channels: 79552
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79558,3 +79558,13 @@
 @RegencyListeningLibrary
 @%E5%BF%83%E6%BC%BE%E7%9F%AD%E5%89%A7
 @SKIB_99xx
+@ScarletTemptationStories
+@AniVaneSistersStories
+@Blstoriesaddict
+@AeressaStories
+@SecretMafiaStories-us
+@alaala9999
+@TheDukedomTales-d7h
+@Echoversestories-199
+@HFYShadowChronicles
+@dreamingechoes26
