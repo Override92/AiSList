@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82481
+! Total Channels: 82491
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82497,3 +82497,13 @@
 @SeoulSauce-001
 @MafiaConfidential
 @WildWestStoryHouse1
+@FolktalesByGloria
+@Theancientwatchers
+@OpulentDreamsEN
+@ShonaZulumelodies
+@TalesbyTeeplus
+@TheLittleNest_official
+@RedEarthStoriesOfficial
+@TryMeStories12
+@TheHumanCodexForge
+@westerosunraveled
