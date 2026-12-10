@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 77113
+! Total Channels: 77123
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77129,3 +77129,13 @@
 @MUZCOVERKG
 @AnimationRP77
 @MetalWorshipLab
+@TokyoSamuraiSyndicate
+@JazzPHCovers
+@Yesayya_Songs
+@pigyell
+@wivomusic-f6n
+@Nivora-ASMR
+@LostTapesFM
+@AceMelodyStudios
+@SITAJOHARSTUDIO256
+@DarkwolfMusic-77
