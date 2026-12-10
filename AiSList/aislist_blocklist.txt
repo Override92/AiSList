@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80332
+! Total Channels: 80331
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -35899,7 +35899,6 @@
 @ENERGFACTS
 @ContraryTrends
 @TheTrollTabby
-@lamplitfilms-z4k
 @Lizzyafricanstory
 @LivingMiracleswithJesusBible
 @PhilosophyAcrossTime
