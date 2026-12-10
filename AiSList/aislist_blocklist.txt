@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81492
+! Total Channels: 81502
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81508,3 +81508,13 @@
 @MoonveilRomance-f9e
 @ShadowWolfTales-f4o
 @HeartboundRomance-p8y
+@MafiaRomanceStories-d1d
+@StarforgeNexus
+@AfricanLegendsLove
+@Efile-f4j
+@Soul_Explainer_yt
+@HisUnexpectedLove
+@hobbitsarehere
+@ORCFLAMESTORIES
+@MyBooksss
+@AICartoonFactory-z9h
