@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78182
+! Total Channels: 78192
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78198,3 +78198,13 @@
 @JennysMafiaStories
 @SubscribeNowio
 @Dowagers_and_Dukes
+@mayfairhearts
+@MrDuke-c2t
+@RoyalRegretStories
+@GlobeRiot
+@Thymerion
+@MythicDreamscapes
+@BloomingNarrative
+@HumanDominion-p3k
+@BrainrotMusicLab1
+@Kairo-v8j
