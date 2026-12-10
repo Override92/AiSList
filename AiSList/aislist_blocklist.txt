@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79090
+! Total Channels: 79100
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79106,3 +79106,13 @@
 @ObscuraLores
 @nikkybl
 @GentleInkRomance
+@mvo_labs
+@PrayerfulKidz
+@AshllyEpictales
+@InfiniteEchoMusic-t2n
+@ArcanEchoess
+@BestromanceWEREWOLF
+@DevilsHighway1
+@OfficialNoorMusic
+@Lore.n.Behold
+@CasimirsOmegaNights
