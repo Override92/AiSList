@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82351
+! Total Channels: 82361
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82367,3 +82367,13 @@
 @BIGFAXHQ
 @TaintedLoyalties
 @manueldefoe6361
+@BrokenWestern9
+@TheStoryHaven-j2e
+@MidnightQuill-BLStories
+@WildWestLoveStorytelling
+@naturebypsj
+@TheBoringHistorian-t3f
+@Uykunun%C3%96tesinde
+@VirexaExplains
+@PastCastStudio
+@TalesByEllareu
