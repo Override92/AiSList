@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80273
+! Total Channels: 80272
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -35643,7 +35643,6 @@
 @MeowWorld-y9t
 @KarmasScript-v6r
 @philosophysofanimes
-@NeonReverieWaves
 @WitOfSoundMusic
 @RiftCaster-k9z
 @aether.sounds.official
