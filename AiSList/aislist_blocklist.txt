@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79562
+! Total Channels: 79572
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79578,3 +79578,13 @@
 @BackroadEchoes-b9v
 @Anita_EchoesofStories
 @EchoesOfTheSavannah-x9
+@EchoesOfHogwartsYT
+@EchoesOfAncientsByBibi
+@Echoes_of_Arda_0
+@EchoesofEternity76
+@TrueEchoesOfTheAncestors
+@EchoesGospelMovies
+@YogaForEveryone-p4b
+@PhantomDust-v3f
+@VelvetMafiaEmpire
+@VelvetCrimsonSyndicate
