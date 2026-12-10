@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80430
+! Total Channels: 80440
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80446,3 +80446,13 @@
 @Empire_Rock_Music
 @RavenVerse-z5m
 @PrimalMind-90
+@NordicSerenity-r3x
+@AncientLens-u6p
+@AmericaTalentArena
+@Apachestoriess
+@TheDreamorian
+@WildWestReckoning01
+@thestoryanchor_tv
+@FateFeelings
+@Celtia_EDM
+@SweetGL-m4z
