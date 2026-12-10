@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82707
+! Total Channels: 82717
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82723,3 +82723,13 @@
 @MafiaHeartStor
 @ItsBeAR-mk
 @DandaExplainer
+@YOFANTACY
+@ReadToMeChannel
+@ForbiddenFlameStories9
+@Sci-FiEdge10
+@WitcherDeepLore
+@MythsAndPsyche
+@Humanity786yt
+@BoringHistoryRelaxing
+@poortopowerstories
+@TheDriftorian
