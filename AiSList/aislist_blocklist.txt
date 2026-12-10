@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81124
+! Total Channels: 81134
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81140,3 +81140,13 @@
 @OmegasSecret
 @EverwynSymphony
 @Virelia04
+@UrbanLegendz101
+@LaternnLore
+@qtepr
+@lovestoriesfm-o6d
+@StoryEllie
+@FrontierLegends2118
+@FrontierStories89
+@justicestoryhq
+@Black_Suit_Boss
+@TakiyaDrama
