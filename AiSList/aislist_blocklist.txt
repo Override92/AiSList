@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80095
+! Total Channels: 80105
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80111,3 +80111,13 @@
 @FatafinKids
 @MidnightBonds-v3r
 @BeingLoved-BLGLStories
+@TheEmotiveArchive
+@declassifiedcorp
+@MafiaDestinyStories-o3l
+@Click_Movies_2
+@SovereignBossStories
+@PlatinumPages
+@MoonlightStories1212
+@Cinorix-w6h
+@AnimatedFlixStudio
+@ManhwaUniversz
