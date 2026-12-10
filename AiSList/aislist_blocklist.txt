@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81472
+! Total Channels: 81482
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81488,3 +81488,13 @@
 @SCIAIZENITH
 @SilentChronicles-r5s
 @ultragtafootage
+@PardesiClub-u2m
+@FrontierHunter-u9e
+@TheSlowBurnDiaries
+@SecretRingStories
+@RoyalScandals-m7l
+@HammeroftheEmperor_w_h
+@LoreStudioOfficial
+@TheHiddenChaptertv-t8x
+@African-GriotTales
+@OdaaroTales
