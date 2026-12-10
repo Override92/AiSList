@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81711
+! Total Channels: 81721
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81727,3 +81727,13 @@
 @LessonsfromtheGoldenEra
 @ChananpornPhaiboon
 @Tales.byZara
+@westernoldstories
+@Calmtale.nights_official
+@Midnightgangsters-v9k
+@TheCrimsonAlphaKing
+@VoicesAncientt
+@WoundFiller
+@wilwestsecrets
+@The-MidnightHistory
+@Theoldmyths
+@GogoDeeStories
