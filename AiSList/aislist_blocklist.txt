@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80528
+! Total Channels: 80538
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80544,3 +80544,13 @@
 @tinythinkerspranav
 @YanisEconomy
 @Tinyfoxtales-k5l
+@LegendsoftheOldWest-h
+@WestforgeStories2.0
+@FrontierChroniclesStories
+@Keanuhumanity9C
+@CowboyStoryHouse
+@TheUntamedWestStories
+@Western-Chronicles-WC
+@TwoFeathersFrontier
+@RideWest-US
+@LegendsBackToLife
