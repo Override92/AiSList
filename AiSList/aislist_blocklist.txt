@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82647
+! Total Channels: 82657
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82663,3 +82663,13 @@
 @TALESBYFIJI
 @firelighttale
 @AfricanFolktalesTV
+@YourAfroEyeTv
+@NichiAfrica
+@AFRICANSTORIESANDFOLKLORES
+@Africanstroybypff
+@AfricanTalesByBroDivine
+@Africanstories-By-Tay
+@AfricanMythos-1
+@TalesAfricanHearth
+@Africanfolktalesmoral
+@AlexisAnimatedTV
