@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81085
+! Total Channels: 81095
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81101,3 +81101,13 @@
 @AidanMoonlit
 @WesternStorytelling-k8c
 @LoreHouse-s1m
+@Sarawesterntales
+@0globalinformation
+@ManhwaGod2
+@cozyshire
+@Missthose
+@LittleBlazeStories
+@NiorWest
+@UNDERWORLDVOICES-f4n
+@EmmasStarlightStories
+@BedtimeStoriesfortheSoul
