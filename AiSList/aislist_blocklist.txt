@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80431
+! Total Channels: 80430
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -36201,7 +36201,6 @@
 @D-HistoryT
 @NoOrdinaryHistory
 @TheKarenFiles-i8o
-@HOAStories-i1c
 @hoastories-p6p
 @PixarTalesStudios
 @PublicBoss-x2x
