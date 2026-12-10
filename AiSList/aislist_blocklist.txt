@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83034
+! Total Channels: 83044
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83050,3 +83050,13 @@
 @HARRYPORTERSTORIES
 @historyfaithexplained
 @Hiddenlight_8
+@MythicalStorytime1
+@BoringHistorian007
+@Whispering-Myths
+@UrbanTaleUrban-25
+@MypikinTV
+@khawa-e1x
+@HFYBeyondTerra
+@OrcCrimsonVows
+@ANIMEZXE
+@JoltRageHFY-z6w
