@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81681
+! Total Channels: 81691
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81697,3 +81697,13 @@
 @Wheredoesitcomefrom_1
 @mysterypascal
 @HeartVerse-l7o
+@RoleBoundOfficial
+@CavemanExplore
+@TheWealthMechanism2026
+@WhisperedHistory3
+@lore.wright
+@IronRevengerHFY
+@JennieSecretCourt
+@YourCinematicHorizons
+@RustCreek-c
+@Echoesofchoice21
