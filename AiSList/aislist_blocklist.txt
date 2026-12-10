@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81901
+! Total Channels: 81911
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81917,3 +81917,13 @@
 @ShadowLoreArchives
 @NOCHESENCALMA-j8b
 @Unitedhistorian
+@Boring_History_TV
+@FatalElegance-n5v
+@Naoanine
+@FatedMoonRomance
+@MMFantasyLoveStory
+@AbbysFiresideRomantasy
+@Zoolivanta1
+@AnythingExp
+@thequietmaison
+@SherKhan-i8w1p
