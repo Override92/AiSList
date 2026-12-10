@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81631
+! Total Channels: 81641
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81647,3 +81647,13 @@
 @SoulPsychology1
 @T%C3%A2nPhanThanh-x6m
 @everyfactexplained
+@Songs_of_the_Traveling_Bard
+@AlphaKingSecretsTV
+@galacticseries1
+@FolktaleRootsTV
+@AfricanTalesbyjaytee
+@FILORADRAGONSTORIES
+@Lycancrown
+@HFYStarboundTales
+@boldlyexplained
+@AsuraChronicles
