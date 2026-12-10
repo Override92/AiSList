@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82303
+! Total Channels: 82301
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -53560,7 +53560,6 @@
 @allaboutsportszz
 @Innovolt-r8lInnovolt
 @GMONEYSORA14
-@WWIIAmericanHeroes
 @ck.creatorkami8
 @EmikoSatoDecluters
 @FruitDramaAI-p8y
@@ -53652,7 +53651,6 @@
 @seedpit
 @Alex_CosmicLab
 @Maryamshah-m9y
-@WWIIAmerica
 @populardramas666
 @SpaceMeltdown
 @NixonTheApplianceGuy
