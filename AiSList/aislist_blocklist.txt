@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76801
+! Total Channels: 76811
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76817,3 +76817,13 @@
 @GoldenFrontierLegends
 @LunorixChronicles3
 @ObsessionBL
+@KADFLIX
+@WhispersofLoveLB
+@StoryKingdomTV
+@JAIMEEVANGELISTA-f5n
+@WhenDragonsMeetHumans
+@GalacticUnderdogs-w1x
+@WILDVAULT-v3m
+@HumanityAscendant-x9t
+@ScifiTales2-q1g
+@HFYGalaxyTales-n8p
