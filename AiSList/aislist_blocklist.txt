@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 77740
+! Total Channels: 77750
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77756,3 +77756,13 @@
 @MafiaBossProtectsHer
 @westernarchives-x8p
 @A.I.Stories67
+@TheBestAlphaKing
+@FrontierCowboyStories-h5f
+@DarkRidge-g1t
+@TheSlumberingMythos
+@Apexnil
+@ProspectusLab
+@TheBeauLandry
+@HOARevengeStories-h9f
+@HamiltonNewton
+@Nabi-m5b
