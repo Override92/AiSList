@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79150
+! Total Channels: 79160
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79166,3 +79166,13 @@
 @QuietCanvasLiving
 @NovelsSafar09
 @SilkSyndicateStories
+@AlphaOmegaStories-w3u
+@Velvet_MoonBL
+@YodaExplains-p5g
+@ZebilunDJMusic
+@NarrativeEmpires
+@SootheningScience
+@allblstories
+@Janxez
+@K.JBLstories
+@LeartBerisha-jj5ut
