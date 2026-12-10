@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79792
+! Total Channels: 79791
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -41592,7 +41592,6 @@
 @Man_Mayal
 @WealthyLogiX
 @MidnightLoveGrooves
-@%C4%90%C3%B3iVl-u6x
 @MellowHourJazz
 @RPMWave
 @judygoodvibes
