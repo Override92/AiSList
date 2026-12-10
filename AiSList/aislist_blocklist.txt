@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79100
+! Total Channels: 79110
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79116,3 +79116,13 @@
 @OfficialNoorMusic
 @Lore.n.Behold
 @CasimirsOmegaNights
+@veplerrecap
+@TerranSupremacy-m9m
+@HiddenHeartsGay
+@TimelessTaleHub-s5t
+@HEARTLINESTORIES-12
+@ZumpyMeme
+@RogueWaveSound
+@BlackQueenandKoreanBoss
+@LILYLOVELIBRARY
+@Drama-FantasyDrama
