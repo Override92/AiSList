@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78877
+! Total Channels: 78887
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78893,3 +78893,13 @@
 @DarkRomanceStoriesChannel
 @karentoros-k
 @Lostbutfound-v4i
+@HFYPodrobo
+@MrTortoise111
+@Shinnyword
+@StoryFolker
+@AlphaKingLegacy-q1g
+@LunaVerseChronicles
+@BlackInKoreaStories
+@TheCozy_Storytime
+@LoveStorywithMasha
+@VoidcrestSci-Fi
