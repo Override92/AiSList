@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79784
+! Total Channels: 79783
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -48472,7 +48472,6 @@
 @REVELVEXUniverse
 @Tidehold
 @BeforeTheLogoTV
-@BentinhoExplica
 @BeyondFlameStudio
 @TimeRetrievers
 @WouldSmashBros
