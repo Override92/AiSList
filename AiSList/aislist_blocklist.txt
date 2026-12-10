@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81313
+! Total Channels: 81323
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81329,3 +81329,13 @@
 @KindnessStories325
 @VowTwistsDrama
 @NovaDramas
+@daresuji3128
+@CommandHFY
+@BLs-Only
+@HFYSciFiSingularity
+@StarStus
+@Nmastories
+@thiegentlehistorian.4
+@Melodyblvd
+@TheNostalgiaCore
+@JustMythingAround
