@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81005
+! Total Channels: 81015
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81021,3 +81021,13 @@
 @KindnessRipplef9boss
 @GangsterStories-j7j
 @TheAlphaKingStories123
+@GreekMythosOfficial
+@MidnightLedgerMafia
+@AlphaLunaStories-001
+@MrCallahanStories
+@BlackStoriesUnfolded
+@AMORYMAFIA-n8e
+@IronveilStories-p3b
+@MafiasHiddenHeart
+@MrMillionaireStories9
+@alliesstoryvault
