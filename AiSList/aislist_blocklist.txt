@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83258
+! Total Channels: 83268
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83274,3 +83274,13 @@
 @MinaKstories
 @TheOrcGirlChronicles
 @OrcCrimsonBond
+@MAGMediaYouTube
+@HerAlphaStories
+@NoirEmpireStories
+@VeiledRoyalty
+@beforeweknew-1
+@RecordedDadStories
+@AliyaDukesStories
+@Drowseworthy
+@UnearthedTruths-x7t
+@NeendwalaItihaas
