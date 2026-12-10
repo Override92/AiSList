@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78069
+! Total Channels: 78079
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78085,3 +78085,13 @@
 @fineprintdailyhq
 @DramaFlow-y2s
 @mythwind.official
+@DramaWise-z5e
+@brainroteam
+@Zsperin
+@WigglyJiggly-d9q
+@perkintingbos
+@SoundshiftStories
+@NirmalNayak-y1c
+@TheKuroSlicer
+@CillaToys
+@KALEYChannel
