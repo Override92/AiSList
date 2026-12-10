@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80757
+! Total Channels: 80767
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80773,3 +80773,13 @@
 @dignetmovies6
 @RedShift.99
 @TheUntoldBlackCaseFiles-t6l
+@HFYDeepSpace-k6h
+@HFYLegends-t8u
+@TheHumanCodex-o8n
+@OTAKU_HIGHBRAIN
+@AdanWattoo-i9m
+@Rizwan-w6x8f
+@Hssbhs-m4u6h
+@HFYSci-FiTales-w8r
+@WorldAffairsHQ-s8r
+@HumanWarChronicles-k4l
