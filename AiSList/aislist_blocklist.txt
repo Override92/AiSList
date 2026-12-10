@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76786
+! Total Channels: 76791
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76802,3 +76802,8 @@
 @EchoesofStories-k8y
 @Storyvana1
 @hfy_universe_69
+@KohiRecaps
+@AfsanaVault
+@HiddenFem
+@AlphaKingSecrets-f1j
+@OldWestCountryMusic
