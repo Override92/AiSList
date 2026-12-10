@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79891
+! Total Channels: 79889
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -24370,7 +24370,6 @@
 @brightjazzycafe
 @DreamRealmCastles
 @EldritchCello
-@EpicTuneX
 @TheChillOutAImusic
 @SongsforOurLady
 @elvenqueenangel
@@ -28914,7 +28913,6 @@
 @aistorydreams
 @LifeTales2026
 @GoldenAIStories-i8s
-@RotFruitStories
 @T%C3%A0lizaRebi
 @TotallyAIStories
 @StoryFusion-a1a
