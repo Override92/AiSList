@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80777
+! Total Channels: 80787
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80793,3 +80793,13 @@
 @SlopFictionAI
 @LavenderDrama-923
 @RiyazKhank26
+@EmpireBornHFY
+@RomanceLifeStories
+@Mini-RomanceAI
+@WolfKingdomStories
+@SavageEmpireStories-h7v
+@HFYGalaxy
+@MidnightRomance3
+@eternalhustler
+@TharosDrex
+@darkheirloom.official
