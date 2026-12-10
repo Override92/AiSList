@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82687
+! Total Channels: 82697
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82703,3 +82703,13 @@
 @TvParrotFolktales
 @Moonlit_WhispersTales
 @MrZaktales
+@Subscribe_TalesbyManuel
+@MafriFolktalesAnimated
+@LittleHeartsStoriesCA
+@LanternReel-vv
+@FairytalesbyKimo
+@AfricTalesDaily
+@CantStopDramaC
+@Saga.Snooze
+@CowboyFiresideStories9
+@HFYExplorers7
