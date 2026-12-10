@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 77481
+! Total Channels: 77491
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77497,3 +77497,13 @@
 @TheKingsSolace-y2r
 @BlackRoseStories-r7q
 @LoveBossChronicles-v2k
+@MapleStreetStories-d9d
+@CONFESSIONS-p8s
+@UntoldBillionaireStories-z9i
+@Dr.Samuel.Chronicle-i8u
+@TwistUncovered-q2s
+@HeartBloomStudio-m4c
+@EmpireofWealth-z4t
+@EmpireHeartsStories-lmh
+@HiddenBillionaire-f2c
+@MidnightStories-o5v
