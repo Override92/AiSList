@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79987
+! Total Channels: 79997
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80003,3 +80003,13 @@
 @OldWesternStories-k1z
 @EPICOLDWESTSTORIES-d5k
 @WildWestRomance
+@LearningWanderers
+@DUKELOVESTORIES-3
+@LucasBLAudioStories
+@DadSoulDiaries
+@ElizabethGarcia-r8i5t
+@DrowZy_Storyteller
+@TheSlumberArchives
+@%ED%95%9C%EA%B5%AD%EB%89%B4%EC%8A%A4-w6d
+@SharpBeaveer
+@TurfandTools-r4q
