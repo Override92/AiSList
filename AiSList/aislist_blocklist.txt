@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78202
+! Total Channels: 78212
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78218,3 +78218,13 @@
 @SerengetiBeats
 @ForbiddenHeat-t9i
 @Boyslove-n4x
+@HerFrameRomance
+@MafiaWhispersStories
+@Heartcrux_Harry
+@TheDukesForbiddenHour-l6p
+@RobertJones-x2w
+@BillionaireBetrayalStory
+@EchoesBeyondtheWest789
+@WildsWestShadows
+@RainsRomanceLibrary
+@TipoftheSpearHFY
