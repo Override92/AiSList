@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78029
+! Total Channels: 78039
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78045,3 +78045,13 @@
 @peekture_dis
 @TVMalam-Miniseri
 @SecretPits
+@Heparistos
+@OvousuStories
+@ObsidianHeartsK-Romance
+@CowboyHearts1
+@BasilPrakash101
+@suklalmurmu9265
+@RainbowAnomali
+@ForgeHFY
+@VoidLegionHFY-o7x
+@IsasWerewolfStories
