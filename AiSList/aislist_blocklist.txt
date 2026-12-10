@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81951
+! Total Channels: 81961
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81967,3 +81967,13 @@
 @EvelynAlphaMoonlitTearsLibrary
 @Story_Psyche
 @AFRICANTALESANDLEGENDS-d4e
+@RealCowboyHearts
+@ArmeryProfessor
+@GalaxyVaultHFY
+@SnoozeNebula
+@FableTroveTV
+@OfficialMoralVerseTv
+@EchoesAndLegendsAfrica
+@CELOFLAME
+@AlphaKingWorld
+@theedgeofmemory
