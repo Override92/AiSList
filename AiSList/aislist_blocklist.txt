@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80847
+! Total Channels: 80857
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80863,3 +80863,13 @@
 @TerranApex-v3z
 @MafiaBossStories-q9d
 @LoveStoryLounge-n9s
+@DestinyLoveStories-k6n
+@CEORomanceLoveStories
+@LoveUnbound-luv
+@AthenaMorrison5503
+@DarkHistories6868
+@JitendraSingh-n8e2s
+@MowerYard
+@universeenergy-999
+@Wisdomliteraturre
+@ScarletInvestigates
