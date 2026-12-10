@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81392
+! Total Channels: 81402
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81408,3 +81408,13 @@
 @Mr.EthanBillionaireStories
 @SilentTruthsstory
 @VesperlaneNarratives
+@LogansStoryVault
+@ShadowRomanceStories-g4w
+@StoryfromElders
+@BeyondTheApronStories
+@BrivonStories
+@BlankStaremedia90
+@Manhwa_Unsmoked
+@ThinkStick-01
+@VortixExplained
+@DadTrueHearts_94
