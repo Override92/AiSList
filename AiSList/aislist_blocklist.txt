@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78715
+! Total Channels: 78717
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78731,3 +78731,5 @@
 @CalmSlumberStories
 @bimeshlama1117
 @Aimusicmontserrat
+@reinadelvacio
+@empires-mapped
