@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79717
+! Total Channels: 79727
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79733,3 +79733,13 @@
 @TWISTTHEORY-p1p
 @UrbanWhisperStories-o3v
 @blakehunter-g9s
+@FrontPorchRadio-f2f
+@darkfrontiersounds-e5n
+@ViralCommentaryTV
+@Interspace-c7p
+@AnythingGoes-t9g
+@HandlesUP
+@hfyscifi0
+@ChronoGalaxy-g4q
+@borirr
+@PodcastYouCantUnhear
