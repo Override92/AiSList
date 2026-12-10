@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82102
+! Total Channels: 82112
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82118,3 +82118,13 @@
 @QainRecaps
 @TheStoryHub-555
 @MasonBennettStories
+@Mythsstheories
+@NovaStory-p5j
+@TempleOfMysteriesOfficial
+@BridgedHeartsStudios
+@DarkAgesArchive
+@BibleWhy001
+@TheXFiler
+@mystoricals
+@MillionaireMistressStories
+@SweetRomanceChannellll
