@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80478
+! Total Channels: 80488
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80494,3 +80494,13 @@
 @BehindThePhoto-c1d
 @glowylovestories
 @NoyonDatta2.0
+@HistoriaSinPrisa
+@StoriesofWealth-e98
+@AnnaStories-j8j
+@koreanNightmareStories
+@K-BlackRomance
+@CrownedAfterRuinTV
+@BlackSpotlight-1c2v
+@Annstories-u4
+@LoveBehindWealth
+@EliteSecretsSociety
