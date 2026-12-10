@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79779
+! Total Channels: 79778
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -63974,7 +63974,6 @@
 @AIAnimationHub0443
 @AIChef-71
 @UNIQUEANIMATIONAI6
-@JTrumpVlog
 @preetigattani21
 @toonverse_ai_world
 @QuickBibleBites
