@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80194
+! Total Channels: 80204
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80210,3 +80210,13 @@
 @TheMythicHours
 @DreamoraNights
 @LifeHertzLFE
+@vonguyen8508
+@KingdomXAura
+@EmeraldHarpSanctuary
+@ForeverYoungMusicFYMElectronic
+@VibeEraa
+@TheLastOracle
+@EinhjarSagaMusic
+@tales2rutime
+@CrownBetrayalStories-t2g
+@FMSTORYHUB__2.0
