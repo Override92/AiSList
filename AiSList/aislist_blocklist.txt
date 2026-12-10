@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79260
+! Total Channels: 79270
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79276,3 +79276,13 @@
 @TheDuchessChronicles
 @FamilySecretsTales1
 @TheObscuraArchivesX
+@WildlyExplainedTV
+@ProfessorDetectiveYt
+@ijapafolklore
+@BettyRomance-z3d
+@VowsAndVeils-c7p
+@Revoraproduction-f3e
+@CQkidsTV
+@Felonyes
+@Lorwache-DE
+@FolkloreExplained-28
