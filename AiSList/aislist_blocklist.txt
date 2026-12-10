@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80016
+! Total Channels: 80026
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80032,3 +80032,13 @@
 @MythsAndSlumber
 @Slumberian-r1w
 @OldWestSlumber
+@mythicslumber-s9d
+@GamingSlumber
+@CelticSlumber
+@Slumber_Lore
+@Slumbermyth
+@Myths-for-Slumber
+@TheSlumberHistory
+@WesternDarkMusicEscape
+@midnightchronicles-6
+@BlackRoadBluesMusic
