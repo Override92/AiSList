@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80817
+! Total Channels: 80827
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80833,3 +80833,13 @@
 @tsukuyomidarkrock
 @DarkRomanceStories-q3u
 @darkrosestories-l7p
+@DarkRomanceMafia-h6g
+@MidnightSpill-h4b
+@the-grimdark-chronicles
+@MythicLore-l5v
+@MythicKingdom-m3f
+@AscensionHFY
+@HFYVanguard-n8l
+@HFYConquest
+@AlphaHumanityHFY
+@WhisperofDruids
