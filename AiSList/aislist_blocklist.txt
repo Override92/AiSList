@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82627
+! Total Channels: 82637
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82643,3 +82643,13 @@
 @فكرةورسمة-ظ8ذ
 @secretbuildfiles
 @nornor_studio
+@EverluneStories-x1j
+@AfricanTalesTV-d4f
+@EpicDramamovies
+@AfricaStoriesPalace
+@Reallife-b5
+@Untoldaficantales
+@LiAfricanFolktale%E6%9D%8E%E4%BF%8A
+@AfricanFolktalesVIP
+@J.PFolktaleStory
+@Thegriotvoicee
