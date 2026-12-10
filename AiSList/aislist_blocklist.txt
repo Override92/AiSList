@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80609
+! Total Channels: 80619
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80625,3 +80625,13 @@
 @Storyforge-q8x
 @Silentlegacy-b6b
 @GhibliCozyTime
+@HeartlandHeritageStories-t2q
+@techtoonmohit
+@Yusuf_Explains
+@TrueDreadStories
+@SabziWorldTV-2026
+@DadHiddenTruth90
+@BetrayalVerdictsus
+@Style_Connection
+@HiddenLegacy9903
+@KarmaDiaries-n7n
