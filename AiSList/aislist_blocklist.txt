@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79200
+! Total Channels: 79210
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79216,3 +79216,13 @@
 @LastCowboyGunman
 @lunaroselibrary1
 @wildweststories.WildWest
+@MirakDrama-q2s
+@FolktaleNationatAugustines-p2q
+@lorewithtee
+@EuroDramaHub
+@loveissunshine
+@HanSoulStories-t65k
+@The-Myth-Vault-z90
+@WesterosMysteries
+@VerseFireMusicOfficial
+@MafiaCodeStories
