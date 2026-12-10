@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78717
+! Total Channels: 78727
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78733,3 +78733,13 @@
 @Aimusicmontserrat
 @reinadelvacio
 @empires-mapped
+@TinyComrade2105
+@DeWilderSmiles
+@TheFaerieTavern
+@AnansiWorld-n5t
+@HFYWhiteGloveHumanity
+@shamashart
+@Drawnstoriess
+@WesternFlintrock
+@LunareciaOfficial
+@WorldViewHistorianTV
