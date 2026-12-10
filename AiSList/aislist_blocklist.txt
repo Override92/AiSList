@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 77382
+! Total Channels: 77392
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77398,3 +77398,13 @@
 @SkylineBoss9
 @DarkTitan-h2d4r
 @RedBoss9
+@TheOraclesRest
+@BedTimeBooksForAll
+@TimelessHope-b9y
+@CursedLuna-f3t
+@nunumelodychannel
+@DukesDestinies
+@AIMeowStoryYT
+@Talesbyihuoma
+@PixelWild1
+@MansionShadow
