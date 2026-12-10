@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80361
+! Total Channels: 80371
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80377,3 +80377,13 @@
 @StorylineMoviesTV
 @LongNightsOldWorlds
 @Built-Ahead
+@RestfulBibleStories
+@InAWayYT
+@DreamwovenLore
+@MidnightLibrary23
+@DjME-djm
+@rhumbanationn
+@BURNABOY25
+@Funnybd24-l2b
+@RomeAfterDark7
+@BedtimeChroniclesHQ
