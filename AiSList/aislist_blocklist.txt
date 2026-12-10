@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79637
+! Total Channels: 79647
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79653,3 +79653,13 @@
 @cronicasshfy
 @dominioedesejo
 @scifihistorias
+@GuitarsDecoded
+@WorldDecodedToday
+@DarkStory-33
+@MeedyArabic
+@CrownBetrayalStories
+@MafiaBossArchives
+@MORROWWILLBETTER
+@thatswhatcoachsaid
+@Castleoffstories
+@10minuteEnglishstories
