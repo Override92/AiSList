@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78575
+! Total Channels: 78585
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78591,3 +78591,13 @@
 @MoonlitRT
 @NarroraStories
 @ReelJoy-f2z
+@DarkRoseRomance
+@Novelvelly
+@hackscomp
+@HowlingCrown
+@KreigerBette
+@TheNapHistorian
+@SoftTemptaions
+@BennZenn-g4g
+@Ofordirestories
+@SahurStory
