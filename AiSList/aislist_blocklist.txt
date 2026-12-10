@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80947
+! Total Channels: 80957
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80963,3 +80963,13 @@
 @CourbesSombres
 @EchoesofMystery21
 @WhisperedMaybeStories_1
+@BaobabLantern
+@LegacyMafiaStories-j2e
+@SecretVoice-h2n
+@TalesofaMafiaLord
+@echoreaads
+@DramaLinenDiaries
+@MafiaStoriesbyAdam
+@StoryHaven-us
+@SpinNova-c5w
+@SkeletonAILab
