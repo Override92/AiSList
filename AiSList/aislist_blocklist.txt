@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76736
+! Total Channels: 76746
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76752,3 +76752,13 @@
 @Hv%C4%9Bzdn%C3%BDVzdor
 @VeilleduLore-ES
 @SpiderManAnimation2
+@HFYwarfrontstories
+@LoreWatch-EN
+@ZiddSeJeetmotivational
+@Aelune-N1
+@theflagless
+@MyFairytaless
+@JoyJunction-AK
+@WHISPERSOFMRFINAX
+@Extra_racial
+@Rick_The_Explainer
