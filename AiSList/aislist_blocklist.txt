@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78192
+! Total Channels: 78202
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78208,3 +78208,13 @@
 @HumanDominion-p3k
 @BrainrotMusicLab1
 @Kairo-v8j
+@HFYHearth
+@LycanRomanceHub
+@Echolayrics-M2A
+@KoreanMafiaRequiem-us
+@Bgmiforlife7777
+@KRMafiaSaga
+@TheForbiddenPalace
+@SerengetiBeats
+@ForbiddenHeat-t9i
+@Boyslove-n4x
