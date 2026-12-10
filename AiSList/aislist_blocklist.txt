@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80470
+! Total Channels: 80480
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80486,3 +80486,13 @@
 @StarboundStories
 @Theboss-Stories-x4i
 @cole.history
+@Mr.EthanLoveStories
+@SilentWarMedics
+@Mr.ChristopherStories
+@SaturdayMunchkinsZA
+@LonestarCampfire
+@StoryTales-n2d
+@VeteransReunited-d9w
+@BehindThePhoto-c1d
+@glowylovestories
+@NoyonDatta2.0
