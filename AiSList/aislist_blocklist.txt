@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82163
+! Total Channels: 82173
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82179,3 +82179,13 @@
 @OrcRealmStories
 @WhispersofThirdAge
 @HiddenFlame-26
+@AmericanFrontierChronicles
+@LearnwithBiography
+@BlackwaitressandBossMafia
+@Manhwa_Verse02
+@WhispersoftheFrontYT
+@Lordofthesongs1
+@oneminuteDocm
+@DanielosStoryPlanet
+@TNRecapFamilyGuy
+@MidnightStoryTavern
