@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 77013
+! Total Channels: 77023
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77029,3 +77029,13 @@
 @RoyalLore-q7j
 @VelvetPromises-k8m
 @navegarhistorico
+@TheOtherName-w9b
+@PERIODROMANCESTORIES-n2k
+@MMCKRStudio-d9v
+@nikkutoonz-o5n
+@adverble
+@Music_By_Adam_Sommer1
+@TheBoringLibrary-g5h
+@EpicMyths-t3t
+@LifetimeStories-g4y
+@ToonKittens-f1e
