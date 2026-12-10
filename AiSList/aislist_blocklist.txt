@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76746
+! Total Channels: 76756
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76762,3 +76762,13 @@
 @Extra_racial
 @Rick_The_Explainer
 @portrasdoprecoportugal
+@VisualBeatsPH
+@NarrativeError
+@koreadragonstone
+@BloodlinesandKingdoms
+@YourGalacticMysteries
+@ThakumarJhuliBangla1
+@Stormwake3799
+@Zakaria-l4w7f
+@moonyfolks
+@Meirockk
