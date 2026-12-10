@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80046
+! Total Channels: 80056
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80062,3 +80062,13 @@
 @SeoulNoirHearts
 @UnderworldChapters-j4u
 @PrideLove25
+@TasteRomanceStories
+@kamirastories
+@InfiniteCanvas-m8i
+@QueenbLovestories
+@EverlightDrama
+@FictionalSukoon
+@Ak-explener
+@HEARTHLIGHTSTORIES-w7d
+@SimplyRomanceStories
+@LuxeWhisper-q3q
