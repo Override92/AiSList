@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80669
+! Total Channels: 80679
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80685,3 +80685,13 @@
 @AfricanWisdomStories-d3q
 @IDEMUDIAEFOSA-w8h
 @Unspokentales-k3d
+@HumanityUnleashed-y1q
+@HiddenMafiaHearts-p5g
+@DrowsyArchive
+@CalmStoryVault-e4d
+@Bedtimehistorian-az
+@CrimsonVowsUS
+@StoriesN8
+@RuinandRose2026
+@BlackthornEmpire
+@TheLivesofArtistshome
