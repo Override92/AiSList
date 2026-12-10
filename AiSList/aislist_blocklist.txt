@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79881
+! Total Channels: 79891
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79897,3 +79897,13 @@
 @TheOrcVowKeeper
 @TinyToonAdventures-e8h
 @HappyFarmSongs-l5c
+@otakuverse_hub-z5q
+@TheMasterofTheRings-s9z
+@TinyTalesBigAdventures-z4p
+@MovieStoryExplained-b7j
+@TheAutoWire
+@RestorationStories-j3x
+@BillionaireRomanceHub-l4n
+@DramaPulse-y4p
+@ReelLove-z8o
+@BenAndSam-q7u
