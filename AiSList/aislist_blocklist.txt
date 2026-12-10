@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80115
+! Total Channels: 80125
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80131,3 +80131,13 @@
 @HFYStoryVault-o2p
 @AlienHFY-d9v
 @EchoesofEverywhere-p9f
+@AnytimeHistoryTrivia
+@D.R.Varyn-i1
+@ManifestWithEnergy-z8b
+@Trutharis-j6x
+@WhispersofDestiny-v6d
+@NeonDrama2002
+@ClassicHeartsAudio
+@themoneyseat
+@WaatMaat
+@Sagaeon
