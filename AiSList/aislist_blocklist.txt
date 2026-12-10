@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79080
+! Total Channels: 79090
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79096,3 +79096,13 @@
 @PLAYBYGEM
 @HOPESTORIES-m8x
 @EndTimesAmbience
+@TheExplainedWorld-o3g
+@latteooooooooo
+@DramaFlicks-q9h
+@Mystivox-l1d
+@CartoonBox-qv8pw
+@Spongebob_AI_Covers
+@DreamyHistory-p1g
+@ObscuraLores
+@nikkybl
+@GentleInkRomance
