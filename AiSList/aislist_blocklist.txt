@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80619
+! Total Channels: 80629
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80635,3 +80635,13 @@
 @Style_Connection
 @HiddenLegacy9903
 @KarmaDiaries-n7n
+@TrueCrimeDispatchh
+@Eachexplained-e9z
+@NoBudgetPsychology-s7v
+@daveexplainstech-y1c
+@Dolphina-l3n
+@SilverVitality-j5u
+@pears-n2u
+@NinjaExplains-k1z
+@DeepExplain-r5v
+@TheHumanCode-m6f
