@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79871
+! Total Channels: 79881
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79887,3 +79887,13 @@
 @mythkeepertv
 @ShireLorekeeper
 @TheLorekeeperENG
+@Thewanderingstorykeeper
+@TheRomantasyLorekeeperYT
+@MMythKeeper
+@TatorRatesDictators
+@TheWordKeeperRei
+@Adeptus.Lorekeeper
+@Midnight_Lorekeeper
+@TheOrcVowKeeper
+@TinyToonAdventures-e8h
+@HappyFarmSongs-l5c
