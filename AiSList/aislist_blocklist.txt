@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80174
+! Total Channels: 80184
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80190,3 +80190,13 @@
 @TheFinalLevel-x6i
 @StorylineAudio-h2t
 @jamalirlam-q6t
+@TrinhLe-k3m
+@OathofBlood-t3m
+@SecretsinSeconds-x5y
+@DramaCraft-c3t
+@WesternEchoes-h6k
+@BerserkerCadence
+@Mystic-r1g
+@TranquilNight-b2d
+@CelticEmeraldEchoes-s2h
+@DraugMemories
