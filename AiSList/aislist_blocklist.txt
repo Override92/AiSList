@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81105
+! Total Channels: 81115
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81121,3 +81121,13 @@
 @IronSagebrush
 @Mr.LoganStories-u4t
 @Legendsunlocked-s2t
+@MafiaVerseStories
+@thelumioracafe
+@VARETHAUDIO
+@WeAreAnimeAddicts18
+@naidrama-q9y
+@brain_demon-l1y
+@MooseFort
+@MafiaStoriesDaily
+@CharlotteRevenge
+@Fulforsuccess-sd6wj12
