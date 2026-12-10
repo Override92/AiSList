@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81065
+! Total Channels: 81075
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81081,3 +81081,13 @@
 @RedPillTales-r9s
 @WestRoses-l9j
 @TheCanyonMuse
+@HiddenDestinyArchives
+@loungelegends-058
+@DemonLord-u1o
+@BigBellyCowboy
+@AmericaUnseenStories
+@MafiaSecretStories-i1o
+@PastUnvarnished
+@SohailKhan-t4b-p9x
+@MafiaArchivesUS
+@OrcSoftSavage
