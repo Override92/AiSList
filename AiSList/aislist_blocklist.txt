@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 77455
+! Total Channels: 77465
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77471,3 +77471,13 @@
 @DukeRegencyStories
 @TONYKIET-g1v
 @MythsandMortals-f8q
+@bahtiyormuydinov-o9l
+@BRAVOROT-z5j
+@BehindClosedDoors-h6i
+@StarsThenNow-pvt
+@CelaPawTV
+@thenightfoxandnugget
+@BuddyWhiskandWag
+@Eloisestories
+@Royalrealmofdukes
+@OldTimeRomanceStories
