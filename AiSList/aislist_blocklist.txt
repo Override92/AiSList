@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80184
+! Total Channels: 80194
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80200,3 +80200,13 @@
 @TranquilNight-b2d
 @CelticEmeraldEchoes-s2h
 @DraugMemories
+@JulianWest97
+@WulfHold
+@VedicMantraStudios
+@CelticRelaxFantasyMusic
+@MOONVEILFantasy
+@DruidsSanctum
+@Frejaskogsdotter
+@TheMythicHours
+@DreamoraNights
+@LifeHertzLFE
