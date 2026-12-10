@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78303
+! Total Channels: 78313
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78319,3 +78319,13 @@
 @PaulBlStories
 @CapoChronicles
 @SkyMafiaRomance2
+@ViperMafia-d6z
+@SilentMobStories
+@Gabeats-k8p
+@MafiaSecretPalace
+@TheAlphasObsession
+@Echoes-d4j
+@GavelsTears
+@RiskyMafiaLove
+@BL_story_world
+@Magic_Bloodline
