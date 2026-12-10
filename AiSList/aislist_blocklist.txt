@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79842
+! Total Channels: 79841
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -50451,7 +50451,6 @@
 @AiVerse-e9h
 @nkechijane-em5gv
 @Christauraglobal
-@MvrcoTechs
 @aiheaven-q2u
 @Chineseheavengate
 @PolarNight-AI
