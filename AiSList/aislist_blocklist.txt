@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80411
+! Total Channels: 80421
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80427,3 +80427,13 @@
 @QueenofFate-m2y
 @LoveAfterLies-e3e
 @dreadsignal1970
+@K-SeoulDrama
+@WhisperstoRoars-q2b
+@EmpireStories-s6b
+@PrincessStories99
+@TimelessVault-c5c
+@LookiSymphony
+@CantodaEss%C3%AAncia
+@HFYSupremacy1
+@Descenttv
+@HFYS-11
