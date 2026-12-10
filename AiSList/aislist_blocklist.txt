@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81412
+! Total Channels: 81422
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81428,3 +81428,13 @@
 @PowerExplained22
 @GalacticArHFY
 @Rise-Again-2026
+@thestoryroomone
+@MiraStorieUS
+@OrcQuietKept
+@favorednarrativestories
+@ChroniclesOfAnOrcBride
+@TheOrcishCourtship
+@OrcheartVow
+@TheOrcsBeloved
+@OrcBrideflame
+@OrcRiverboundHearts
