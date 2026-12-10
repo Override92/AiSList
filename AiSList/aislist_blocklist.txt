@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82012
+! Total Channels: 82022
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82028,3 +82028,13 @@
 @GuidedbytheWordUS
 @TheDragonRealmHFY
 @BedtimeDiscover
+@faithfuel-Tale
+@sonofexplain
+@InfiniteCosmos2
+@CowboyBeforeTheSirens
+@RomanceAudiobookCollection
+@ArvidSkarn
+@DreamyYawns
+@CHAEBOLNOIR
+@MafiaLofiVibes-x2r
+@OrcFantasyForge
