@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79452
+! Total Channels: 79462
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79468,3 +79468,13 @@
 @ShortSync-t7c
 @StoryVault-g6x
 @PRMystiRecapZone
+@golos_omegi
+@marthinofasthino
+@ForgottenChaptersReal
+@SoulWaveReggae12C
+@Darkknovel
+@Kings3669-q8w
+@memezumo
+@Legendarra
+@MeowAdventures9
+@KyberForged
