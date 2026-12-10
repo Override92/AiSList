@@ -19,7 +19,7 @@
 ! - Community votes indicate probable AI usage
 ! - Awaiting additional verification
 !
-! Total Channels: 1501
+! Total Channels: 1502
 
 ! Entries:
 @PapaMeat
@@ -1523,3 +1523,4 @@
 @E1.RECORDS
 @TheVoidLab5
 @Taylentalk
+@RigbyTalksYoutube
