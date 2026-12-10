@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80708
+! Total Channels: 80717
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80724,3 +80724,12 @@
 @WerewolfRomanceLibrary-v6q
 @DJTUNE-t1l
 @TwistedRevenge-l5m
+@StarlitRomance-e5m
+@DeviMuntha-c2t2w
+@OneStory-c5u
+@ARSH.studio-j3g
+@KingDarkNightRomance
+@untoldlovestorys-q3s
+@AlphaKingTales-m8o
+@DramaDose-n8h
+@AlphaKingChronicles-j2e
