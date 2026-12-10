@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81841
+! Total Channels: 81851
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81857,3 +81857,13 @@
 @CowboyLoveStories-g3b
 @DreamLoreYT
 @SecretRainbowHearts
+@HiddenFlightStories
+@TalhaArain-e1g
+@AmapianoBeatz-i3v
+@SagebrushStories
+@OfficialIzalKids
+@RebirthBLStoriesUS
+@MythChronicle123
+@MafiaStoriesBoss-u6o
+@OmegaHeartsBLStories
+@ZubbyAnimation
