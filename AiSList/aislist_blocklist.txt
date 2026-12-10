@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 77621
+! Total Channels: 77630
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77637,3 +77637,12 @@
 @NonutheElephantAdventures
 @Nepul-Nitin
 @WesternLight-l6j
+@werewolfseries-12
+@moodvfx86
+@DarkMafiaLoveStories-g9w
+@LyraEvermoreNarratives
+@TheDramaHive
+@ASMR.storyytime
+@whispersoftheheart32
+@KittyCinematic-z3g
+@AlphaOmegaRealm
