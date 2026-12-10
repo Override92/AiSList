@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81055
+! Total Channels: 81065
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81071,3 +81071,13 @@
 @westleysa-j9u
 @RomanceStoryWorld
 @MotoSmartphoness
+@coolstickstories
+@UnderworldCodeStories
+@CanyonDrifterTales
+@LastShelterSurvivalwisdom
+@EcosdeAmordelViejoOeste
+@BeyondHFY
+@Linh%C4%90%E1%BA%B7ng-s5l
+@RedPillTales-r9s
+@WestRoses-l9j
+@TheCanyonMuse
