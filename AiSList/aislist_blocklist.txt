@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80056
+! Total Channels: 80066
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80072,3 +80072,13 @@
 @HEARTHLIGHTSTORIES-w7d
 @SimplyRomanceStories
 @LuxeWhisper-q3q
+@NyaboStories
+@SmartAIKahani
+@WaitressLoveStories
+@AttheFiresideYT
+@BarryHistoryHub
+@RichHeartsChronicles
+@Billionairewaitresstoriess
+@AncestralFlameStudio
+@WesternLoveStories-r4t
+@hfyguardiantv
