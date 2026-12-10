@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81154
+! Total Channels: 81164
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81170,3 +81170,13 @@
 @YearsInHours
 @SapphicStoryRomance
 @StorytimeWithJoeAndJenn
+@CowboyJourneys
+@OesteCrudo.yt1
+@AfterRadar
+@TheDustyHorizon-v2j
+@FanStories-x3i
+@Umburstorystudios
+@PrairieEchoCampfire
+@rabbithole_good
+@MafiaStoriesUnderworld
+@SchattenderMafia
