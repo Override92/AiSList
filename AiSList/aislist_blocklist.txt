@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78566
+! Total Channels: 78576
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78582,3 +78582,13 @@
 @TheAlphasTrueMate
 @MoonHeartLibrary
 @DarkFamilyStories-h2
+@FogofAges
+@HisHollowCrown
+@LycanRomance
+@TheWesternCourtship
+@GhostKiss-v4m
+@BamSouls
+@EveryKnows-AZ
+@MoonlitRT
+@NarroraStories
+@ReelJoy-f2z
