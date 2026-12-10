@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 77581
+! Total Channels: 77591
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77597,3 +77597,13 @@
 @CosmicThronee
 @TheHiddenMotive.1
 @LarendaZawacki
+@HFYlastdescendant
+@SciFiHorizon
+@historian_files
+@TheDarSea
+@Zloy_Rok
+@NocturnalTides
+@Legendary_Combat
+@BeyondBetrayal-x2g
+@Sci-FiStoryToday-q3z
+@AlienAscensionHFY
