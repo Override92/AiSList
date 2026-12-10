@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76992
+! Total Channels: 77002
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77008,3 +77008,13 @@
 @BkVibesMusic
 @AIverseLlama
 @BINARYBEATS69
+@RstRealm
+@JosephM-r7
+@GoldenRootsFrequency
+@CaribbeanChillBeats
+@HeartlandSoundsMusic
+@Quantune_1
+@LI-PANTINGvlogs141
+@ReggaeFusionVault
+@StrawberinazASMR
+@SoftHushASMR
