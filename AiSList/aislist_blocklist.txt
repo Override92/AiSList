@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81731
+! Total Channels: 81730
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -32449,7 +32449,6 @@
 @VelvetJustice3
 @MogoYoutube
 @PeachShineDrama
-@VelyraPayback
 @StoryLab.
 @Sami1Sami1-m5u
 @koalamoonfm
