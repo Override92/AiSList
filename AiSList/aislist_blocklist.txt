@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78293
+! Total Channels: 78303
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78309,3 +78309,13 @@
 @IrontrailCowboy
 @StoriesByKay30
 @HogwartsXKonoha
+@MultiversalHARRY
+@DakotaJamieShorts
+@HeartBehindStories
+@GoldenAffectionStories
+@velvetcourtstories
+@MonkeyFamily-v8s
+@bedtimehistorian1122
+@PaulBlStories
+@CapoChronicles
+@SkyMafiaRomance2
