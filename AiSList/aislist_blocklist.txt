@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80450
+! Total Channels: 80460
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80466,3 +80466,13 @@
 @KUSStory333
 @OurBLDiary
 @CowboyAmbience
+@LoveStoriesByMrJohnson
+@BillionaireDramaHub-z6t
+@SwahiliWorshipSongsPrayer
+@RegionHistory
+@LostVoyage-g2b
+@brainrotMafia1332
+@ModernDadStories
+@MrRyanStories-8e
+@SutterLongfellow
+@HitunDrama
