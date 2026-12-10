@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82521
+! Total Channels: 82531
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82537,3 +82537,13 @@
 @Hindimagicalstories26
 @ShamanicEchoes35
 @MzansiLyrics-Channel
+@TheHistoriansTome
+@NYELESTORIES
+@Goldenfolkstories-p9q
+@hime_shibai
+@BradizbakeD
+@shiveboundmusic
+@CHEATACOOLE
+@ExpilanerWee
+@TheLastWordVoices
+@LUNETHTALES
