@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78323
+! Total Channels: 78333
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78339,3 +78339,13 @@
 @HFYStellarWars
 @DarkRomanceStories9
 @EarthbornWarriors-v5c
+@TheMythDecoders
+@Trovision
+@ChaebolMafiaStories
+@SilentDonChronicles
+@TheNightArchives-111
+@Ariela_TheAlphaKings
+@VelvetTruthStoriesTV
+@TheEliteRomanceStories
+@DeepviAudiobooksFm
+@CasiInfinito
