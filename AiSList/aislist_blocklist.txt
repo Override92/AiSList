@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 81025
+! Total Channels: 81035
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -81041,3 +81041,13 @@
 @IsabellaLoveStories
 @norrae7n
 @MafiaTemptationsStories
+@BoundStarshipHFY
+@StoryLantern-h5d
+@TouchingStories002
+@StalineRomanceStories
+@SwitchVerseStories
+@TheDonsChosenWoman
+@meaningfulimpact2.1
+@VintageDonStories
+@CruelBossStories
+@SeoulHiddenHearts
