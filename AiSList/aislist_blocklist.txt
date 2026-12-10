@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 76902
+! Total Channels: 76912
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76918,3 +76918,13 @@
 @dukestory-r5c
 @EchoesoftheWest-z2p
 @Cr%C3%B3nicasdelAlma-x2f
+@CourageinUniform-g6q
+@LeyendasdelOesteSalvaje-s5l
+@IvoryStudios-s5n
+@StoryplugTv-q5o
+@AnojKerketta-g3c
+@nhac_ai_8x
+@TuduRushikaAkhara27
+@Santhaliversion2.0
+@SantaliCover
+@SanthaliAiRarang
