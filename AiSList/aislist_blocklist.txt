@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 78222
+! Total Channels: 78232
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78238,3 +78238,13 @@
 @ChicagoMobStories
 @Alexander-w5o3b
 @TimmyBoy-t8i
+@PaperCuteLab
+@CowboyRenegadeStories
+@SilverMoonLegends-US
+@Superrr_Harry
+@DarkMonarch999-yt
+@velvetandvalley
+@michaelreborn
+@Dolcerror
+@AuthenticWesternStories
+@DustHonorStoriesUS
