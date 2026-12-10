@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 80331
+! Total Channels: 80341
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80347,3 +80347,13 @@
 @VisionaryHub-g8u
 @AlphaVision-f7b
 @TycoonsHiddenHeiress
+@itsjuliesTv
+@KindnessInspire-d4o
+@KindredSoulStory
+@SecretStories-w8w
+@NextWave-n4d
+@TheOldWorldOrder
+@StoryDimension-k3o
+@ancienteartharchives-g7i
+@rootsnfolktaresbea
+@LanternVerse-r4q
