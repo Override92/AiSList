@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 79977
+! Total Channels: 79987
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79993,3 +79993,13 @@
 @LightningTheater-m4b
 @BoringBrainBoost
 @HealingLoveNarration
+@JamesStories1975
+@asatvpodcastt
+@TheGentleHistorianUSA
+@GoldenTrailStories
+@americanhistory2
+@Junoon-IsHq
+@SectorHFY
+@OldWesternStories-k1z
+@EPICOLDWESTSTORIES-d5k
+@WildWestRomance
