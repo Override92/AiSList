@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 82894
+! Total Channels: 82904
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82910,3 +82910,13 @@
 @LunaviqueD
 @Drama-o6k
 @epicloveromancestoryaudio
+@Valdorik-explainer
+@TheWitcherWhisper
+@myaudiobookcorner
+@devself
+@arijitslab
+@thekidchannel1
+@MaestroCharlez
+@LoveBetrayalandRevenge
+@HFYLegends-1
+@JBeatRot
