@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 85816
+! Total Channels: 85826
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -85832,3 +85832,13 @@
 @WiseNarratives
 @Melodic_Dracan
 @Wild.West.Stories.1850
+@CompassAndCodex
+@CoziClouds
+@LatinpaHellen-b8e
+@DeepDocumentaryEarth
+@StarboundAscendancy
+@DreamVault_Intl
+@HumanityAscendant-d9o
+@Flipbookantasy
+@Arrutalk
+@SouthernBria
