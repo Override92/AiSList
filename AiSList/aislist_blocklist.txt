@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83821
+! Total Channels: 83823
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83837,3 +83837,5 @@
 @emiliaprimetv
 @fm-kitsune
 @nothowithappened25
+@Fear-Folklore
+@DailyDramaShorts-w8k
