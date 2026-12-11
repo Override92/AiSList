@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 85167
+! Total Channels: 85177
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -85183,3 +85183,13 @@
 @Lofiagoodday
 @BasePixelOficial
 @MidnightLofiStreets
+@numberreceipts
+@Blurredlofi
+@hushio-lofi
+@EvergreeNLoFiLabs
+@Lofi_KYOTO_J
+@2NDSCREENLOFI
+@RestPointLofi
+@PeanutsSnoopyLofi
+@lofiaurum
+@BoldlyBeautifulLoFi
