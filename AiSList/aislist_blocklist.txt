@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 86274
+! Total Channels: 86284
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -86290,3 +86290,13 @@
 @MotivaTech123
 @tz_music_yt
 @cloud.storyhouse
+@LittleWonderingMinds
+@elemair
+@clnugros
+@Melodysaurus
+@HistoricallyBoring1
+@MaribelleMovies
+@MythMinimus
+@HFYWarborn666
+@VeilPhoenix_Drama
+@DziedzictwoZiemskichWojownik%C3%B3w
