@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 85916
+! Total Channels: 85926
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -85932,3 +85932,13 @@
 @SparkSizedExplained
 @LifeIlnes
 @philipvisionstudios
+@SpicyDrama-g5q
+@QuickTalesDrama
+@9TGhostblade
+@InkLogic1
+@GuidedFantasies
+@M_NXT.48
+@midnight-footnotes
+@FOLKTALESANDSTORIES-d3i
+@talesbydebbie
+@MoonlitRomanceStories
