@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83911
+! Total Channels: 83913
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83927,3 +83927,5 @@
 @Storyplained
 @Heavenjustahead
 @Nature-recycle2009
+@Doechiistudio
+@Rescuepaws-z7d
