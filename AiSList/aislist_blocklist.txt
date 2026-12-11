@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 85586
+! Total Channels: 85596
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -85602,3 +85602,13 @@
 @Andrexx001
 @TegasArchive
 @StoryFlow-z5e
+@SaddleStories-v8z
+@LegendofWildWest
+@myth2myth
+@BoringHistory-i6s
+@Unsolved-p4l
+@StepanBozhk
+@StoriesThatSeeYou462
+@CriminalLegacies
+@Keely-j9t
+@TheStoryLush
