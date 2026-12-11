@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84719
+! Total Channels: 84729
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84735,3 +84735,13 @@
 @Rookquill
 @MrWhy8990
 @monstrousvessels
+@nautrek
+@themissedfinding
+@TheContourLine
+@TwoMinutesMind
+@AP-Way
+@StruckByWhy
+@StarVisions
+@OneSeedWonder
+@SurvivorsofNowhere
+@DinoDoom-tv
