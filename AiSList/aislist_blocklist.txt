@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 85956
+! Total Channels: 85966
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -85972,3 +85972,13 @@
 @partydanceremix
 @MetropoleSoul
 @KhopcheMein
+@IncredibleStories-q2v
+@GodsGoneWrong
+@ABreathgrace
+@AncientEcho-com
+@Wantoys1
+@TrippiTroppiOriginal
+@RumiToonsLand
+@IllumeX-f4r
+@TheBedtimeTale2026
+@EerieEye
