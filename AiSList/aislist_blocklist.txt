@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83523
+! Total Channels: 83533
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83539,3 +83539,13 @@
 @Fairyspellstories
 @GoodmorningStockTV
 @HistoryWhatIfThisHappened
+@TheHOAWatchlist
+@TheFolktaleCorner
+@RevengeRejectionUS
+@CalmMythsTonight
+@BoringHistoryBedtime26
+@RageOrbitHFY
+@EndlessSummerCinema
+@GuyaneseMemories
+@razleyd5
+@TrueLoveChronicles001
