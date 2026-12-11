@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83653
+! Total Channels: 83663
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83669,3 +83669,13 @@
 @VoxEpoch
 @AngelRevengeHub
 @TheMindVaultHQ2K
+@RisingLight86
+@IronVeilHFY
+@Corporal_James
+@Dranftbl
+@sanjufmstories
+@TheHerosJourney-d9929
+@ThreadOf-Faith
+@ManhuaZone_2.0
+@Vickytale-y2f
+@WildWestWaveTV
