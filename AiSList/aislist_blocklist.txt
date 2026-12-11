@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84649
+! Total Channels: 84659
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84665,3 +84665,13 @@
 @CentralStickonomicse
 @StickTheoryOfficial-s2u
 @EpicenterGlobalNews
+@PaintExplorerYT
+@themeerkatreport
+@Buried-Epoch
+@HowPirateLifeActuallyWas
+@Ondex-t9r
+@LoganMillerUS
+@GeographyDocs
+@MarshallBooneTV
+@lockedmap
+@Bleakfile
