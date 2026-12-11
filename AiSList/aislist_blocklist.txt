@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84427
+! Total Channels: 84437
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84443,3 +84443,13 @@
 @marcgriffo
 @WWIIHiddenHistories
 @Taboofiles4
+@NoSpinGarage
+@Zehnix9
+@bellakingston
+@POWStoriesArchive
+@Xylontech
+@ItzAskfauna
+@WarframesWW2
+@MarcusBennettInvestigates
+@OfficeConsequences
+@H%C3%A9l%C3%A8ne.Marchand
