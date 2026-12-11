@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84060
+! Total Channels: 84070
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84076,3 +84076,13 @@
 @BruceLeeHub00
 @BruceLeeDragon%C3%89ternel
 @MappedFrontlines
+@OperationAtlasHQ
+@SmallArmsRace
+@NankiaGates
+@AllAboutF150s
+@BruceleeUniverseSecret
+@HenryUSA-v4
+@SubaruStories
+@BruceLeeLife-i8m
+@LexusCentral2026
+@MotorHistory24h
