@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83855
+! Total Channels: 83863
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83871,3 +83871,11 @@
 @ZolotuneRhymes
 @LittleGrowers-n7c
 @aivertv0
+@TaliaEmberborn
+@epoch-the-redguy
+@youmadeitbro
+@RudixStories
+@RedHerringshorts
+@zacstech
+@factoryworld-r2e
+@Hencedocs
