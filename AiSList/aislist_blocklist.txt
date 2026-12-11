@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 86234
+! Total Channels: 86244
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -86250,3 +86250,13 @@
 @thewayofphilosophyedu
 @door_to_world
 @FrenchTubeLearning
+@DracoWar_HFY
+@Blush_Drama
+@TITUSNOLAN
+@TigsterTV
+@TheQuietHistoryt
+@RevengeMafia-666
+@hiddenconfessionspk
+@WhisperedTalesByKriz
+@WaterandFire.2026
+@AnimationLab123
