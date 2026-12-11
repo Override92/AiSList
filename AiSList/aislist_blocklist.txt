@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84729
+! Total Channels: 84739
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84745,3 +84745,13 @@
 @OneSeedWonder
 @SurvivorsofNowhere
 @DinoDoom-tv
+@loresmax
+@fyraze1
+@CaveChat
+@SailingVault
+@RippleAtlasOfficial-1
+@insidetheroundhead
+@CrimeBeyodTheAbyss
+@user-ff3cc4so9z
+@DeepSeaExplaind
+@sapienfeed
