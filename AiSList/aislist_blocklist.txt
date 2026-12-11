@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84824
+! Total Channels: 84830
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84840,3 +84840,9 @@
 @liveflagsbattle
 @PureFocusYT
 @Groomforwealth
+@davidnghiem1092
+@UnseenJourneys-333
+@VelvetNoirStudio32
+@thevelvetlandlord
+@VelvetBaroque
+@VelvetCrownStories-r2d
