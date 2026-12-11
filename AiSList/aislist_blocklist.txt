@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84969
+! Total Channels: 84959
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -2859,7 +2859,6 @@
 @SEALShepherds-l5t
 @LoyaltyOfAngels
 @Soulstory252
-@TrueSingleDadStories
 @billionaireceostory
 @truelifetales001
 @HFYAhxaris
@@ -3224,7 +3223,6 @@
 @TheObsessionScript
 @RevengeZnUS
 @MisteriosenlaNoche666
-@GrrTalesStories-w7j
 @RevengeStoryOfLife
 @BlackFreedom2
 @TheRiversideTavern
@@ -15655,7 +15653,6 @@
 @cienreflektorow
 @faultlineledger3
 @MAVIRAofficial
-@Budgie_Psychology
 @brionjosef2011
 @dr.p.upload
 @Raniiiitv-s8x
@@ -20932,7 +20929,6 @@
 @NATIONSTHEORYYT
 @QuantumAxisYT
 @TartarottiCuriositiesCh
-@FuturePulse-r8q
 @VladimirVlasovAI
 @MontlouisMane
 @theArcTeller
@@ -30205,7 +30201,6 @@
 @Interestingfolktalesbynaya
 @WesternHeartTales-y5r
 @BratvasVowTales
-@BLUniverseTales
 @GoldenFolk-Tales
 @TalesByLoho
 @darkbookertales-s8g
@@ -32038,7 +32033,6 @@
 @WolfskaldVEVO
 @MaphelOfficial
 @RavenNight038
-@DJVegasMusic
 @krx5music
 @badgersoundsofficial
 @FrostValkyra
@@ -51919,7 +51913,6 @@
 @TwistRecapss
 @ZenithRecaps36
 @thediaryofemotions
-@TinyBabyLogicAl
 @USInfographics
 @Infographicus
 @TheDataRace-h1g
@@ -55154,7 +55147,6 @@
 @COSMIQS-o8v
 @cozyjazzcorner-h2g
 @DramaBulan
-@WorkOops_TV
 @AfnaanXuseen-v5k
 @BankerLamp
 @WarMachine.Anatomy
@@ -55180,7 +55172,6 @@
 @AllenGallagherYt
 @NextGenhype1
 @SheOnAMission
-@GalacticShadowHFY
 @yorukumo-r9
 @HfySmith
 @TheAmazingPicks
@@ -73731,7 +73722,6 @@
 @XTitanHFY
 @AlienFrontier-s
 @GalacticsTalesHFY
-@CrimsonFleetLegends
 @HFYaudiostories3
 @HFYNexus.a
 @HFYSci-fiAdvanture
