@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87126
+! Total Channels: 87136
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87142,3 +87142,13 @@
 @emdafadramanetwork
 @Emphotographyconcept
 @DustLegendsAudio
+@poppybeanasmr
+@MacabreStory
+@IrishGhostStories
+@Budhdhastory4M
+@LittleZawadi
+@AnimeFantasyChronicles
+@xWiseMosaic
+@EmberofMidgard
+@glow-drama
+@DieariusMusic
