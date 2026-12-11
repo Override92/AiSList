@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84808
+! Total Channels: 84818
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84824,3 +84824,13 @@
 @MurphyWasThere
 @easybedgardening
 @MRx.AD_2D
+@berryarma
+@RelicPlot
+@Room42official
+@RelicUnderOath
+@BackstoryScribbles
+@TheBookofMonsters
+@EarthwardHistory
+@CrumbTales2
+@MindBlownDaily-e5l
+@Quirkyty
