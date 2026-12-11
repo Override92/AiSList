@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 85250
+! Total Channels: 85260
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -85266,3 +85266,13 @@
 @US.AI-123
 @zihad_ai_official
 @AISONGODIA
+@EvolutionTimelapseMax
+@EpicCreation.1
+@VirtuReality-AI
+@SubjectZeroAI
+@GrooveElectroSwing
+@AfroFiction01
+@ItsToonMorphX
+@indiansuperheroAI
+@Aidropnation
+@StarKissDrama
