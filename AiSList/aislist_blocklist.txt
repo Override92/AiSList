@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83929
+! Total Channels: 83932
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83945,3 +83945,6 @@
 @IdiotsInCars1
 @TheOriginAtlas1
 @Oops_and_Karma
+@PophopCentral
+@NobleBloodNarrative
+@SwornInSteel
