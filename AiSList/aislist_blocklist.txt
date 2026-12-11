@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 85466
+! Total Channels: 85476
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -85482,3 +85482,13 @@
 @EchoesAgesMusic
 @HardstyleLifeMusic
 @NovaTuneStudio99
+@Hustleaudio0817
+@PRSAudioX
+@NASHABEATS24
+@SonusCaeliMusic
+@NeonPulseMusic1
+@eheyemusic
+@AIBEATLAB26
+@BestPranks-h8x
+@NeuralBeatsBlackwave
+@Neon_Drift_Studio
