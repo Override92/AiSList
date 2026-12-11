@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84975
+! Total Channels: 84965
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -1523,7 +1523,6 @@
 @britainsfrontline
 @WWII-Records
 @SmartInvestmentBreakdown
-@BoringHistorySecrets
 @CanadianWarSecrets-v1i
 @CanadianWarSecrets
 @midnighthistorys
@@ -5100,7 +5099,6 @@
 @DeedStories
 @stoicmorningroutine786
 @HOAFalloutStories
-@aliabdul5654
 @DailyDramaStoriesX
 @OtterStories-s9n
 @RedditReveals0222
@@ -9818,7 +9816,6 @@
 @RhythmDistrict-s8g
 @Toon_Beats-e6c
 @AurixTunes
-@RiseWaveStudio
 @RioTubeAze
 @ChymanN-mua
 @ObitoTV-j3n
@@ -14530,7 +14527,6 @@
 @DiscoveryFeed
 @stellarrealities32
 @WatchTruth1
-@DjTrivux
 @AI_Film_Forge
 @tinydream_kitchen03
 @Life_in_koreya
@@ -25407,7 +25403,6 @@
 @Ai-Movie-Universe
 @flofihouse
 @cozybites15
-@LofiBreeze-Music
 @Pick.choice
 @LifeExplains-1
 @AIBlockbusterTrailers
@@ -33708,7 +33703,6 @@
 @DerivarMusic
 @OneRockMetal
 @Kroluk.AudioAI
-@TheDarkOverture
 @DAVIDKUSTOM83
 @FemaleMetalAnthems
 @eternalwalkofficial
@@ -38934,7 +38928,6 @@
 @Davidbekham-r2q
 @TheNorthernArchive
 @TheFinalDeed
-@canadadesknews
 @DebtFrontierr
 @paperink7
 @TalesofWWII-h8r
@@ -39829,13 +39822,11 @@
 @LowieFiana
 @HalcyonYodelTechno
 @CuongPham-dr4dp
-@AbubakarHalifa-f2c7d
 @strangespace7832
 @InsideTheSurface
 @Runeborne
 @JasonStewards
 @EngineeredinAsia
-@IsabellaWren-g7u
 @psynovastar-v4m
 @DDOR
 @SimplyCurious-2004
@@ -57974,7 +57965,6 @@
 @SR-RECORDS7
 @musicstationai
 @Shamelessbeats25
-@firetrendsmusic
 @redsystemrecords
 @Santalaran2.0
 @hrudayarakathaofficial
