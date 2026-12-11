@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 85319
+! Total Channels: 85324
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -85335,3 +85335,8 @@
 @NobodyintheOpen
 @DJXANMUSIC
 @BerserkerForgeMusic
+@HarvestandHealmusic
+@musicuniverse.108
+@elvenfantasystudio
+@KidsMusicPlanetWorld
+@HQZ_music
