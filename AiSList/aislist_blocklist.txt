@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84129
+! Total Channels: 84139
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84145,3 +84145,13 @@
 @Consumedbyyt
 @TeleMix_5
 @RoamRevealed
+@martialrecapped
+@ShiftTheory-q4f
+@EverythingMinivans
+@JohnnyCarsonUntoldStoriesYT
+@CentsOfView
+@TheEvergreenTable
+@StrikeVectorIntel
+@EvidenceHangar
+@bidolewis
+@Toshikatotalks
