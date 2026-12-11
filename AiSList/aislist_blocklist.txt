@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 86394
+! Total Channels: 86404
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -86410,3 +86410,13 @@
 @MafiaAshenHeart
 @USEntNews
 @AwesomeShortDrama
+@NetShort-EngDrama
+@SilentValor09
+@TheChristianGrain-k4o
+@viralium-x
+@Fuelupx
+@CowboyRelics
+@No1DragonDrama
+@SweetVeilReel
+@TheTKbbaobabChronicles
+@ProtokolLidstvo
