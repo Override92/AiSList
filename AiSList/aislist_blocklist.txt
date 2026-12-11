@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83468
+! Total Channels: 83478
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83484,3 +83484,13 @@
 @TranquilNightsStories
 @LulledbyLegends
 @The_Recap_Scroll
+@chrischix
+@MelaninMeeteSeoulRomance
+@ZENKO-official-Yt
+@LunasRomanceAudiobooks
+@storiesofheroes1
+@EchoesOfDiscrimination
+@DeepRoyaleX
+@ShadowedHistory1
+@Z-MidnightQuestions
+@BenSlowEnglish
