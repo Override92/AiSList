@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84377
+! Total Channels: 84387
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84393,3 +84393,13 @@
 @AmericanWarMachine2026
 @TheBlackRiches
 @AtlasNapkin
+@OnyxHeartStories
+@AmericanUntamedYT
+@OtherwiseWhatIf
+@MotorGolduk
+@TexasTruckOwner
+@ToolDealsToday
+@Vengefulegacy
+@OrdinaryLivesPOV
+@AnaCruiseCrew
+@LostHangar1
