@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84709
+! Total Channels: 84719
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84725,3 +84725,13 @@
 @arcbend
 @Tuskline
 @EdenWashingtonState
+@PeteMotorsHistory
+@GenimalOnCam
+@SmallTownYesterday
+@EchoesBeyondtheWarp
+@AcrylicExplainer
+@HumanZero-00
+@IfinityAnimation
+@Rookquill
+@MrWhy8990
+@monstrousvessels
