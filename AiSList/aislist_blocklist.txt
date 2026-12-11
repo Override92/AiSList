@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84669
+! Total Channels: 84679
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84685,3 +84685,13 @@
 @PhoneMotion-n9z
 @BOATCLUE
 @BoatExplains
+@BeforeTheBossFight
+@HeritageBoats
+@SpoiledByTheBooks
+@GrantOnFlights
+@PolsiaEromton
+@SuddenPause
+@FrontierGrid-s9e
+@Flint-2026
+@OfficerVault
+@CookTheJapaneseWay
