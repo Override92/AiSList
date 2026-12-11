@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83533
+! Total Channels: 83543
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83549,3 +83549,13 @@
 @GuyaneseMemories
 @razleyd5
 @TrueLoveChronicles001
+@BeneathOurRoof-US
+@DustyChronicles
+@StoicWarriorWisdom
+@3700Rocco
+@HorrorTalesByNight
+@CrystalDrama-wz
+@OriginalGrooveVault
+@Overlooked-No-More
+@Midnight_Historian-1
+@johnnytales1
