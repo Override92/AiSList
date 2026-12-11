@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83825
+! Total Channels: 83835
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83841,3 +83841,13 @@
 @DailyDramaShorts-w8k
 @hudafatimaat
 @thejapanchronicles.0901
+@ASMRforDeepSleep-l7w
+@BakuVibeMusic
+@JapanTechFactory
+@factoryworkusa
+@GadgetFactoryYT
+@Error_Systematis
+@androidrehberi
+@GadgetsSimplified-w4z
+@TechLoomWorld
+@SteelFrontt
