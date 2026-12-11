@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 85183
+! Total Channels: 85188
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -85199,3 +85199,8 @@
 @DataBrasiloficial
 @ArchieBlackwood
 @winddriftlofi
+@LUNAVESPER-i9m
+@lofifoxphonk
+@cozylofi_vinyl
+@slowtokyolofi
+@AureonClassics-o3u
