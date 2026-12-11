@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 85437
+! Total Channels: 85447
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -85453,3 +85453,13 @@
 @iffeelingssang
 @CandlelitWindow
 @EchoMachineCovers
+@neobitsound
+@FNLGlobalMusic
+@EsentaTaMusic
+@luneonn
+@TheBardSwearsItsTrue
+@nyanpara_music_jp
+@StudioBachfischMusic
+@termsandfeelings
+@RunaDark
+@Siamusicvibes
