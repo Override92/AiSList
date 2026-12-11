@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 85966
+! Total Channels: 85976
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -85982,3 +85982,13 @@
 @IllumeX-f4r
 @TheBedtimeTale2026
 @EerieEye
+@RelaxingHistoryRoom-x1y
+@SacSiManhwa
+@LushAffairLibrary
+@DreamwaveDrift
+@SnorloreYT
+@ScifiStarbound-g9j
+@sarahemily4771
+@GROWTHSPHERE-j2r
+@GlitchDreamTV
+@HistoryRevealed35
