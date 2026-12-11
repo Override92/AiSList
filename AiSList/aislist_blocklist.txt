@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87216
+! Total Channels: 87226
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87232,3 +87232,13 @@
 @ShahzeibFK
 @spencers__world
 @WesternRomance-v5k
+@NaomisFeralStories
+@EchoesoftheGreatNile
+@LightfallInn
+@besthindistories4050
+@TribalCalmSounds
+@MichaelStroudhistory
+@Safak_Library2000
+@TinyWhisperRealms
+@Insect_world48
+@WILDLIFE_POV2
