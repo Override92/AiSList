@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84271
+! Total Channels: 84278
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84287,3 +84287,10 @@
 @jukuntalestv
 @povmaster-hard
 @shero30-b3u
+@GabrielDemaerel-tb3kn
+@whatifatlas.scenarios
+@JamesAshworth-v6h
+@LastBastion-c2v
+@johnjonah-w1v
+@JulioWade-o9f
+@WarExplained12
