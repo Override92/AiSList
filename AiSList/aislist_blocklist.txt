@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84367
+! Total Channels: 84377
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84383,3 +84383,13 @@
 @ProjectCadillac
 @DustinTheCarGuy
 @veritymotion
+@WildFarmStories
+@WW2LostChronicles1
+@helloidah
+@Nexfinora
+@BankrolledHistory
+@fullpowerUSA
+@ArthursTips
+@AmericanWarMachine2026
+@TheBlackRiches
+@AtlasNapkin
