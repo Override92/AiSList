@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84659
+! Total Channels: 84669
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84675,3 +84675,13 @@
 @MarshallBooneTV
 @lockedmap
 @Bleakfile
+@IdahoUncovered
+@PovLifeExplain
+@Gildlands
+@pushpakdocs
+@mianazeem2701
+@JasperReynoldsUS
+@TheyFearedAmerica
+@PhoneMotion-n9z
+@BOATCLUE
+@BoatExplains
