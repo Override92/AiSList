@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83623
+! Total Channels: 83633
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83639,3 +83639,13 @@
 @AlphaCrownveil
 @AlienCivilizations-r5t
 @Wisdomtalestvug
+@ancienthourshq
+@EndlessLoveStories_LB
+@ShadowHeartsStudio-o3f
+@Whisper_Tales_Stories
+@NguyenDung-br2hf
+@StoriesAndHistory101
+@NoSafeEndingsStories
+@obscurasphere123
+@ghananightlife
+@MrXKids
