@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83493
+! Total Channels: 83503
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83509,3 +83509,13 @@
 @Queerlynarak001
 @TheBLAtelier
 @mindfuel123-b1i
+@wow_quiz_channel
+@WildSymbiosis
+@zuluBGM
+@RawDust-v8i
+@OrcboundWhispers
+@AdasStoryPot
+@OrcChronicles1
+@MADACover
+@HorizonMythology
+@lostDivinities
