@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 86076
+! Total Channels: 86086
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -86092,3 +86092,13 @@
 @1Olayoutube
 @ThePeekabooPlanet1
 @MoMoDrama-b6b
+@thefoodystories
+@UrduToonTV
+@firendblood
+@TrueMafiaHonor
+@Mrhistory1-f
+@Funstories333
+@AmyDarkRomanceCollections
+@SeoulInkstoriesbytimmie
+@Explainarium_Eng
+@GoldenMagical
