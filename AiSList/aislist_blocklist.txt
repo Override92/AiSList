@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83873
+! Total Channels: 83883
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83889,3 +83889,13 @@
 @EightBillion61
 @neuroleadershipkompakt
 @MJsKopfsache
+@TheBoneHistorian
+@pipetopus
+@Ownonomicsde
+@Unfarmedtv
+@BlurtlyExplained
+@BusinessAtlasTV
+@pleitegeiertv
+@AufdenaPunkt
+@gutbelegt
+@RetroEngineeredTV
