@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84090
+! Total Channels: 84100
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84106,3 +84106,13 @@
 @TheForgottenAmericanHome
 @Voltara-q6q
 @PacificWarStoriess
+@linesonthemapus
+@AncientChroniclesUncovered
+@BattleCalendar
+@TheSmartSteward
+@MotorKnowledge-h3w
+@thekitchensecretsyt
+@TheTruckSystem
+@BattlefieldDebrief2
+@Dr.HenryCollinsSenior
+@thevintagefarmer-q4o
