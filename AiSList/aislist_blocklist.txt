@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 85686
+! Total Channels: 85696
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -85702,3 +85702,13 @@
 @pozdavi
 @ZAYNICRYPTO
 @irelandceltic
+@KashiFlixOriginals
+@LoreAndMelodies
+@WiseDramaTalk
+@DramaFinn
+@Thelunarvault1
+@LegendsoftheWildWest8386
+@RogueStickExplainer
+@YorubaFolktales88
+@EnchantedSpell
+@BetrayalChronicles1
