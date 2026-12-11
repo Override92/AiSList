@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84768
+! Total Channels: 84778
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84784,3 +84784,13 @@
 @BugBestiary
 @OpenForgottenFiles
 @MachinesofSeaSky
+@SailingReport
+@monumentandmachine
+@KvelyStories
+@StormquakeExplained
+@RedditAmericanTales
+@Halfthemanstory
+@MenAfterFifty
+@TheSailingBrief
+@SpaceWorldDaily
+@RawExplains1
