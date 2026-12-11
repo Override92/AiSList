@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84936
+! Total Channels: 84938
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84952,3 +84952,5 @@
 @Ramd_cod
 @TalkAnna
 @ZenSimplify07
+@Rizzo_Juli
+@CromaSpace-h5k
