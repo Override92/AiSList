@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 85098
+! Total Channels: 85108
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -85114,3 +85114,13 @@
 @azelofi
 @ERZENGELoficial
 @RainyLofiDesk
+@SRLoFiVEVO
+@StarFox-LoFi
+@TomoshibiLofiRain
+@RainyNeonLofi
+@NeonRainLofi-l6r
+@Penguin_Lofi55
+@lofiwithnath
+@MoonlitFocusLofi
+@Hanalofimusic
+@staylofi26
