@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 86930
+! Total Channels: 86940
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -86946,3 +86946,13 @@
 @HomeMadeStories28
 @TheSecretsToMastery
 @MrHopeFilms
+@KIDSAI.LEARNING
+@Grovelve
+@HFYBattleArchives
+@FrontierLegends2366
+@herquiettale
+@Hfycodex7
+@WTFKorea-1
+@Sangomanene
+@RealmsoOfAmbiencee
+@VitaSignal60
