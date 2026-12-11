@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 86818
+! Total Channels: 86820
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -86834,3 +86834,5 @@
 @Hfy_universe1.2M
 @HistoryinAshes-g1u
 @mrpeterfamily
+@hvezdnyvzdor
+@voixinspireefr
