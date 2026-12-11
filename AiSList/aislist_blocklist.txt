@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84639
+! Total Channels: 84649
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84655,3 +84655,13 @@
 @LandonPrescott-x7j
 @DaleMorgan-o6y
 @TitanProtocolFilms
+@WildAndMiserable
+@BrandyBirdYT
+@BigSkyWild
+@phu-w3l7t
+@Sleepless_Documentaries
+@SmallWorldsUS
+@HistoryGotWeirdFacts
+@CentralStickonomicse
+@StickTheoryOfficial-s2u
+@EpicenterGlobalNews
