@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 85686
+! Total Channels: 85676
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -5496,7 +5496,6 @@
 @ClimaRescue
 @Arctic-Pulse-07
 @endure-earth
-@NordicGrounds
 @animolita
 @Unspoken.animalstories
 @FrostVigil
@@ -17798,7 +17797,6 @@
 @Moonlit_Groove26
 @EchoAnthemOficial
 @MixstationRadio
-@AmplifiedAfterDark
 @Aleco_official
 @AIMemoryCover
 @HoSong07
@@ -18780,7 +18778,6 @@
 @Dude.LongLife
 @DeadFutureRadio
 @AI漫剧WongXin
-@EmberCollapse
 @Yapay_Zeka_Şarkılarım
 @DjFrostfur
 @SpinSketch
@@ -19489,7 +19486,6 @@
 @PathoHubb
 @InnerLensMind
 @SimpleConceptsExplained
-@TheIronRose2
 @PartThatChangedAmericanHistory
 @SILENTREVENGESTORIES68
 @silentstoriestv4
@@ -24732,7 +24728,6 @@
 @Jet.Animation-p5n
 @Chroma-Chapter
 @heyrealityglitch
-@ECHOESOFMKN
 @ThreadTales_USA
 @theairgap
 @drktalesstudio
@@ -33734,7 +33729,6 @@
 @LumeStudio-yt
 @randomvideos1392
 @NeuroBeat34
-@KDHFantasyStories
 @SeoulHitMusic
 @GrumpyRev
 @AiStorians
@@ -41560,7 +41554,6 @@
 @PandaMakingMoney
 @Reavron
 @join_ailab
-@diaryofbenjamin
 @TechyNoob1818
 @KhrisMusicTV
 @AISeeKing
@@ -46004,7 +45997,6 @@
 @GMB-Records
 @sparksoflightmusic333
 @Mystic%C3%89ireMelodies-b3w
-@MoonofRevenge
 @RubyNoirMusic
 @HolyScriptureAI
 @TianNexTech
@@ -46066,7 +46058,6 @@
 @African-n2q
 @TheAfricanTaleHouse-d8q
 @Africaunlocked
-@AfroKoreanstorylounge
 @AfricanEchoes-O9
 @Africansuperstorytv
 @AfroPeaceSounds
@@ -46359,7 +46350,6 @@
 @ai一页书
 @thelegalnorth
 @canaldiariodomundo
-@veloraofficial-velora
 @veronicatech2
 @shadowzonemusik
 @fire涅槃劇場
