@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84818
+! Total Channels: 84824
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84834,3 +84834,9 @@
 @CrumbTales2
 @MindBlownDaily-e5l
 @Quirkyty
+@EchoesOfTomorrowHistory
+@sophia_607
+@FlagsBattleOfficial
+@liveflagsbattle
+@PureFocusYT
+@Groomforwealth
