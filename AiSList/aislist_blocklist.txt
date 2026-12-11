@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 86304
+! Total Channels: 86314
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -86320,3 +86320,13 @@
 @xzero317
 @FascinatinzStories
 @JoshuaScribe
+@thewolfqueendiaries
+@TheSocialMan0108
+@Tellastory-official
+@RomanceHavenAudiobooks-w3k
+@StoryNova255
+@CatStories-w5i
+@William_Edw
+@LetsRockIt-s1n
+@Lucas1968-cali
+@SoulGamer008
