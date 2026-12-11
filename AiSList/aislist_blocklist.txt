@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 86224
+! Total Channels: 86234
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -86240,3 +86240,13 @@
 @은화정-g1c
 @aalamvlogsofficial
 @theyoumanual1
+@RomancePodcast97
+@JimjamToons-j1c
+@Literarykatha
+@rakrakanph
+@geraldfamily1307
+@BABBEEL
+@Snickletonkids
+@thewayofphilosophyedu
+@door_to_world
+@FrenchTubeLearning
