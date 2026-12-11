@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84626
+! Total Channels: 84632
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84642,3 +84642,9 @@
 @SarojKumar-v6l3g
 @EconomicalTechGuide
 @LogicLoft-d2x
+@gadgetdroid1854
+@trendyprojectors4743
+@diamondthapa4301
+@ApexGadgetsOfficial
+@TechFeed-d1z
+@DigitalHub04
