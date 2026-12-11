@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84466
+! Total Channels: 84476
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84482,3 +84482,13 @@
 @TheCarFocused
 @CanadaBuilt
 @EverythingLX
+@LucaSydney-style
+@terrencecrane1619
+@AnvilWeather-HD
+@RecentlyProphecy
+@Gordtips
+@QuietPowerStories3
+@OfficeJustice-TV6
+@AutoInspector
+@Curious_North
+@WarDexHistory
