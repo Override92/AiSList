@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84830
+! Total Channels: 84840
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84846,3 +84846,13 @@
 @thevelvetlandlord
 @VelvetBaroque
 @VelvetCrownStories-r2d
+@VelvettBluess
+@VelvetZenith-c2w
+@VelvetAmbientOfficial
+@Velvet.miniDrama
+@VelvetRevenge-j4r
+@TheVelvetRose-c3t
+@VelvetMafiaRevenge-ktt
+@VelvetStories-x1p
+@VelvetMercy-n2z
+@DarkVelvetMafia-e5f
