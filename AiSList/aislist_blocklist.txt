@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87345
+! Total Channels: 87355
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87361,3 +87361,13 @@
 @IrishSongsRemembered
 @OliaDrama
 @TheLoreAndLegend
+@ArsTenebris007
+@TrailerRoyal
+@SEALVALORSNIPER
+@TheRomanticPulse
+@jazbatidastaan
+@FirstTimerFM
+@7_TREN
+@thestorylamp11
+@hardcoremonty
+@GoobsieCovers
