@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87176
+! Total Channels: 87186
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87192,3 +87192,13 @@
 @storyhut25-y8s
 @Koriora
 @StoryVaultUnlock
+@MarmaladeBoy-ENFJ
+@HealingMomentsDrama
+@DramaEcho-j
+@Tails-m
+@Ebonylifelessons
+@AritsuneBulathgamage
+@DramaHaven-o3b
+@Echoes.of.Ubuntu
+@Explainerhub2000
+@nabastalaexplainer
