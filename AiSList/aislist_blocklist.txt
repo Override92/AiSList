@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83936
+! Total Channels: 83946
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83952,3 +83952,13 @@
 @TakeAStand-t7n
 @VintageVision-d1o
 @Vintagevault-g2l
+@ProfessorOfEverything-i8c
+@TheHousingSolution
+@WhatTheyBuriedontheLine
+@ForgottenAmericanHistory-k3u
+@IronTide-c8j
+@DUNGG-o4y
+@NewParadox-m1i
+@TheAmericaWeKnew-f9d
+@True-Survival-Stories-y4q
+@UnveiledHistory-wbw
