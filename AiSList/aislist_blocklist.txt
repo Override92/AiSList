@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84971
+! Total Channels: 84973
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84987,3 +84987,5 @@
 @melolotl
 @sikarimaakali
 @iftopiastories
+@officialgrandtalesauto1
+@duykechuyen-m9n
