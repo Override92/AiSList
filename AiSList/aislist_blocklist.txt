@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84963
+! Total Channels: 84964
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84979,3 +84979,4 @@
 @影院研習社
 @sepiastick
 @星洇漫劇社-c8k
+@akiburnight
