@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 85886
+! Total Channels: 85896
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -85902,3 +85902,13 @@
 @MOONBOUNDCROWN
 @LaneSwitchRadio
 @KAIROSINSTRUMENTALWORSHIP
+@the_lostchronicles
+@TheLastMortalVeil
+@ThePlayersSci-Fi
+@taigakagami-o2b
+@MindMeltRapGOD0905
+@Lowerleagues
+@TeddeeStories
+@StoriesWithSubtitles
+@HFYErythron
+@justanother.lovestory
