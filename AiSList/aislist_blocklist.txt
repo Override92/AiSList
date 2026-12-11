@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84749
+! Total Channels: 84758
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84765,3 +84765,12 @@
 @LastSignalTV1
 @GuyLimit
 @Capeworks-HD
+@sakuraaimusicjp
+@arohaloveme
+@oopsforlunch
+@kartivoy
+@chefbam26
+@shivjyotifilms
+@dogaveotesi
+@candydeestales
+@realelrod
