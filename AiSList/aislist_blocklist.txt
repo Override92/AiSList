@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84506
+! Total Channels: 84516
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84522,3 +84522,13 @@
 @Arthur.Hargreaves
 @TelecomCableGiants
 @LegacyGarageofc
+@BodycamFiles8999
+@EVSuperpower
+@OddAtlasReal
+@FrontierEmberArchives
+@Harold-Vance
+@FrenchLiving-Val%C3%A9rie
+@ThunderDramaTheater
+@TrueStoicStories
+@WarFrontDebrielf
+@WowStory-YT
