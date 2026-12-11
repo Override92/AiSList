@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87535
+! Total Channels: 87544
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87551,3 +87551,12 @@
 @RealDanielComics
 @MitosSandekala
 @HomeBuildDaily7
+@sentirpadam
+@Rivetmark-3673
+@MenyelamiFakta
+@DisputedMeridian
+@cozypatiohome
+@geotcha
+@BarrenEarth
+@digestible_facts_daily
+@EnsiklopediaHoror
