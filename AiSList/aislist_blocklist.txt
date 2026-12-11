@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84486
+! Total Channels: 84496
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84502,3 +84502,13 @@
 @acereaction-b9p
 @Vornylo
 @OynxGates
+@HappyWanAI
+@MrMonkeyFTN
+@GTA6RadioStationsFM
+@PlasmaHFY
+@QuasarHFY
+@NeutronHFY-z3w
+@CosmicSentinels
+@TERRAVYREHFY
+@GalaticHFYShortStories
+@AmericaInnovex
