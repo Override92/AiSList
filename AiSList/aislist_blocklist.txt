@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87405
+! Total Channels: 87415
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87421,3 +87421,13 @@
 @HistoryAddict_us
 @wearelaughlab
 @DramaDream-q4e
+@EternalEgyptAmbient
+@Strange_Sketches
+@BanaBeats
+@GuidedDanceMeditation
+@NectarRhythms
+@TheOjasvini
+@FiresideVictorianStories-v8h
+@khawlaart
+@XAtlasAshesX
+@FlutterClubw
