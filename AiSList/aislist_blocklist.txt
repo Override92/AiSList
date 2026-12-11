@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87020
+! Total Channels: 87030
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87036,3 +87036,13 @@
 @Valorridgestories_01
 @AnnalsOfWar
 @kickersmusic7188
+@StarlumeDreams
+@HopeinGod.03
+@THEG_VIEW
+@WhiteMoonDramas
+@yawninghistorian
+@ShortLoreMaster
+@WhispersofFaith-AR
+@sunmovie-d2m
+@ezyfolktales
+@StrataAndStone
