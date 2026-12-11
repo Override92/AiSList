@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 85526
+! Total Channels: 85536
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -85542,3 +85542,13 @@
 @AKMR_Stories
 @zulusoulsounds
 @IlCodexdelParadosso
+@NEXXUS_HFY
+@Frootly-Sinhala
+@CozyGamerrrr
+@YuriTalesGL
+@Dalioas
+@TheMercyRiders
+@THEKARMADIARIESBYUNCLESAMMY
+@Quick_study-7
+@MagicalStudio88
+@mrsnacksofficial
