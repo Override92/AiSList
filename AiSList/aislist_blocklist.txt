@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 85546
+! Total Channels: 85556
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -85562,3 +85562,13 @@
 @MythicWrathshorts
 @The_Provenance_Files
 @Westeros_Hub
+@HEARTFELTMAFIABOSS
+@TheWildWestChronicles-f2t
+@zamanivault0
+@MafiaRomanceLibrary-k1r
+@BetweenKissesandTears-n4w
+@HistoriansLibrary-t5y
+@SpeedFanMoments
+@TheUniverseIndex
+@TheMidnightArchivist-i2p
+@SecretHearts-r9x
