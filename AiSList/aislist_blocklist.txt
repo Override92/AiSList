@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84526
+! Total Channels: 84536
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84542,3 +84542,13 @@
 @nutzwerk12
 @bestreviewexpress23
 @MosaicoCrite
+@ProductChecklist
+@AutoGearVerdict
+@testimo121
+@GearFivePro
+@produktinspektor12
+@ExclusiveTech96
+@ProductLedger
+@YanaClover
+@KJClinor
+@BigSaleTechs
