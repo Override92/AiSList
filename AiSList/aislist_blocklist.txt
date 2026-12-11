@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 86294
+! Total Channels: 86304
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -86310,3 +86310,13 @@
 @CrownedDesire
 @synetradavis3523
 @MementosHistorians
+@curioussession
+@MythologyASMR
+@shaevmusic
+@HumanityActual
+@RidhimaToons
+@Kidschocotv
+@Underwoodjournal
+@xzero317
+@FascinatinzStories
+@JoshuaScribe
