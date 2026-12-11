@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 86354
+! Total Channels: 86364
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -86370,3 +86370,13 @@
 @%E8%8A%B3%E8%8F%AF%E5%8A%87%E5%A0%B4ShortTV
 @AcademyofHistoryandCulture
 @HotdramaEnglish
+@CrudelyExplainedYT
+@PhilosophyWeekly-ThinkDeeperEv
+@MabvukuCommunityTV
+@StorytellingandNarratives
+@SootheStudioMusic
+@QuincyUncomplicates
+@Abigailtellstales
+@InfiniteLegends-k
+@Ancient_History50
+@funversevideo
