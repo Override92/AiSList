@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87525
+! Total Channels: 87535
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87541,3 +87541,13 @@
 @Alex-AI-Home
 @CrazyCozyCorners
 @16SecDiy
+@SilentSpark2026
+@PlotToParadise-c4y
+@CairoMachado_IA
+@Darkstickhistory-g1b
+@HackeaTuMente_es
+@Davuiside
+@CozyBuildASMR
+@RealDanielComics
+@MitosSandekala
+@HomeBuildDaily7
