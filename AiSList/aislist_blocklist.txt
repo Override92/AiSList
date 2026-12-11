@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 84689
+! Total Channels: 84699
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84705,3 +84705,13 @@
 @WORLDUNCOVERED132
 @WhatIfHuman01
 @LASTSTANDARD-l2i
+@PaleoScience-d8w
+@WhatThenTV
+@AfricaBeforeMaps
+@TruthTalesTV305
+@YourImaginaryLifeYT
+@POVMoneyDrama-1
+@NicoTech1
+@Wade_On_Boats
+@PaulDeepWater
+@OldHouseMysteriess
