@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 85381
+! Total Channels: 85391
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -85397,3 +85397,13 @@
 @unbolted3d
 @Skaldoryn
 @think47-j2e
+@CortexCode-j3n
+@draftedrealmsmusic
+@ClearMindSoulMusic
+@SomewhereWorse
+@BarnwireRevival
+@HeartNexa-e3l
+@ChillMusic664
+@kingdrawcore
+@HEXBLOOD1
+@DjRidoncom
