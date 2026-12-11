@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83883
+! Total Channels: 83893
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -83899,3 +83899,13 @@
 @AufdenaPunkt
 @gutbelegt
 @RetroEngineeredTV
+@CantStopWatching_TV
+@CrankcaseChroniclesYT
+@WatchOddlyTold
+@EhrlichesZeichenDE
+@VerborgeneBaukunst
+@Topsmartengineer
+@Industrial_world_Hub
+@ProcessPowerhouse
+@FreshFlowers2
+@whatexactlyis2
