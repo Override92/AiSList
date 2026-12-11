@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 85062
+! Total Channels: 85072
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -85078,3 +85078,13 @@
 @ElLegadodeBillyGraham-b6u
 @HolidayAddiction
 @HolidazeVideos
+@theunholidays
+@HolidayJourneys
+@GhibliHolidayASMR
+@MerryGlow-MG
+@WarmEmberJazz68
+@CozyMelody01
+@Jingletap26
+@Cudelleco
+@SoftHarmonize
+@LoFi-Memories-in-the-Sky
