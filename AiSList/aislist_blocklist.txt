@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 85457
+! Total Channels: 85466
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -85473,3 +85473,12 @@
 @AI_And_I_music
 @ArtificialRaveMusic
 @mb3ch
+@KAVRYX-r7b
+@EDcreatez
+@DJBassguardOfficial
+@SoldierofAslanMixedMusic
+@BlitheMoon82
+@AnBo-Records
+@EchoesAgesMusic
+@HardstyleLifeMusic
+@NovaTuneStudio99
