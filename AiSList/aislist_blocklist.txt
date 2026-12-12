@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87566
+! Total Channels: 87568
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87582,3 +87582,5 @@
 @tomtatphim-u6z
 @劳人阿七
 @SignHereThenWhat
+@ngozidrama
+@幻燈標本店
