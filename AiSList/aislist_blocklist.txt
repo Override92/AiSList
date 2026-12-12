@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87634
+! Total Channels: 87636
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87650,3 +87650,5 @@
 @heyGeospotter
 @MolecularMunchies
 @COSMED0
+@RestInRain-k8x
+@WhiskeyWindBlues
