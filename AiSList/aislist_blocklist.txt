@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87683
+! Total Channels: 87691
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87699,3 +87699,11 @@
 @ScarletMaxMusic
 @DJ-RobotAI
 @AstroHit-t1z
+@rhythmsofaditiai
+@IronValkyrieRock
+@Ini_musikk
+@ZhakyntosCountry
+@IDEAMusicWorks
+@VeletVoices
+@EloriaElven
+@VocaVerse-avm
