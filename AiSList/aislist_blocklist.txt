@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87608
+! Total Channels: 87618
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87624,3 +87624,13 @@
 @米貓-x6c
 @backroadsnation
 @史前世界-p7i
+@DanCooperPrepping
+@TopTechPicksYT
+@BoringSurvival_05
+@ToolzGuru
+@Consumer-Picks
+@KitAndKindling
+@BestProduct-Bazar45
+@securegadgetstube6744
+@TrailTechReviews
+@SnowHeadsYT
