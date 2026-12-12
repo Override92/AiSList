@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88583
+! Total Channels: 88593
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88599,3 +88599,13 @@
 @OldSoulLoveSongs
 @jaclynhickey
 @GadgetNewsReviewchannel
+@hardclippered
+@RoofOverCanada
+@loveaiusa
+@watams
+@KayvonJafarzadeh
+@Chibi_Nation
+@titanprojects-g3c
+@DailyAzeroth
+@layer_ai
+@truthbloomAi
