@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88252
+! Total Channels: 88262
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88268,3 +88268,13 @@
 @AgeofLegends-ggg
 @RogueWaveFleet
 @NaniM.Audiobooks
+@WatchItMade
+@studioshinri
+@EnterParyl
+@ProJeevanYT
+@AITechNewsDaily
+@phoebe-cb-zen
+@imgblue-bm
+@LUXORATECHOFFICIAL
+@MyCEORomanceStory
+@The_Global_Hindu
