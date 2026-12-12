@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88331
+! Total Channels: 88341
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88347,3 +88347,13 @@
 @sanas_kworld
 @JunyCountrySounds
 @Litlecatmeme
+@SeoulFanKpop
+@NikfrosterAi
+@SdNquvVerse
+@02A9Lab
+@SIGRYNA
+@misspromptastic
+@PutAIToWorkOfficial
+@pascal.explains
+@KohleofenKaffeem%C3%BChle
+@EverfeltCinema
