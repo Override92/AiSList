@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87558
+! Total Channels: 87565
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -6504,7 +6504,7 @@
 @wiejskieopowiesci-l1p
 @demonhunterseries
 @A-ZMovieFacts
-@TalksByKate
+@thecaptainwork
 @2zaq0
 @Echonyra
 @Waqarera
@@ -77382,7 +77382,7 @@
 @StoriesDon-v3y
 @RippleOfKindness2-t6p
 @PowerRevealStories-j5b
-@PathofHealing-j9r
+@shafiqsangivlog
 @BillionaireStories-w4z
 @SilverDiaries-n8n
 @TrueStoryCentral-j8j
@@ -87574,3 +87574,10 @@
 @SignHereThenWhat
 @ngozidrama
 @幻燈標本店
+@kirastories-t9s
+@rush-to-royal-ai
+@karrababy-r8x
+@oldcartales
+@greyzone-jun
+@cortexafilms
+@islamicaishirts
