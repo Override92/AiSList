@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88535
+! Total Channels: 88544
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88551,3 +88551,12 @@
 @NireyaMirth
 @LyleHaskins
 @THEANCIENTPROCESS
+@BeatLycan
+@SomCelestial_yt
+@OQueATerraGuardou
+@parkhitchi
+@MiniBuildLab01
+@Faunix4
+@EarlBrandtGarage
+@LifeThroughAl
+@TheMidwater
