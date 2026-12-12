@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88175
+! Total Channels: 88185
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88191,3 +88191,13 @@
 @SilverCrownTV
 @codewithsignals
 @TheLastFreeGeneration
+@KwentoDramaPH
+@Society-g3u
+@The_Edge_Case
+@theplainlifepov
+@TheCinegraphicsShow
+@nextframeaihq
+@RetroDojoFM
+@fusedoff
+@Povnarrates
+@onemoredawnwithyou
