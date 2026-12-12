@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88498
+! Total Channels: 88508
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88514,3 +88514,13 @@
 @AlbertNTipster
 @Amazingharvest86
 @AImontage11
+@ArtificialGamingTV
+@learnaiwithkip
+@adrienaidesigner
+@ShonenTimelines
+@undermappedearth
+@Loopedmystories
+@RontsYT
+@HeartlineStories-o9m
+@HumanityByAI67
+@PlotVelle
