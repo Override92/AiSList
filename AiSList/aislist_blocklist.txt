@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87568
+! Total Channels: 87558
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -20317,7 +20317,6 @@
 @Ai_Spiro_YOUnivers
 @AIToonVerse.0
 @mivorafood
-@miniduniyaai-zk2
 @Buddyyai
 @TheTinyFeast
 @Brain55
@@ -24026,7 +24025,6 @@
 @DasWissenumdieZeit
 @DeReticular
 @AncientIndiaLab
-@Hunter-Beat
 @SAJAPHASEBOYZ
 @ManavSinghAI
 @TheAIMotionDirector
@@ -24158,7 +24156,6 @@
 @AImaker-c3g
 @MartinsAIStudios
 @om-niai
-@AIMiniKitchen091
 @THRONEVERSEAI
 @aimarvel.0
 @AIShortStory05
@@ -26406,7 +26403,6 @@
 @HistoireDeFruitIA0
 @FinnWanderfell
 @SYCHORUS
-@AJaxProductionz
 @FaithCounty
 @MasonDrakeStudio
 @monoparadiso
@@ -28854,7 +28850,6 @@
 @LoveHerProduction
 @UniVersalThoughtStories
 @Hinarys
-@rasoikiyaadein26
 @HiddenCrownTales-USA
 @The-QuietVirtue
 @TheUnseenHero-g2j
@@ -28966,7 +28961,6 @@
 @VeritasBibles
 @ParallaxHorizons
 @InnerVoiceTunes
-@home6Pk66
 @AiCreatorImageVideo
 @BeforeHistory2
 @Thestoryofthefilms
@@ -63973,7 +63967,6 @@
 @VioAnimation93
 @Luffydailyshorts-otc
 @DesiAIBrain10a
-@ZyaraTime-Travels
 @monnu_xx
 @CrazyToonIndia1
 @Tavluxe_stories
@@ -64564,7 +64557,6 @@
 @CompanyUntoldTV
 @শরীকষণেরআলে-2
 @EarthEmpire-n2x
-@InfinityRenovations-r7j
 @maxexplainerr
 @aiamuz
 @OriginExplained-x8i
@@ -64897,7 +64889,6 @@
 @CozyGhiblikitchen01
 @AIfreaking
 @VanshAiGyan
-@DadaJiCreations
 @ai.creation_0.2-5x
 @AIComfortKitchen
 @ManjuAIKitchen
@@ -64935,7 +64926,6 @@
 @TimeWarp_POV
 @DreamyGhibli-p7l
 @AIMagicLab47
-@DriveUnveil
 @aistudieo86
 @EchoRageLK
 @EntertairmentDary
