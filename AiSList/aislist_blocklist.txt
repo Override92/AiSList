@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87960
+! Total Channels: 87970
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87976,3 +87976,13 @@
 @HankRutledge1
 @astroeunwookmix
 @AisarRealToon-o6j
+@BordersofSpeech
+@HistoryThroughYou
+@AC%C3%ADmkeM%C3%B6g%C3%B6tt
+@BogwhistleFolk
+@Dilor-x4k
+@HeMetHim
+@The_Curious_Mind_Corner
+@Reelmischiefstudios
+@ExtremeGrandpa0
+@USA101US
