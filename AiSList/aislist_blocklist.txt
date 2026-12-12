@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87560
+! Total Channels: 87568
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87576,3 +87576,11 @@
 @yinyinwend
 @SicksClips
 @TheWeirdWorkbench
+@SuperClips7777
+@SixPoint-j9y
+@SynthCinema-e4q
+@WhyItBroke-q4v
+@betelgeuse-j3p
+@StateExhibit-e9m
+@doodlewhyexplains
+@CanadaEngineered-b4
