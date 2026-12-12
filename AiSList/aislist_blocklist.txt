@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88419
+! Total Channels: 88429
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88435,3 +88435,13 @@
 @IronPenMedia
 @UnseenWorldsAI
 @PistonLapchannel
+@MelodyMaeve
+@AI_Playground_Studio
+@ruangteduh-2
+@RawBurgerBanter
+@Decoded_Others
+@MechNexus2050
+@NoVrayMusic
+@IronLionSoundsTopic
+@BioMinuteLifeUnlocked
+@ImpossibleFlyingMachines
