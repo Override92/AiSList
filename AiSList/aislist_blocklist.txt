@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87578
+! Total Channels: 87587
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87594,3 +87594,12 @@
 @QuietHeartlandTales
 @Nolan.Finance
 @OberonSciFi
+@VictorHacks-here
+@GalaxyHFYTales
+@StrangeKinFilms
+@wwhatifsurvival
+@EmpireOrigins2D-44u
+@theorestory
+@JoesEducationSeries
+@AbyssesOcean
+@VelthoraProtocolHFY
