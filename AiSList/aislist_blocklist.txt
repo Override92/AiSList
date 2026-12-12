@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88028
+! Total Channels: 88038
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88044,3 +88044,13 @@
 @TheDoviFamily
 @ThroneFlixxy
 @ZyvaraOfficial-mp3
+@SDTECH-1
+@dlordofai
+@aitechaficionado
+@EdmundDiscovery-d6d
+@EchoesofValor68
+@DanganronpaAI
+@MikeElliott
+@AshimTales
+@oldtalentai-p4s
+@WaterSheeep
