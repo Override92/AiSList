@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87700
+! Total Channels: 87707
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87716,3 +87716,10 @@
 @valmoriamusic
 @Ebellamusic
 @envonomusic
+@YosiMelodies
+@VyrnveilMetal
+@dambiencemusic-u4w
+@JulieAuroraMusic
+@Badhabitblues
+@PsyTranceAIChannel
+@ISHQORA-y2s
