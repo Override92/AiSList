@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88390
+! Total Channels: 88400
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88406,3 +88406,13 @@
 @lostloophistory
 @magicai01-v3x
 @FarmStoriess
+@ColdMeridianus
+@TeatroRomanticoinFiore
+@nielsveilig
+@JapaneseCarEngineer
+@IDCaiboxing
+@SlopTVedits
+@LancerAISlopCentral
+@Science_Studio_Official
+@ThreeStrays
+@UntoldValor01
