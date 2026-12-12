@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88603
+! Total Channels: 88613
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88619,3 +88619,13 @@
 @MilenDoychinov
 @artificial_programming
 @LeDucetlaServante
+@HowWeKnowTV
+@ea25studio
+@LeTablieretlaCouronne
+@izayamanhwa
+@official_fun_fact-2.O
+@battlecypher
+@Inf_and_Theo
+@Vowzerai
+@story-t2k6k
+@Whispersofthevillagechannel
