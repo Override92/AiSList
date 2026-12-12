@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87738
+! Total Channels: 87743
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87754,3 +87754,8 @@
 @SparkVibe10
 @GrowinSeconds-y5n
 @OutlierIdeas
+@aimagicart_yt
+@NaturegrowAi
+@SamayKaJadu
+@aidevchallenge
+@airevolutionx_plpl
