@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88087
+! Total Channels: 88097
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88103,3 +88103,13 @@
 @STUDIONAN-KR
 @Darkfang5.2M
 @AIIdeaFoundry
+@TheDigitalInventor
+@scarlettarsenal
+@Relatos-de-Zorvath
+@AspireBrief
+@miromotions
+@AlotteAI
+@ARKIKOLINASTUDIOS
+@HoneyVow
+@RE.COVER.STUDIO
+@howitbreaks3d
