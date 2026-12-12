@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87558
+! Total Channels: 87548
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -2825,7 +2825,6 @@
 @HFYDeathworldsTales
 @HFYEpitome
 @SargesStories
-@GalacticDominators-k91
 @HFYVector-h3v
 @NextEraTech01
 @HFYParagonExtra-t7z
@@ -3305,7 +3304,6 @@
 @BeyondWealthStories
 @IronHeartsChronicle
 @amigoshouse1026
-@TortureofEchoesTV
 @StoriesofLoveSecrets
 @TheTaleTrove102
 @Quiet_Betrayals
@@ -15698,7 +15696,6 @@
 @ExposedBrandsUK
 @Techkrisna
 @phonewalay99
-@HorseHeartHealing
 @Сонныйархив
 @Flipvisual
 @BrainrotBasilico-z8o
@@ -15735,7 +15732,6 @@
 @prehistoricperiod-s1e
 @bapreviewphimmm
 @MysteriesOfMythology
-@VuaChuyenReview
 @odinwander
 @AcapellaJukebox
 @RootstersWorld
@@ -30020,7 +30016,6 @@
 @jocmotionpictures
 @KaviraFolktales
 @TalesofWisdombyElEmperor
-@Darkmafiatales-o9r
 @alphakingtales-q5w
 @UnCynTales
 @TalesofAfrica254
@@ -32407,7 +32402,6 @@
 @MogoYoutube
 @PeachShineDrama
 @StoryLab.
-@Sami1Sami1-m5u
 @koalamoonfm
 @TheFoodBreakdownTV
 @PathofKnowledge2025
@@ -52345,7 +52339,6 @@
 @SleepyTimeOrigins
 @LearnWithHassanAI
 @iixc0lexii
-@AIVIDEOCREATOR574
 @%D1%82%D0%B8%D1%85%D0%B0%D1%8F%D0%B1%D0%B5%D0%B7%D0%B4%D0%BD%D0%B0%D0%B0
 @MissionTravelAI
 @BlueLightVerdict
@@ -71581,7 +71574,6 @@
 @Commentmadnes
 @Paulsaturnx
 @ExcellentReview-xk3dj
-@AmandKoriput
 @furtopia12
 @variflex12
 @mortdyofficial
@@ -73690,14 +73682,12 @@
 @HFYVastArchive
 @HFYGalacticHumans
 @IronStation
-@HFYQorvantis
 @SecretGalaxyHFY
 @CosmicThroneTales
 @AlienStoriesHFY
 @AlienBonds
 @EarthsHiddenPower
 @FusionTerranTales
-@HumanitysCosmicLegends-k91
 @GALAXYUNBOUND
 @WhenDragonsChoseHumans
 @TheShockingDetail
