@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87745
+! Total Channels: 87735
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -10115,7 +10115,6 @@
 @innermindtruths
 @Talesbyjohnson1
 @liliytales
-@Ebenezerstories
 @JESSYMINDCRAFTSTORIES
 @NeoAfricaChronicle
 @MaeHolloway-w3n
@@ -18055,7 +18054,6 @@
 @AIBurger-01
 @MiniBurgerai
 @AIDimension-tm6yk
-@S12AI
 @007Facts-k9i
 @AIVoltShorts
 @USAVIRALAI_7
@@ -21984,7 +21982,6 @@
 @AI_WILD_Wonders
 @MostafaZeinAii
 @BlushBot-i5h
-@DigitalAurora999
 @nstorygem
 @Voixai
 @TailsXIV
@@ -22000,7 +21997,6 @@
 @mini-aijourney
 @akfictionhouse
 @WildzStoriez
-@ViralBloomAI
 @SovereignRomanceVisuals
 @ViralAIWorld-77
 @SeedShift0
@@ -23153,7 +23149,6 @@
 @Davecountrymusic
 @MelodriftOriginals
 @LumineBeatsz
-@Reggaerootsrecord
 @SunsetRhythm-i6n
 @Rebelpalms-o8v
 @mmjjprods
@@ -28070,7 +28065,6 @@
 @LifePeaked
 @DramaGleamTV
 @michaelmiller-code
-@OARECAP
 @StoryStargo
 @Vivid-Tale-Clip
 @CozyGhibliTales-g8d
@@ -41647,7 +41641,6 @@
 @CipherFable
 @nexdes
 @TacticalValor-p1g
-@PowerShift-y7j
 @fanhuaguohoutw
 @Ultradash-BI
 @StarLegendsUS
@@ -42265,7 +42258,6 @@
 @OrdnungWieInJapan
 @akuriashokreddy
 @Blinker_Optional-y1y
-@callesdeantes
 @builtmysteriestv
 @asapguide
 @darkuni
@@ -45972,7 +45964,6 @@
 @africanbychichi
 @MythsLegendsofAfrica
 @AfricanEchoesbyLois
-@SecretsAncestorsAfrica
 @EpicAfricanMyths
 @Africanfolktale-s2i
 @AFRICA_STORY
@@ -46091,7 +46082,6 @@
 @LittleWeatherJournal
 @MafiaHiddenDevotion
 @Sound_Art_Exploration
-@TheChroniclesofLegendsUS
 @IronCreekRidge-IC2
 @PLAYSounds-e3g
 @EchoStories-s4v
