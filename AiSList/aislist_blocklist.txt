@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87560
+! Total Channels: 87550
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -4708,7 +4708,6 @@
 @FactLine9t
 @USMarketDaily07
 @FinIQAI
-@SciTech-Explained
 @financepro5
 @mytv8362
 @maxfinancialfreedom
@@ -8668,11 +8667,9 @@
 @KevinRetiresCA
 @WesternLoveNovels-u2f
 @Boss.Revenge.Stories
-@HiddenDesires-d3o
 @UnconventionalLoveStories8
 @LoversEcho23
 @GuiltyPleasureStories-w3k
-@Moonlitdesires-w6i
 @maru6s
 @waqaskhokher-m3y
 @ForeverYours-s3d
@@ -13405,7 +13402,6 @@
 @MurthyFinanceAcademy
 @PlagueTimeASMR0707
 @czzone-b4d
-@JumpSprinkle
 @IndigoEmeryStory
 @UrbanKingTheater
 @DramaRush777
@@ -25429,7 +25425,6 @@
 @VeggieVerseAI143
 @Adesuwa-canada
 @MoonAlAnimation
-@AriaStories3
 @IndianArmyMotivation95
 @fruityTales99
 @yourAiAvatar
@@ -40693,7 +40688,6 @@
 @MonkeyFatCat
 @AIAnimationTV-i2b
 @nepalkinfolk-r6n
-@Factology-facts-m8c
 @top5clips.de-funn
 @Quickcrazezone1
 @historicalAI02
@@ -45680,7 +45674,6 @@
 @ANIMALSAI-or7ic
 @CrazyAIStudioBD
 @CrazyAIShorts-l9m
-@CrazyAIShortsUSA2026
 @PresAFK
 @AIafterhoursShorts
 @officialinnovationbreakdown
@@ -58318,7 +58311,6 @@
 @NovaArchive-music
 @LiamsWorld2012
 @DreamBigSpaceFacts
-@Sobia.Chughtai
 @LittlechampKids-g6p
 @Creator-w4e
 @StorylandwithRyan
@@ -58696,7 +58688,6 @@
 @AiAnimationStory-v1q
 @AIAnimationTrip
 @IzhanStation
-@HandsomechefAI
 @TheLeoFilms-h4b
 @AianimationstoryKSMB786
 @TimeTravelHistoryAi
@@ -68902,7 +68893,6 @@
 @languidatlas
 @crazyslimelab
 @thenowsoundmusic
-@aigemini180
 @themetalcodee
 @thewrongsideoftown
 @nova-sound-works
