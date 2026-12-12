@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88653
+! Total Channels: 88663
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88669,3 +88669,13 @@
 @WARDEFENSEBRIEFINGS
 @EveryoneLived
 @UnsungRegiments
+@gentle_souls-h89
+@jhcannabisnews
+@TakdirTerbalikAI
+@SecretosDelAbismoSpain
+@TraceTheFailure
+@funnymovieposterouttakes
+@DriveSmartAcademy-b4e
+@auralisai-l8p
+@AIAfterMidnight
+@TinyGiggleMoments
