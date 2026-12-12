@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87554
+! Total Channels: 87557
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87570,3 +87570,6 @@
 @oldfarmhousehearth
 @mcdonkeshi
 @micro_genius1
+@slow.light.studio
+@purrvibes-cr7
+@catmiutopの物語
