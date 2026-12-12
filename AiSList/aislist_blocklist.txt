@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88669
+! Total Channels: 88679
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88685,3 +88685,13 @@
 @howitsbuilt-3d
 @maoredriai
 @reputedai
+@ElLadoProhibidoSpain
+@michiru.hinata
+@WhatIfDayShift
+@NorthCream
+@made-by-pan
+@patchbrief
+@Kaiserheute
+@CosmicVoid7
+@AbhimanerGolpo-c3q
+@NumystiqPhysics123
