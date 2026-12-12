@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88488
+! Total Channels: 88498
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88504,3 +88504,13 @@
 @ki-regie
 @9320-q9v
 @TheSmallestVIP
+@productionstudioai
+@boiler_channel
+@AmericanExplainer-r2p
+@karmatwistclips
+@FrogmanFangTales
+@onwriter.official
+@team-spectra_2026
+@AlbertNTipster
+@Amazingharvest86
+@AImontage11
