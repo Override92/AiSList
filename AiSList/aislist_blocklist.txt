@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87644
+! Total Channels: 87654
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87660,3 +87660,13 @@
 @HuntrixMusicDemon
 @TurningPoint-s4s
 @RootedInYou-r7t
+@TheStickOrigins
+@WhatIfStickman-e3w
+@Hiplain
+@BossLevelShorts
+@AI-for-Anime-Writing-and-Art
+@aigenerated_musics
+@Giovanni-Ai-Generated-Music
+@Rihannavibez
+@RockVerse-j6g
+@Metalmusic224
