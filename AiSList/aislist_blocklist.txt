@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88660
+! Total Channels: 88669
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88676,3 +88676,12 @@
 @IronRiffAI
 @IntelligenceGrid
 @Senolsayd%C4%B1nBurak
+@StarsStripesAndTea
+@NS14musik
+@JazzFunk_Jpop
+@TheIronReliquary
+@AIRO_85
+@chrisifestudio
+@howitsbuilt-3d
+@maoredriai
+@reputedai
