@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88322
+! Total Channels: 88331
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88338,3 +88338,12 @@
 @buttlercamlord
 @PlainlyWiredExplains
 @JapAIcovers
+@%EB%B0%91%EC%A4%84%ED%95%B4%EC%84%A4
+@OfficialPinkDiamonds
+@QuietRain00s
+@FamousLastNames
+@TheFinishedWorld
+@MeerimoAcademy
+@sanas_kworld
+@JunyCountrySounds
+@Litlecatmeme
