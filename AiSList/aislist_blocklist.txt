@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88222
+! Total Channels: 88232
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88238,3 +88238,13 @@
 @FireplaceNights4K
 @GermanyTalentStage
 @%EC%8B%9C%EB%8B%88%EC%96%B4%EC%84%B8%EA%B3%84%EC%82%AC
+@AI-Fighters-Legacy
+@Magicvillagerecord
+@Vellorian-7
+@TimelessOldiesRadioo
+@SimplexNightClass1
+@The_Origin_Scrolls
+@ZAFFAI
+@GoluMindai09
+@SlobbyTheBear
+@Luna-Tech21
