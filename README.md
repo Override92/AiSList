@@ -31,15 +31,15 @@ Don't forget to set your username in the settings.
 
 | Rank | Contributor | Contributed Channels |
 |------|-------------|---------------|
-| 🥇 1 | [@crazypillx](https://github.com/crazypillx) | 18774 |
-| 🥈 2 | [@Thibaultmol](https://github.com/Thibaultmol) | 17316 |
-| 🥉 3 | [@www2](https://github.com/www2) | 5775 |
+| 🥇 1 | [@crazypillx](https://github.com/crazypillx) | 20716 |
+| 🥈 2 | [@Thibaultmol](https://github.com/Thibaultmol) | 17326 |
+| 🥉 3 | [@www2](https://github.com/www2) | 5788 |
 | 4 | [@Robert Ivens](https://github.com/Robert%20Ivens) | 4977 |
-| 5 | [@magikarp](https://github.com/magikarp) | 3638 |
+| 5 | [@magikarp](https://github.com/magikarp) | 3781 |
 | 6 | [@FedupOfAI](https://github.com/FedupOfAI) | 2328 |
 | 7 | [@dv](https://github.com/dv) | 943 |
-| 8 | [@Davin](https://github.com/Davin) | 894 |
-| 9 | [@skepticman](https://github.com/skepticman) | 776 |
+| 8 | [@skepticman](https://github.com/skepticman) | 915 |
+| 9 | [@Davin](https://github.com/Davin) | 900 |
 | 10 | [@BallsMcTits](https://github.com/BallsMcTits) | 618 |
 
 <!-- LEADERBOARD:END -->
