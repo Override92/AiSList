@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87674
+! Total Channels: 87683
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87690,3 +87690,12 @@
 @IronBowSymphony
 @songnewmusicindia
 @ParmathamastudioUSA
+@ChillCityLabo
+@maxi48-g1i
+@Hasnain.Music_Lab
+@PopCountryMusic
+@AIVision-g3l
+@ff-music2025
+@ScarletMaxMusic
+@DJ-RobotAI
+@AstroHit-t1z
