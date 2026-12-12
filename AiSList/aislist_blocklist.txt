@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87628
+! Total Channels: 87634
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87644,3 +87644,9 @@
 @YourNextPick10
 @voltnooktech
 @Revtorials
+@SteveTechTube
+@WhollyOutdoor
+@unboxdaily408
+@heyGeospotter
+@MolecularMunchies
+@COSMED0
