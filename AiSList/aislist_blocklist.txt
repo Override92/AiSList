@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87552
+! Total Channels: 87553
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87568,3 +87568,4 @@
 @sonic_gta-x7m
 @money4lifeai
 @DecodedDaily-e5x
+@hardcodedfix
