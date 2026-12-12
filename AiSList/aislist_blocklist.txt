@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88302
+! Total Channels: 88312
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88318,3 +88318,13 @@
 @OtherSideOfTheStoryTV
 @JanProfessionalCare
 @MiloSnips
+@Semiconductor-ai-info
+@TwenMovies-j9k
+@TheFaceValueAI
+@pythoninseconds
+@moodmixai57
+@Bilalansari09
+@ItsSonicTime888
+@StoryzByAiba
+@RustToGlory01
+@CypressFolkRevival
