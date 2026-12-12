@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87729
+! Total Channels: 87738
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87745,3 +87745,12 @@
 @InsaneWebsites-d7e
 @JayprakashRaj-z4s
 @%EC%8D%B0%EB%AC%B4%EC%83%88-y5c
+@LegendaNusantaraStudio
+@BarksAiNewsEveryday
+@TaleFusionBySabah158
+@gosakumim
+@lifeishardbuildanyway
+@AICutieverseTV
+@SparkVibe10
+@GrowinSeconds-y5n
+@OutlierIdeas
