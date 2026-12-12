@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88449
+! Total Channels: 88459
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88465,3 +88465,13 @@
 @clipperprimenews
 @JasTrends
 @ProudFramesProductions
+@MistAndMead
+@Tech_electronics_1212
+@ORCA_RUINERKINGENERGY
+@Mind_Puppet
+@ByteBenchAI
+@LIKIMINISTUDIO
+@VXEdit-r2f
+@SynthWorld6
+@MindBlowingCanada
+@thetipsyminstrel
