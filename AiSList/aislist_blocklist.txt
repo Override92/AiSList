@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88689
+! Total Channels: 88688
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -22705,7 +22705,6 @@
 @mindrisestories7
 @aibeyondreality26
 @AIFutureFunkCannery
-@VIKKU_RECAPS
 @FathersFinalRetribution-t2f
 @CalmDadVengeance
 @FAMILYSILENCE666
