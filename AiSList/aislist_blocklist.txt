@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88694
+! Total Channels: 88693
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -4644,7 +4644,6 @@
 @DarkRevenge-u8b
 @HiddenFamilyTales
 @GentleVengeance
-@cat_telltales1
 @SingleDadStories10
 @StoriesofVengeance
 @FixRevenge
