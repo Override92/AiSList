@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88644
+! Total Channels: 88643
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -35361,7 +35361,6 @@
 @biglittlebeat
 @ImaginePhysicsExplained-l1r
 @CowboyNightMelodies
-@dinhanh840
 @redrecapped6729
 @Freebadge1
 @FightKarmaa
