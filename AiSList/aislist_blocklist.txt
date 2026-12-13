@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88692
+! Total Channels: 88690
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -11178,7 +11178,6 @@
 @Aicinematicuniverse-38
 @Ringcamerai
 @aivideosforkids-h2b
-@Sentozz01
 @AIUniverseOfficial09
 @CatflixAI-w1t
 @liongameplay-px5if
@@ -13152,7 +13151,6 @@
 @chiomaworldoftales
 @African_Horror_Tales
 @SundaysStoryMagic
-@buikechronicles
 @beasfolktale02
 @storytimewitheboseta
 @afrotale360
