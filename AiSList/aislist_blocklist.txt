@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88639
+! Total Channels: 88638
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -70258,7 +70258,6 @@
 @BuyersShelf
 @chokebody1
 @your-choice-USA
-@BostonDynamics
 @AutoLogic-u6f
 @best-smarttech
 @RollWise
