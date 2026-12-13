@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88660
+! Total Channels: 88659
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -60575,7 +60575,6 @@
 @AIkids_story
 @redhairshanks24
 @AISUBHOJIT34
-@Ddd-tt2hs
 @ArtifactsExplained
 @darkempirestories0.2
 @whathappensif-u9s
