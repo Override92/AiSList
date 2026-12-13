@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88642
+! Total Channels: 88644
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88658,3 +88658,5 @@
 @ayodhyadham011
 @mydarkthread
 @grahambennetttalks
+@letscheckthebible
+@bluesrockoutriders
