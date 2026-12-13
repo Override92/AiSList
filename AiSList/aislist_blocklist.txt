@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88677
+! Total Channels: 88676
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -19541,7 +19541,6 @@
 @Porto_Nostalgia
 @RetroRivieraCinema
 @velora_music-x4v
-@ChillAlohaBeats
 @ChaosHistoryStick
 @CostieraDeep
 @aderohidin-j4v
