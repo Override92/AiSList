@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88644
+! Total Channels: 88643
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -23353,7 +23353,6 @@
 @Royce-j9o
 @BerryMood7
 @fruitisland-h6t
-@MrFruitDrama
 @FruitsDramasAI
 @drama195-z1s
 @SodaTVStories
