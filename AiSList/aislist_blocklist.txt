@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88666
+! Total Channels: 88665
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -68684,7 +68684,6 @@
 @pixelandresolve
 @unclehakeem-ar
 @pasadopisado1
-@novagamervn-q7p
 @vicemomentsat
 @cenimaticrealmsoffcial
 @historyshiddenhour
