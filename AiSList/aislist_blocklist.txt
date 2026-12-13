@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88645
+! Total Channels: 88644
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -35329,7 +35329,6 @@
 @NEIROMIXX
 @Bolors2025
 @QuizDinoYT
-@HOPBEATS100K
 @Jet-Deck
 @WodensKin
 @LdCloud-e6c
@@ -62864,7 +62863,6 @@
 @CEOpire
 @BeforeIt_WasBig
 @wownexplainers
-@BrandStoryline
 @TheRealFinance12
 @BrandDynasties
 @TheCEOJourneyOfficial
@@ -88661,3 +88659,4 @@
 @borninegg
 @vyrox_eðitz
 @teecinema1
+@ayodhyadham011
