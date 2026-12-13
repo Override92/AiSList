@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88659
+! Total Channels: 88658
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -60869,7 +60869,6 @@
 @MorsusFabulaeFilms
 @wowneverseen
 @AImagicworldutkarshdixit
-@UtkarshWonderWorld
 @Govindanikhil-v7s
 @TIMBER_TITANS-TT
 @Tapasvine
