@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88632
+! Total Channels: 88633
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -65881,7 +65881,6 @@
 @Gooe1-m5l
 @ThinkWhat1
 @TheEngineeringCore-v
-@PossibilityParadox-o9i
 @TURNFELTFILMS
 @mundo_do_e_se
 @voceeseucrush
@@ -88648,3 +88647,5 @@
 @weexplainglobal
 @vlogingchannel-o1w
 @comfyfinance
+@liveinlore1
+@steelandkevlar
