@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88688
+! Total Channels: 88687
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -33577,7 +33577,6 @@
 @OneShotSSC
 @QuickFlicks61
 @DrKenzoLongevity
-@awuaanimation
 @Anshuakshu021
 @007Sib
 @RawofNow
