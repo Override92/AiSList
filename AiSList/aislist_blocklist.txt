@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88634
+! Total Channels: 88637
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -6493,7 +6493,6 @@
 @kronikizelaza
 @korzenumyslu
 @wiejskieopowiesci-l1p
-@demonhunterseries
 @A-ZMovieFacts
 @thecaptainwork
 @2zaq0
@@ -88650,3 +88649,7 @@
 @interrogationtapeshq
 @ww2sketchbook
 @한국뉴스-w6d
+@erpi-21
+@curio_fa
+@sachinuniverse-s
+@rapqueensfirst
