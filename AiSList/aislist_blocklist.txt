@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88677
+! Total Channels: 88676
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -46030,7 +46030,6 @@
 @sombrasdelcondor
 @涨鱼剧场
 @lefelinnoir
-@快看好劇tv
 @별별필름byeolbyeolfilms
 @goldenebuhne-v8r
 @별빛숏드라마
