@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88643
+! Total Channels: 88633
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -3659,11 +3659,8 @@
 @FinanceExplained1
 @FinanceThroughTime-i9p
 @JohnAGHere-1122
-@TheMillionaireRabbi
-@RabbiShimonTheTorahLifeArchite
 @finanziellehintergründe
 @MillionaireRabbi
-@RabbiBoazTheTorahLifeStrateg
 @kapitalenthüllt
 @prosperidadjudia8
 @JudíoMillonario
@@ -5052,7 +5049,6 @@
 @BSOStories
 @DignityStoriesz
 @PRASADBHONDE-mw8ch
-@MillionaireInLove
 @UntoldAlibisStories
 @ShiningStories-nbt
 @RetroHeartwarmingStory
@@ -5479,7 +5475,6 @@
 @GłosStoicyzmu
 @ArchiwaWojny-g2z
 @SzokująceFaktyIIWojny
-@RabbiNaomiTheTorahLifeStrateg
 @qaramood
 @timeory
 @LudzkieLegendy
@@ -24572,7 +24567,6 @@
 @littlefoodstudio2026
 @callistagrowthtips
 @georgepaulofficialchannel
-@midnightradiomemories
 @usa80526
 @farm-echoestold
 @clikbgamesxxxxxxxxxxxxxxxx
@@ -39585,7 +39579,6 @@
 @SRBackPorchMusicVibes
 @La_Santa_Noche
 @AstroNexus-1
-@FeralAngels
 @relaxingmind-studio
 @RAVENFJORD-t7e
 @ESSDocumentaries
@@ -39888,7 +39881,6 @@
 @aiminikitchen.06
 @%E9%AB%98%E6%A9%8B%E3%82%B4%E3%83%BC%E3%83%89%E3%83%B3
 @shekharsahani2254
-@urcozyghibli
 @ForgeShortFilms
 @ToonkaadoAI
 @ShaziAnimationUniverseSAU
@@ -72354,7 +72346,6 @@
 @examnitioffical
 @planetstrike
 @arqueigma
-@truepickus
 @animalwwetv
 @trapverseworld
 @desktoplore
@@ -78234,7 +78225,6 @@
 @Taleswithlydia
 @SilentMeowMeow
 @MoonlitDramaStudio
-@MountOlympius
 @oddlyhuman.01
 @chantibabu-p
 @AmishHiddenSecrets
