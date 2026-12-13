@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88627
+! Total Channels: 88629
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88643,3 +88643,5 @@
 @rapqueensfirst
 @ramzeechaiwala2.0
 @nowhy-l1u
+@小甜故事-y8p
+@michaelanderson-i8y
