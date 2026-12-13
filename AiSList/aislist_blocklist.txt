@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88646
+! Total Channels: 88645
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -8992,7 +8992,6 @@
 @PeculiarTownStories
 @TheUnusualTown
 @Rebecca-r1s
-@flamecraft4k
 @SurrealWorld-j7m
 @BuddyisChaos
 @wakeningdreams
