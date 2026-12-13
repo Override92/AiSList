@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88630
+! Total Channels: 88633
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88646,3 +88646,6 @@
 @manu-p2mmx
 @askmrsterlingarchive
 @sigmaboyhasib
+@sleepysportschannel
+@explained933
+@cantodaessencia
