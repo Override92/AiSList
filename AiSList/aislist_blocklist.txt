@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88663
+! Total Channels: 88662
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -58838,7 +58838,6 @@
 @doneliashistoriasaloido
 @vyron_z4
 @nuclear-verge
-@comodiablosfunciona
 @vontaindaniel1
 @echoesdelabondancesacree
 @stickverse-s3n
