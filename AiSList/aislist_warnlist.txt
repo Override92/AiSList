@@ -19,7 +19,7 @@
 ! - Community votes indicate probable AI usage
 ! - Awaiting additional verification
 !
-! Total Channels: 1547
+! Total Channels: 1546
 
 ! Entries:
 @PapaMeat
@@ -1399,7 +1399,6 @@
 @MereMethod
 @nothix
 @learningcurve-neo
-@SabinMechanical
 @tyaga71
 @AIUpload
 @LocalOptimaAI
