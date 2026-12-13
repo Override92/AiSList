@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88638
+! Total Channels: 88637
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73966,7 +73966,6 @@
 @NickAutoStuff
 @StreetFighterHUBTV
 @justiora-s6h
-@NetworkChuck
 @114BMC
 @2nd_order
 @AlwaysRoom
