@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88692
+! Total Channels: 88694
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88708,3 +88708,5 @@
 @드라마극장-x9n
 @kbk-planet
 @richesmapped
+@everydayenglishspeakingroom
+@my_fortunee
