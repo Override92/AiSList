@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88643
+! Total Channels: 88641
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -43750,7 +43750,6 @@
 @zawiloscilosu
 @inspectormews
 @dossiersmoteur
-@marvelonearth5
 @humanoriginlabevolution
 @texaspulse-yt
 @kron-3d-tv
@@ -49490,7 +49489,6 @@
 @TooDumbToCode
 @OfPinesAndGhosts
 @MyPrettyRevenge
-@IljaMagTech
 @HeadingUnknownDocs
 @CelestineMusic-cm
 @IvyTheater
