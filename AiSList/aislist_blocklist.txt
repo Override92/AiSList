@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88681
+! Total Channels: 88679
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -5917,7 +5917,6 @@
 @synthariaai
 @caits_edm
 @narrativedrivenart
-@globalharmonydark
 @noskinyt9497
 @mave_official
 @maikaz
@@ -31290,7 +31289,6 @@
 @planetafantastico-suh
 @red-bandanaa
 @oceanpulse88
-@derrickconsequences
 @柚見劇場
 @紅線微劇場
 @天天剧场-f6c
