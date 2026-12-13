@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88667
+! Total Channels: 88666
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -47683,7 +47683,6 @@
 @TheLastPlatformTV
 @ziyaprism
 @Afro-Korean1
-@aerotomyproductions
 @Reenu_Official19
 @afrokoreanworldtv
 @Supposons
