@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88662
+! Total Channels: 88660
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -17940,7 +17940,6 @@
 @hfyaircraftextra
 @FutureScapeHFY
 @Orcs_tales
-@politikgorillade
 @heroicanimalrescue-i8h
 @afaquekiduniyapk
 @epokaludzka
@@ -69772,7 +69771,6 @@
 @ExplainEengineering
 @WhatIfAbsurdScience
 @EraToonsExplains
-@SINO-e3z
 @TrendsIn60PK
 @SunoAudiobooksyt
 @AUDIOBOOKZONE-3
