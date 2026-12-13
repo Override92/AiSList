@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88631
+! Total Channels: 88633
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -43769,11 +43769,9 @@
 @VikingPulse-w1z
 @VikingEcho-i9y
 @EinherjarVikingMusic
-@AshcrownLegion
 @Astrid_Eirik
 @VYRNHALD
 @vikingsleepy
-@EIHWAZ_Viking_Music
 @THEVIKINGBEATS
 @VikingBatter
 @VikingBassline
@@ -88647,3 +88645,7 @@
 @minhbui-p8q
 @thealphastorielibrary
 @beastfolkcinema
+@infiniteverse3d
+@trieunguyen-s2c
+@nerds-talk-shit
+@interrogationtapeshq
