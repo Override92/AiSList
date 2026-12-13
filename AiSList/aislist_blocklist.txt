@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88649
+! Total Channels: 88648
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -12650,7 +12650,6 @@
 @rockpapersong
 @UsAvibE-2
 @Vapelle-uk
-@HOADramaHQ
 @HOAStoryVault-s1u
 @HOAUNHINGED-i7l
 @RealHOADrama789
