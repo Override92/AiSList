@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88682
+! Total Channels: 88686
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88698,3 +88698,7 @@
 @Mr.KnowALittleYT
 @kuailexiaoye
 @SereneDIY-c4l
+@WhimAnimeTheater
+@LetSalExplain
+@LyraDrama
+@Fuoridaltempo
