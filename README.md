@@ -38,7 +38,7 @@ Don't forget to set your username in the settings.
 | 5 | [@magikarp](https://github.com/magikarp) | 3781 |
 | 6 | [@FedupOfAI](https://github.com/FedupOfAI) | 2331 |
 | 7 | [@dv](https://github.com/dv) | 943 |
-| 8 | [@skepticman](https://github.com/skepticman) | 916 |
+| 8 | [@skepticman](https://github.com/skepticman) | 917 |
 | 9 | [@Davin](https://github.com/Davin) | 901 |
 | 10 | [@BallsMcTits](https://github.com/BallsMcTits) | 618 |
 
