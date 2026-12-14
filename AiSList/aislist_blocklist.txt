@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88668
+! Total Channels: 88678
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88684,3 +88684,13 @@
 @fmotopatlocartoon
 @hocicocurioso
 @edubucks
+@innerclair
+@tomorrowland-fisher
+@lightseries-x1m
+@gagfix
+@griotrealms
+@afteroverthinking
+@spinningbluerock
+@d11outbreak
+@l-archivestudio
+@somehowbusy
