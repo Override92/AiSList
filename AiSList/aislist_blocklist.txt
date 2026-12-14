@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88691
+! Total Channels: 88697
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -12812,7 +12812,6 @@
 @AramaicLight
 @SacredAramaic
 @AbwoonChants
-@catholicdevotionofc
 @TheMidnightLibraryMusic
 @MasterOfChants
 @aramaicsoul
@@ -54570,7 +54569,6 @@
 @Kyven07
 @Noir7-w3c
 @HumanPsychology-w3c
-@SeasonedHomeOfficial
 @StickdoMm
 @theeverydaymind21
 @adimanavstick
@@ -88707,3 +88705,11 @@
 @VisuallyCompared
 @MollyDeep
 @Vornhalla
+@babymonkeypunchdaily
+@ar_turio
+@firstreporthq
+@poopy-q1m
+@kelkkamo.oru.kadha.1
+@asbsphere
+@legiaogaia
+@정짤
