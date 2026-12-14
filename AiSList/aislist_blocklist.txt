@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88697
+! Total Channels: 88701
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88713,3 +88713,7 @@
 @LeviComix
 @RoseWhisperTales
 @ColtAndMonty
+@nomadsoulstudio
+@VisuallyCompared
+@MollyDeep
+@Vornhalla
