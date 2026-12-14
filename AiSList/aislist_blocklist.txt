@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88712
+! Total Channels: 88714
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88728,3 +88728,5 @@
 @truecrimecasework
 @seniorbenefitsdesk40
 @eldinerodelosidolos
+@krunchyhistory
+@DortMotions
