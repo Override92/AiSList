@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88057
+! Total Channels: 88047
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -57255,7 +57255,6 @@
 @AhmadMalik-z9y
 @Aipaappan
 @TrueNorthUSA-w7x
-@RooneyKhalil1
 @aicartoonsvideos-i3y
 @MYTHVERS-x2g
 @MSTech-w9k
@@ -57577,7 +57576,6 @@
 @TheHFYParagon
 @HumanityStarfall
 @miyar200279
-@CosmicWarStories
 @hfy-jeff
 @scifiworld2.1
 @smithharris4781
@@ -82116,14 +82114,9 @@
 @BoomBoxTuneTV-e2o
 @symphonyaudio-213
 @Gaelwyn
-@NYPDGaming-j4b8o
-@GreenheartFrontier
 @BlackCaptainVlogs
 @BTheHealer
-@MountainTalesbyElias
 @ObsessionLoveTv
-@Oliviacanwrite
-@MandelaEffectStories
 @minute-life-stories
 @lilywritesstuf
 @CharlottesTidalWhispers
@@ -82148,9 +82141,7 @@
 @Aisha_Siblings
 @valorex_ai
 @WealthyWarry
-@Dramamagnetstories
 @WinnerEweh
-@UnbreakableMagic5
 @kaktaruaTV
 @TribalLovetales
 @GildedWhispers-r4j
@@ -82168,7 +82159,6 @@
 @TheOrcGirlChronicles
 @OrcCrimsonBond
 @MAGMediaYouTube
-@HerAlphaStories
 @NoirEmpireStories
 @VeiledRoyalty
 @beforeweknew-1
