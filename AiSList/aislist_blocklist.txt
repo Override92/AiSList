@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88737
+! Total Channels: 88727
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73011,7 +73011,6 @@
 @HFYVoidborn-i8f
 @HumanParadox-x9p
 @StoryHearth-m8i
-@VoidbornHumanity-u2u
 @CosmicHumanity-j7h
 @FahadMalik-m3h7x
 @%EB%82%98%EC%A0%95%ED%98%84-t4e
@@ -73028,7 +73027,6 @@
 @AdultGalactic
 @HumanDominion-e6p
 @ApexHowlHFY-u5x
-@T%C6%B0%C6%A1iTr%E1%BA%A7n-h4l
 @HumanityBeyondStars-s5h
 @GalacticHumanEmpire-f6b
 @TheOriginFiles-j8j
@@ -73038,9 +73036,7 @@
 @MysteryofEarth-w5t
 @GalacticWarzone-f8u
 @GalacticDefiance-z8f
-@Est%C3%A1nAqu%C3%AD-y5y
 @HumanityEndures
-@StarvantaHFY
 @HFYNarrative
 @StrangeAliensHFY
 @tempestBrandauer
@@ -73053,15 +73049,11 @@
 @TheHumanFactor-k6p
 @LarryShanley-o3f
 @HumanLegend-d8p
-@MafiaPassionStories-k1g
 @CosmicStoryverse-e8r
 @SciFi12-w8f
 @AstralFiction-f6b
 @EarthboundHeroes
 @%D0%9B%D0%B5%D0%B3%D0%B5%D0%BD%D0%B4%D1%8B-%D0%BD5%D0%B6
-@DragonLoreLegends
-@RisingDragonkind-j6j
-@DragonTalesMagic-g7t
 @StarsAndCrownsHFY
 @GalaxyForgeHFY
 @HFYHistoriasenEspa%C3%B1ol-d2w4k
@@ -73069,7 +73061,6 @@
 @StellarFrontier-k6w
 @HeroesofEarth-f5v
 @HumanityUniverse-g6m
-@ProCaptainHFY-d7t
 @HFYVeltharaSci-Fi-v9d
 @XerionHFY-h1t
 @HFYGalacticHorizons-w9i
@@ -73082,7 +73073,6 @@
 @truecriminalnews-f6z
 @%ED%96%89%EB%B3%B5-y3h9b
 @FjjHjj-p2b
-@HumanityRising-x6h
 @worldpower24news
 @longtran-sp1hb
 @AdultFantasyStories
