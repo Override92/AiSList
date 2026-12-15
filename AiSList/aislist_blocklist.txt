@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88577
+! Total Channels: 88567
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -75599,7 +75599,6 @@
 @PaperExplainedTV
 @LastLightAccord
 @HFYGalaxyStories
-@HFYStarUniverse
 @ZynthTales
 @thelastharbor-US
 @HFYGrit
@@ -75637,7 +75636,6 @@
 @RizzRecordsArchive
 @Bangusbungaloo
 @Sahur-fun-l7s
-@NatureMythos
 @AjiRecap
 @anti_emoji_cat_action_bird
 @brainrotiii
@@ -75745,7 +75743,6 @@
 @fatimafairytales
 @AkalpAnimation
 @toonexpose-i2m
-@Starwarsloreandstories
 @AbundancemagicTV
 @Magicalstories-fh6ks
 @StoriesCorner-RM
@@ -75756,14 +75753,12 @@
 @neffmong-tribe
 @KhooniKahani-o1g
 @Nok-doorMarvel-e2k
-@Languagechannel-r5w
 @Thonnyhfy-e2g
 @satifyliquidasmr
 @EvasASMR-YT
 @ASMRoom-0
 @TrendyBeats-q6v
 @Talkingthings-k7l
-@kidsfunworld-m1d
 @BrokenSignal-b9e
 @emre21-n7u
 @RomanoAiMusic
@@ -75776,9 +75771,6 @@
 @VibeLaunchMusic
 @PeacefulDharmaJourney
 @AFGAIMUSIC
-@gabrielconstantinescu-g6u
-@EchoGrass-i4n
-@titansymphony-z3d
 @MysticBeatz-y5n
 @Rockofchhattisgarh
 @SantaliJudasiAi
@@ -75790,7 +75782,6 @@
 @aitrmuzik
 @RandyCook69
 @Musiccountry-Music
-@Aify-u2k
 @aifruby
 @OanhoanhNguyen-kx4nj
 @TheRustedFrontier-n4z
@@ -75801,7 +75792,6 @@
 @ZoyaLovesASMR
 @ASMRuniverse-e8e
 @EveryMomentMatters-d3p
-@ApexHumanity-i7d
 @HFYStoryWorld-p5e
 @BenNutrito-n3x
 @UnrealAI0ASMR
