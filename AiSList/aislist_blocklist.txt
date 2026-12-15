@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88337
+! Total Channels: 88327
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -31772,7 +31772,6 @@
 @TabooLust-ShortDrama
 @IndoDramaBioskop
 @DuniaDracin
-@AutoPulse-0
 @PetangDrama
 @%E6%AC%A3%E6%AC%A3%E7%9C%8B%E5%89%A7
 @JSKJBYyinni
@@ -48644,7 +48643,6 @@
 @Factoried
 @TheMaxFiles5
 @UncleCS2
-@mysteresdelaviation
 @officialFactoryVerse360
 @FactoryFlow_5
 @ForgedAmericaTV
@@ -52193,7 +52191,6 @@
 @AfricanStoryTheatreTv2
 @AspakKhan-b7f
 @Techpichioriginal
-@TruePickforUS
 @AIKidsStoryClub
 @FaithAITales
 @BaabubhaiyaAi1610
@@ -61203,7 +61200,6 @@
 @Rekiacreates
 @TINY-n6e
 @SonyaPawar-e7g1m
-@SyncForgeStudioAIProd
 @MiniCraftStudio-y2l
 @ArafatMollick-w5g
 @CreativeVideos19
@@ -61217,7 +61213,6 @@
 @shiyi.film.11
 @SynthCinemaTV
 @Half-Nice
-@Kanchana.OnFire
 @Daily_Brain_Melts
 @MastiZoo-US-VL
 @AIMONTU001
@@ -61515,7 +61510,6 @@
 @INSTANTKINDNESS
 @RonakAistories
 @meow-c7
-@GKstories3
 @StoryJunction21c
 @GoEpoxyTrends
 @JesusIsHopeDaily
@@ -61698,7 +61692,6 @@
 @MindExplained-n4u
 @HonestProductPicks-w4j
 @HappyLife-vu5ej
-@DecisionFinance-USA
 @GMK_Keycaps
 @Historiasconense%C3%B1anza-b2t
 @RinaDavi-s7t
@@ -61826,7 +61819,6 @@
 @KlausHoff-p7e
 @MarkerExplained
 @WildSecrets-v3k
-@UntamedMomentsWildlife
 @wild_chronicle9
 @WildCore-j6i
 @WildTalesTVOfficial-e9d
@@ -61922,7 +61914,6 @@
 @FixNation-t8j
 @unfilteredguy-k6r
 @GREENCREATIVE-q8n
-@Bikelife_Nokia-z7w
 @AIcatStories_Foryou
 @asmr.Happy.Animals
 @KamRyan-o2h3k
@@ -62513,7 +62504,6 @@
 @SeoulDreamsmusic
 @AstralReverieOfficial
 @RissyRawr
-@samerikimani
 @SPRUNKI688
 @automech2.0
 @K-BossSagas
