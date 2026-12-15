@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88557
+! Total Channels: 88547
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76135,7 +76135,6 @@
 @StoryKingdomTV
 @JAIMEEVANGELISTA-f5n
 @WhenDragonsMeetHumans
-@GalacticUnderdogs-w1x
 @WILDVAULT-v3m
 @HumanityAscendant-x9t
 @ScifiTales2-q1g
@@ -76144,18 +76143,12 @@
 @TheHumanAscendancy-f5h
 @VoidbornChronicles-h5p
 @Boldearth-f1n
-@TerranSupremacy-c3p
 @BeyondHumanLimits-v5l
-@HumanDominione-q6c
-@ZoventraDigitalStoryUniver-b5j
 @DarkGalaxyTales-l6x
 @HumanityAscendant-j4c
 @HFYDarkUniverse-q1h
 @TerranAscendancy-s7r
-@hfystorieshfystorieshumanh-m8r
 @TerranDefiance-q8e
-@GalacticZenithHFY-w5s
-@StarforgeStories-z6g
 @thehumanarchive-l7v
 @CosmicHFYTales-h5r
 @HFYUniverse-u2l
@@ -76164,10 +76157,7 @@
 @TheLongDistance-h7c
 @Grace-Odu
 @IjazAhmad-d5t6p
-@StrengthThroughScripture-d4o
 @TheDukeAfterDark-o9m
-@RegencyHearts-b4i
-@ENGLISHLOVESTORIES-z4g
 @TalhaArain-q3u
 @blackheart-c5b
 @CloudCuddleStories-q1c
