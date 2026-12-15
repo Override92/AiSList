@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88227
+! Total Channels: 88217
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -66176,7 +66176,6 @@
 @FlowStudio_ia
 @superintelligenceexplored
 @AI-vision-77
-@AfricanVillageStorieAndMovies
 @ANKAHISTUDIOS
 @FreeAIschoolwithCoachVee
 @HappytheSoloDog
@@ -66184,7 +66183,6 @@
 @Max.mode77
 @TaniAIWali
 @AIBibleVi%E1%BB%87tNam
-@TheUniversalEleven
 @vishkrma-01
 @bibleforjesusgod
 @RajSonawane-yt9we
@@ -79817,16 +79815,9 @@
 @AdanWattoo-i9m
 @Rizwan-w6x8f
 @Hssbhs-m4u6h
-@HFYSci-FiTales-w8r
 @WorldAffairsHQ-s8r
-@HumanWarChronicles-k4l
-@HFYStarforge-s6u
-@GalacticHumanLegends-p5l
-@HFYAscendant-t8q
 @DarkUniverseStories-x8z
 @TheHumanException-d6g
-@HFYGalacticTales-q4f
-@HFYUnbound-y2p
 @SlopFictionAI
 @LavenderDrama-923
 @RiyazKhank26
@@ -79871,7 +79862,6 @@
 @tsukuyomidarkrock
 @DarkRomanceStories-q3u
 @darkrosestories-l7p
-@DarkRomanceMafia-h6g
 @MidnightSpill-h4b
 @the-grimdark-chronicles
 @MythicLore-l5v
