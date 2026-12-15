@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87997
+! Total Channels: 87987
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84387,14 +84387,12 @@
 @ScarletDramaHub
 @PinkHeartShorts
 @wildlifeexplaineed
-@flashhistorian-m
 @YOURHFY
 @chess4pro
 @BLimagine247
 @QuantumChronicles-v4q
 @Catcutesmeowmemories
 @Jedictoespa%C3%B1ol
-@Actors.Archive
 @AriNoirRomance
 @AKMR_Stories
 @zulusoulsounds
@@ -84411,7 +84409,6 @@
 @mrsnacksofficial
 @SkyLibrary-i4y
 @OUTK-korea
-@elfromance
 @%E4%B8%8D%E6%AD%A3%E5%B8%B8%E6%BC%AB%E7%A0%94
 @EleanorDukeRomanceLibrary
 @AdamHFY
@@ -84422,12 +84419,10 @@
 @HEARTFELTMAFIABOSS
 @TheWildWestChronicles-f2t
 @zamanivault0
-@MafiaRomanceLibrary-k1r
 @BetweenKissesandTears-n4w
 @HistoriansLibrary-t5y
 @SpeedFanMoments
 @TheUniverseIndex
-@TheMidnightArchivist-i2p
 @SecretHearts-r9x
 @DramaDonald
 @BLDreamscape1
@@ -84443,7 +84438,6 @@
 @ApexHumanity-1
 @Magicfairytales01
 @solnaemiii
-@SecretHeartsBL1
 @ANightOwlHistorian
 @ElvaraDrama
 @DevKathanOfficial
@@ -84456,7 +84450,6 @@
 @zigglepop-official
 @SheDidWhatDrama
 @StoriesofSilenceofficial
-@Andrexx001
 @TegasArchive
 @StoryFlow-z5e
 @SaddleStories-v8z
@@ -84477,7 +84470,6 @@
 @TheAtlasofWorlds
 @lol7646
 @Marvis_nonso
-@EnchantedHeartstringMelodies
 @JazzDivas.legent
 @BLCKBOY88
 @KLoom-o8x
@@ -84496,13 +84488,11 @@
 @alporfirio8678
 @TerraVerseHFY
 @ArcanoraStory
-@MafiaSilentStories
 @MafiaLoveStory007
 @hearthandreel
 @BackLoreGoW
 @FuryOfEarth
 @Oasis_of_Stories
-@ZooloraTV
 @HFYSpaceStories
 @LegacyLegendsTV
 @cowboywildweststories
