@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88167
+! Total Channels: 88157
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -3005,7 +3005,6 @@
 @yourmindisyoursuperpower
 @history.detective
 @FearFileReels
-@factglintshorts
 @BrofessorStein
 @jorgitoteloexplica
 @TuPsiqueOscura
@@ -32068,7 +32067,6 @@
 @DivineChosenOneYTB
 @earthalert2026
 @ForbiddenTruth10
-@ATRONTravel
 @raicesdejazzmexicano
 @lenole-art
 @ADIKTSOUND
@@ -36512,7 +36510,6 @@
 @CTTVVideo
 @WhisperLines-19
 @Echoes-of-the-Balkans
-@SoradalTR
 @Stickfallin
 @FlywithPicco
 @EGC_29
@@ -36622,7 +36619,6 @@
 @luvsankhla
 @seollamgeukjang
 @CronusMakesCents
-@MoonlitCrowns-n1f
 @Lovelledrama-h1t
 @LiraelScroll
 @Drama999-es
@@ -80545,7 +80541,6 @@
 @ThroneLogicGOT
 @Hfydragonpact
 @Grim-Cartoons
-@The_Emperors_Codex_40K
 @ForgeofMetal
 @StoryNova-831
 @AbibigroKids
@@ -80658,7 +80653,6 @@
 @Hfywarhfy
 @ReelLiveMovie-v4v
 @Jack97Audiobooks
-@RioRogan
 @africanfolktalesbyK.O.A
 @Pshsbdbs
 @BuiltDifferentHumanity
@@ -80668,9 +80662,7 @@
 @primeexplained-321
 @FolkloreHorrorFiles
 @PoPoShortsLoveDrama
-@FlickFinalCut
 @DragonsKnowOurNames
-@RealCasesOne
 @VoidborneChroniclesHFY
 @AlphaVortexMindset
 @MafiaTaleHouse
@@ -80681,7 +80673,6 @@
 @thequietorigins
 @EverythiingAutomotive
 @BlackStories10
-@VelthoraArchivesHFY
 @Btsmagicshopworld74
 @GoldenCountryMemories
 @LaReinadelaVenganza-i3t
@@ -80694,7 +80685,6 @@
 @TheWealthMechanism2026
 @WhisperedHistory3
 @lore.wright
-@IronRevengerHFY
 @JennieSecretCourt
 @YourCinematicHorizons
 @RustCreek-c
