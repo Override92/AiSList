@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88037
+! Total Channels: 88027
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -82503,7 +82503,6 @@
 @Noxnote
 @SagaFolkStoriesus
 @abedsonia
-@BLUnveiled1
 @Sophie-5544
 @obrienblackwell2644
 @CowboyTheory9
@@ -82541,18 +82540,15 @@
 @MafiaStoriesAround
 @VoxEpoch
 @AngelRevengeHub
-@TheMindVaultHQ2K
 @RisingLight86
 @IronVeilHFY
 @Corporal_James
-@Dranftbl
 @sanjufmstories
 @TheHerosJourney-d9929
 @ThreadOf-Faith
 @ManhuaZone_2.0
 @Vickytale-y2f
 @WildWestWaveTV
-@Midnightmotiive
 @KissAndCrypt
 @RameshKumar-c2q4z
 @LilaandSam-adventures
@@ -82563,7 +82559,6 @@
 @lifemedics1884
 @AncestralEgyptSounds
 @VoidFrmadaHFY
-@MoonlightDominion
 @BetweenWorlds-m7d
 @jdc_offical_sanjeev
 @CelticSpiritSongs
@@ -82585,14 +82580,12 @@
 @K_BL_Stories
 @beautyseoulstories
 @MythicalQuiztopia
-@DrawnoftheRings
 @BoboAndFriendsStories
 @Sophiedramastories
 @MythosPrime_47
 @DialoguedAnime
 @ancestral-survival-i7g
 @TheDuchessDiaries-h8t
-@GhostsOfOldEngland
 @TheHarmonyAndRest
 @ancientsoundrelax
 @AlphaKingsMate
@@ -82606,13 +82599,11 @@
 @GeoExplainedYt
 @techfoldhq
 @ImperiumProfessor
-@winterfellambience
 @HFYFrontier-z2c
 @DreamLoveStudio
 @MoonlitManorStories
 @CursedHeiressDiaries
 @WesternTears
-@shortdramafeelsdubbedgatas
 @celunePurr
 @DivorceJusticeLab
 @CaribbeanWhispersbyRenee
@@ -82642,7 +82633,6 @@
 @THEEHOUNDTV
 @MelaniesMafiaStories
 @KipaBeats-official
-@KwabenaAntwiBoasiako
 @Sci-FiEdgeStories
 @LittleDrama-tv
 @GreekMythsExplained2026
