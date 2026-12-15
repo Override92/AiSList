@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88087
+! Total Channels: 88077
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -37583,7 +37583,6 @@
 @nestorcanizalez
 @viajerodeltiempo_es
 @WildFlow-b7k
-@EveryLevel01
 @itsmodelbehaviour
 @ProvenWorkflows
 @AI-FutureInsights
@@ -37764,7 +37763,6 @@
 @moneywithearl
 @tavieenfilm
 @CalmGhibliStories
-@ZoomedOut_Off
 @ronnie.finance
 @wavyboi
 @VynnExplainsWyh
@@ -56538,7 +56536,6 @@
 @AIChefStudio-t1z
 @DoorbellDiariies
 @Paulsaitravel
-@catvlogging454
 @Fruitai-k1y
 @Kitchenai45
 @IconigAI
@@ -56701,7 +56698,6 @@
 @yteditz69
 @whatif9593
 @uma.ssivadas8373
-@KidsFunAnimation1
 @JellyBeanWorld-r9g
 @asai.satisfying
 @AIChronicles-1900
@@ -81597,7 +81593,6 @@
 @MoonlightAfricanStoriesTV
 @TALESOFTHEBAOBAB-d2m
 @NellyFamilyTv
-@Moonlight-Africa-Tales
 @AfricanStoriesbyFabio
 @AfricanStoryEmpire_1
 @storieswithpaandaa
@@ -81662,7 +81657,6 @@
 @GhibliCommaASMR
 @MafiaRuthlessLove
 @TranquilHoursHaven
-@GhibliLifesASMR
 @NeoDragonStories
 @SnuggleTimeStories-1
 @thestoryorigin
@@ -81676,7 +81670,6 @@
 @TheMarriageStoriesUS
 @XTRASci-FiPulse
 @Avatropolis
-@ElliesStories1
 @besthfystoriez
 @EcoVerse-e9f
 @BoBostoriesg
@@ -81717,10 +81710,8 @@
 @Kindness_stories-c9g
 @MandyDeeWestern
 @IncisionOrbitHFY
-@lakhanaisong
 @EliteBookClub_1
 @StorySphereTV-c3j
-@starmixess
 @StoriesByCentage
 @Arabelstories
 @MoneyLoreChannel
@@ -81729,7 +81720,6 @@
 @Marvelous_story_teller
 @SirFrogExplains
 @ResilientHealing324e
-@KomalAnbu
 @JoyICallLife
 @Mmastoryverse22
 @RomancerealmTv
