@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88017
+! Total Channels: 88007
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -2710,7 +2710,6 @@
 @JohnWayneForgottenLegends
 @royalchampion7
 @VoiceBeyondColor
-@WatchersoftheTomb
 @BlackTalesSecrets
 @TombGuardFables
 @TombGuardTales
@@ -27387,7 +27386,6 @@
 @Rell-j1m
 @ThenFolk
 @PerspectivePast
-@rankingguyreai
 @ProfesorFauna
 @MindfulPawsPsychology
 @everydaymindsyt
@@ -27811,7 +27809,6 @@
 @BabyPodcast-h9q
 @baby-u8r9l
 @BabaBakchod-oo7
-@BabaAfricanAITV
 @AzubuikeFavour-h4z
 @AyanRealm-20
 @axaaianimation
@@ -33212,7 +33209,6 @@
 @STARWARSBEYOND-z9s
 @StarVerseX
 @DarkSideTheories
-@favoritefunnyvideos
 @soundsbyDK
 @jochemstoel
 @TrackPulseFactory
@@ -38088,7 +38084,6 @@
 @FoundersVault-z2k
 @FromCorporatehis
 @BrandVault-o5p
-@HistoriumLegends
 @financeunpackedyt
 @BusinessUncovered_HQ
 @BuiltOnWhat
@@ -38930,7 +38925,6 @@
 @RumiWorldStories1
 @GearGenius.Official
 @SevenLikes
-@MarcusInvestsHQ
 @TheNoElectricAmericanHome
 @WWIIValor-v2c
 @fansdrWilliamLI-f9v
@@ -39158,7 +39152,6 @@
 @ZuhlanNocturne
 @SarvamKrishnaStudio
 @K-PopLovers11
-@cpa_nirob_world
 @filmnacht56
 @Mythocrat2011
 @TheCollegeofLoreOfficial
@@ -39194,7 +39187,6 @@
 @slaviksaga
 @Sof%C3%ADaBolero
 @Thestorytraveler-m9c
-@NorthernSkald
 @OGgangsterofgames12
 @areonhighlands
 @CanYouBeholdHim
@@ -39205,7 +39197,6 @@
 @VampireDawnfallChronicles
 @echoRandB
 @LunavexAudio
-@StormMatrix-k7g
 @Evarastoryworld
 @RosadeHavana
 @Legadodeenoc
@@ -57978,7 +57969,6 @@
 @AIFoodWorld-25
 @AIFoodmagiic
 @FoodAInetwork
-@AIMinikitchen-s
 @minifood11_26
 @Minicookvideoo
 @miniatureaifoodworld
