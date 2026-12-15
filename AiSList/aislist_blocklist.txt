@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88507
+! Total Channels: 88497
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76690,7 +76690,6 @@
 @MaroZ102
 @coryaslan
 @GlitchAIStudios
-@Kayatales-c1q
 @AnitaJyosil
 @RicitBrand
 @kochanmusicmm
@@ -76726,16 +76725,13 @@
 @VisceralFatScience
 @ARMAN-30hl
 @BloodfangDestiny
-@BinodYadav_07-r8n
 @AshMoonbyRose
 @HazelStories1
 @ShadowMafiaStories-d6g
 @DukeRegencyStories
 @TONYKIET-g1v
 @MythsandMortals-f8q
-@bahtiyormuydinov-o9l
 @BRAVOROT-z5j
-@BehindClosedDoors-h6i
 @StarsThenNow-pvt
 @CelaPawTV
 @thenightfoxandnugget
@@ -76744,7 +76740,6 @@
 @Royalrealmofdukes
 @OldTimeRomanceStories
 @Revengestorytime
-@VelvetMafiaTales-o6b
 @JuliaWhispers
 @AstrologyfromanAiPerspective
 @Dr.Edward-t8u
@@ -76756,16 +76751,11 @@
 @TheQuietHistorian-b9k
 @ShadowDrama-n3k
 @ramram-u9v
-@TheKingsSolace-y2r
-@BlackRoseStories-r7q
-@LoveBossChronicles-v2k
 @MapleStreetStories-d9d
 @CONFESSIONS-p8s
-@UntoldBillionaireStories-z9i
 @Dr.Samuel.Chronicle-i8u
 @TwistUncovered-q2s
 @HeartBloomStudio-m4c
-@EmpireofWealth-z4t
 @EmpireHeartsStories-lmh
 @HiddenBillionaire-f2c
 @MidnightStories-o5v
