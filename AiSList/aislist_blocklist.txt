@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87907
+! Total Channels: 87897
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -6290,7 +6290,6 @@
 @Praecz
 @FLAGSQUIZ
 @BruceSpringsteenEsp
-@ExtinctEnzo
 @usadailyallupdate
 @Paulieuncovered
 @DogSoul96
@@ -75998,7 +75997,6 @@
 @StoryKingdomTV
 @JAIMEEVANGELISTA-f5n
 @WhenDragonsMeetHumans
-@WILDVAULT-v3m
 @HumanityAscendant-x9t
 @ScifiTales2-q1g
 @HFYGalaxyTales-n8p
@@ -85699,12 +85697,10 @@
 @skywalkercoda03
 @CineDramaCollective
 @ChillCreamCinema
-@NeowiseSerenity
 @Coldaiphotos
 @HariDramaStories
 @AURAVYN-c3r
 @Talesby_FidenceDairy
-@SavageHarryy
 @TIGAMUZIKA
 @mininollytv
 @ImperialGuardSounds
@@ -85732,7 +85728,6 @@
 @andreytv7215
 @HomeMadeStories28
 @TheSecretsToMastery
-@MrHopeFilms
 @KIDSAI.LEARNING
 @Grovelve
 @HFYBattleArchives
@@ -85741,20 +85736,16 @@
 @Hfycodex7
 @WTFKorea-1
 @Sangomanene
-@RealmsoOfAmbiencee
 @VitaSignal60
 @artshumanitiesandcultures-9901
 @oldstory-m3c
 @SecretTales-z4f
 @roshankachhapofficial9316
 @Entwine-zzz
-@taleswithjen
 @Bronco-Pel%C3%ADculasdelOeste
 @TeluguMultimediaTutorials
-@arturoone1517
 @Alestinaaferuan2143
 @OldGodsBurning
-@oakingbotolutv
 @SecretDrama-m
 @NgonTinh110
 @GoldenCourtyardTV
@@ -85766,7 +85757,6 @@
 @ailitportraits
 @VersusVista
 @GlobalGlitch0994
-@Tutungtungtoys
 @novelnoah
 @RestfulHistorianYt
 @HFYCodexChronicles
