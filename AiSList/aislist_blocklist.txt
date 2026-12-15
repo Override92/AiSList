@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88487
+! Total Channels: 88477
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76764,25 +76764,15 @@
 @LoveRecap-w9y
 @redditscreenn
 @KindnessEchoes-i9f
-@StoryVerseTales-y4c
-@ArianaWilson-r8g
 @KindnessHub-g8g
 @HeartlineStories-v5m
-@kindnessstory-y3n
-@KindnessStory-k8p
 @LittleLifeLessons-k9c
 @KindnessStudio-m6s
-@singledadd-y7q
 @ModernFairyTales-n1j
 @Nachtgeheimnisse-q9r
-@BrokenTrustStories-e6p
-@KimStories-p4t
 @LoveStoriesNarrated
-@ForbiddenHer-z8h
-@Echostories-m9i
 @SecretCEOStories-b3p
 @ChooseKindness-t6e
-@BeyondRiches-h5z
 @RevengeUnfolded-j5c
 @BlackCEOStories-l2d
 @CEORESPECT-c9f
