@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88397
+! Total Channels: 88387
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78641,11 +78641,9 @@
 @billionairesroom-c9c
 @MidnightVows-c8n
 @Houseoftruth-c7q
-@SilentKarmaStories-n3l
 @WeComeWeGo-d3i
 @ElizabethEjeh-l6p
 @NarrativePen-b4r
-@InfinityPlay-u2b
 @GideonJohn-r7x
 @Chiderachukwuma-z5r
 @RootedFaithShorts-v7x
@@ -78653,22 +78651,17 @@
 @Thestoryvault-l1m
 @EliteReachMedia-r4e
 @ChiomaOkoroafor-j6p
-@XDfa-d5x
 @MARIE-y2y5z
 @ThePodcastVoice-f4g
-@DreamyNightTales-t1b
-@TempleofDreams-t4q
 @Glowing-j1t
 @AwakenedMind-q5i
 @Mindframe-l8t
 @Quantique-t1y
 @HealingASMRspace
-@EchoesofTime-u4b
 @ECHOESOFTIME-h9g
 @polupaletaoga-r9i
 @Galactic.Archive
 @Cin%C3%A9Flash-f5l
-@orcheart-z4z
 @gustavovinicius-k8q
 @audiobookjunction-x4b
 @ZManhwa-c7q
@@ -78698,7 +78691,6 @@
 @MythsforMorpheus
 @SoYouBuilt3D
 @HiddenPassionStories
-@JanesRomanceCollections
 @Silkarae
 @GraceStewartMoonboundRomance
 @CrossoverHarry
@@ -78746,10 +78738,8 @@
 @UnderworldVelvetStories
 @VelvetBetrayalUS
 @velvetandvaloromance
-@VelvetOmega-c7b
 @VelvetShadows22
 @VelvetDonTale
-@VelvetJusticeUS
 @VelvetVows-e1
 @VelvetChroniclestories
 @VelvetRegencyLove
