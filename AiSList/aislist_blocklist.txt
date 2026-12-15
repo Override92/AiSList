@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88197
+! Total Channels: 88187
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -889,7 +889,6 @@
 @gaylemccormick-r9g8v
 @littlepenguinmoments
 @fluffybabyanimals-r4j
-@zoorora
 @pinguzitos
 @cutepetshorts-u9t
 @pawsomepanic
@@ -22128,7 +22127,6 @@
 @dailyreckonin
 @itsmekirans
 @lanternroomstories-l6q
-@thislifedramaseries
 @clarasfoodstories
 @archivodelmundoyt
 @aicreatorlab-sv
@@ -29734,7 +29732,6 @@
 @Sophies-magictales
 @AfricanTalesBySam98
 @WesternTalesMemories
-@Africantalesbytheodora
 @MGFtales
 @WesternTales-f2h
 @calebsmarttales
@@ -50352,7 +50349,6 @@
 @Huntrix888music
 @TechScope-c7
 @SticklyTubeYT
-@GalactusHFY
 @VARGYRN
 @ancientsecrets111
 @MarineDogStories
@@ -80221,7 +80217,6 @@
 @BOOKSUMMARYFREE
 @TheGridTeacher
 @FatedChapters
-@TheGrimdarkChronicle
 @dainus_ai
 @LudzieiKosmici
 @%EB%B8%94%EB%A3%B8_AI
@@ -80261,7 +80256,6 @@
 @NocturnalNarratives-w4w
 @HeritageCowboyStories
 @mythologicalman5
-@NextChapterStories-512
 @NewTree12
 @WildTaleChronicles-u3d
 @THEG5ENTERTAINMENT
@@ -80270,7 +80264,6 @@
 @StoneEmpireAmbient
 @FrontierProposals
 @PhongNguyen-r8z5y
-@etherealarabiandusk
 @KSH_vickzzy
 @soulviquestories
 @MoruealaKingStory
@@ -80278,7 +80271,6 @@
 @MusicumTheater
 @DiamondHeartStories-7
 @ChronosRest
-@Palant%C3%ADrofMiddle-Earth
 @ShadowCreekCowboy
 @TheBuriedLedger1
 @SnugSnailAmbience
@@ -80306,8 +80298,6 @@
 @thewanderersfire
 @ApacheLegacy
 @AnimVeRseeX
-@AncientLoveWhispers
-@USADOCUMENTARY124
 @CowboyFlintdust
 @PrincessValue
 @JusticeAwakens98
