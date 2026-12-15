@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88477
+! Total Channels: 88467
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76775,24 +76775,14 @@
 @ChooseKindness-t6e
 @RevengeUnfolded-j5c
 @BlackCEOStories-l2d
-@CEORESPECT-c9f
-@EverKindStories-s4d
-@KindnessCornerStories-z8h
 @SunsetPorchStories-u3l
-@KindnessChronicles-z7y
 @KindnessMagic-o8z
 @StoriesDon-v3y
 @RippleOfKindness2-t6p
-@PowerRevealStories-j5b
 @shafiqsangivlog
-@BillionaireStories-w4z
-@SilverDiaries-n8n
-@TrueStoryCentral-j8j
 @StoryVerseEnglish-g7l
 @AnsuniKahaniyan-w4l
-@Filmnexa-y1g
 @VisionTitans-x1p
-@SohrabAlvi-f7t
 @WEALTHBOUND.official
 @LuxStories88
 @WhyWeThink-29
