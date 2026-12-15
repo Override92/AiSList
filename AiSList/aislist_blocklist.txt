@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88657
+! Total Channels: 88647
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -32970,7 +32970,6 @@
 @Tech-Talk-Today520
 @TechEvolveInsights
 @newteechnology
-@get_itemized
 @riderzone_2.0
 @TitanVeil-p2o
 @networkingtechnologies9922
@@ -73884,14 +73883,11 @@
 @IncompetenceExplained
 @deepframestudio44
 @3AMCrashCourse
-@02468_legnA
 @Mindspoke-m1k
-@BarelyEmployedGuy
 @AuraAiSongz
 @HhHh-n4h7i
 @pointgaming-x3e
 @WhyThough-n4r
-@stick-apex
 @THECURIOUSBLUEPRINT9
 @Crazyinsight-i9u
 @ThisisDrama-u6u
@@ -73949,7 +73945,6 @@
 @RetiredRides
 @joji_baiano
 @VESPER-SIGNAL-d6k
-@APHRODISIA07
 @AmberWoods-h5u
 @90sGangstaRap-d4s
 @BruceBlackburn-g7w
@@ -73957,15 +73952,11 @@
 @COSMICSPIRAL-c4y
 @CozyAutumnJazz-e4n
 @CozyJazzLounge-g4m
-@DXRKORGAVSM
-@EMBRSMusic
 @VintageStation-h9e
 @SynthwaveUniverse-n1x
 @Synthaxis-d2l
 @SoulFunkClub-o5c
 @NEOVARA-y5e
-@Eyvaz-Official
-@CLXMAX-ORG4SM
 @1994Dreams
 @333NightDrive
 @3Krass
@@ -74056,7 +74047,6 @@
 @Moon_Night_Heaven
 @MoonlitWonderer1
 @MysticDreamscapeHaven
-@NightCityBeats
 @NightwaveCity
 @NoctisStrings
 @NOCTURNA_SANCTUM
