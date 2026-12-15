@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88267
+! Total Channels: 88257
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -64489,7 +64489,6 @@
 @Byeol%EA%B0%80%EB%A3%A8
 @HowItBecomes-1
 @RiftOwl
-@TheAfrican.StoryVault
 @TECHGALAXY1.0
 @DeepSeaFilesTV
 @waitwhatchannelofficial
@@ -79475,7 +79474,6 @@
 @TASKIRA-y1q
 @MythosMind-o8b
 @BoredHistorian24
-@EarthDreamDocs
 @Deenstaars
 @Dreamxland
 @BehindtheElite
@@ -79513,20 +79511,17 @@
 @LoopyStoriesFV
 @WesternRiddles9
 @council-of-gods
-@Quivio2.0
 @Alurevlynn
 @AmericasWeirdJobs
 @4chanCentral
 @Empire_Rock_Music
 @RavenVerse-z5m
 @PrimalMind-90
-@NordicSerenity-r3x
 @AncientLens-u6p
 @AmericaTalentArena
 @Apachestoriess
 @TheDreamorian
 @WildWestReckoning01
-@thestoryanchor_tv
 @FateFeelings
 @Celtia_EDM
 @SweetGL-m4z
@@ -79569,7 +79564,6 @@
 @VeteransReunited-d9w
 @BehindThePhoto-c1d
 @glowylovestories
-@NoyonDatta2.0
 @HistoriaSinPrisa
 @StoriesofWealth-e98
 @AnnaStories-j8j
@@ -79608,10 +79602,7 @@
 @EmberSoulSessions
 @DustLegends00
 @JamSadique-l7e
-@WildWestGlory-f5b
 @WildWestHearts-b7d
-@GoldenHeartStories-i7e
-@EchoesBeyondTime-m5m
 @WithLoveNoahandEmma
 @FrozenSoulsStudio-YT
 @ShepherdGlowStories
@@ -79621,7 +79612,6 @@
 @YanisEconomy
 @Tinyfoxtales-k5l
 @LegendsoftheOldWest-h
-@WestforgeStories2.0
 @FrontierChroniclesStories
 @Keanuhumanity9C
 @CowboyStoryHouse
