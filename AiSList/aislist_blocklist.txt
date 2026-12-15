@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88037
+! Total Channels: 88027
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74314,7 +74314,6 @@
 @dreamforgefilms_official
 @VibhorAIfilms
 @pomepomepome2026
-@ChronosAIx
 @TheAIChef.
 @lifeonpixel
 @All_Tours
@@ -82640,7 +82639,6 @@
 @SimplyExplained-video
 @thenortherncalls
 @Neafolktales
-@Sweetheart-cDrama
 @HFYMyths-x4y
 @MabbysLove
 @NorseScholar
@@ -82695,7 +82693,6 @@
 @huvelygombaa
 @GAELENY
 @winfredceline
-@StarfarersInn
 @Grand-Slam-Gaming
 @DreamHarbor06
 @emiliaprimetv
@@ -82822,8 +82819,6 @@
 @ForgottenAmericanHistory-k3u
 @IronTide-c8j
 @DUNGG-o4y
-@NewParadox-m1i
-@TheAmericaWeKnew-f9d
 @True-Survival-Stories-y4q
 @UnveiledHistory-wbw
 @TheUntoldSide-k3q
@@ -82832,7 +82827,6 @@
 @YearsLaterStories
 @LowBidIron
 @PatmosArchive
-@BruceLeeWisdomStories
 @HumanitySupremacy
 @RoventisStories
 @DustinsWorldofStories
@@ -82951,7 +82945,6 @@
 @SubaruStories
 @BruceLeeLife-i8m
 @LexusCentral2026
-@MotorHistory24h
 @SamSullivanDogs
 @OldTales-YT
 @FarmCountryStories
@@ -83141,7 +83134,6 @@
 @TheLedgerFables
 @MrmohinMrmohin-n4r
 @BruceLeeinnerStories
-@bruceleelegacy.1
 @JamesMiller-p4y
 @HowDidWeGetHere-u5z
 @TheCelebrityVault-h7f
@@ -83374,7 +83366,6 @@
 @PlasmaHFY
 @QuasarHFY
 @NeutronHFY-z3w
-@CosmicSentinels
 @TERRAVYREHFY
 @GalaticHFYShortStories
 @AmericaInnovex
@@ -83428,7 +83419,6 @@
 @YanaClover
 @KJClinor
 @BigSaleTechs
-@KPLinoner
 @EcodeVerdade-v2u
 @VereditoCru
 @OmniVantage
