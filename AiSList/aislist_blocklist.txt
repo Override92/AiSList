@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88187
+! Total Channels: 88177
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -80311,7 +80311,6 @@
 @DieKatzenkiste
 @mythsofthenight
 @BloomWLWstories
-@OrcGirlSaga
 @Skald_Thunder
 @LegendsoftheWest-n6n
 @almahistorias-x7c
@@ -80339,10 +80338,8 @@
 @VowTwistsDrama
 @NovaDramas
 @daresuji3128
-@CommandHFY
 @BLs-Only
 @HFYSciFiSingularity
-@StarStus
 @Nmastories
 @thiegentlehistorian.4
 @Melodyblvd
@@ -80352,7 +80349,6 @@
 @SilentSpurCowboy
 @djonepacket
 @BoringGamerrr
-@candlelitstories-23
 @Quarverium
 @FamilySecrets-y5b
 @GoldenHeartStories-i1t
@@ -80371,7 +80367,6 @@
 @theweb_explainer
 @The-Discovery-Room1
 @MrPengu1
-@rajuofficialtelugu6032
 @BestiaryBreakdown
 @HiTechExplainedUSA
 @GarageGearDemystifiedd
@@ -80381,11 +80376,6 @@
 @RanchLifeLive
 @ValkyrHFY
 @lanternsound-z3u
-@MrArtist-n4f
-@BookZip-g9w
-@HyHy-v5m
-@A786-c4x
-@Drama_vib-v6u
 @stephanie-o4e6k
 @AmritKumar-t3v
 @SurvivingAmerica-v1w
