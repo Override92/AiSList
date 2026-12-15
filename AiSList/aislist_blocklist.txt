@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88297
+! Total Channels: 88287
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78971,12 +78971,6 @@
 @feralthronestories
 @CosmicFiction-s5l
 @SecretStories-n2o
-@GalacticApexHFY-q6i
-@PhuocTr%E1%BA%A7nH%E1%BB%AFu-n1u
-@HumanityAscendant-u9p
-@GalacticTalesHub-y2l
-@HFYStoryVault-s9c
-@HFYVanguard-t7t
 @themythkeeperhq
 @folktalekeeper
 @mythkeepertv
@@ -78990,24 +78984,20 @@
 @Adeptus.Lorekeeper
 @Midnight_Lorekeeper
 @TheOrcVowKeeper
-@TinyToonAdventures-e8h
 @HappyFarmSongs-l5c
 @otakuverse_hub-z5q
 @TheMasterofTheRings-s9z
-@TinyTalesBigAdventures-z4p
 @MovieStoryExplained-b7j
 @TheAutoWire
 @RestorationStories-j3x
 @BillionaireRomanceHub-l4n
 @DramaPulse-y4p
 @ReelLove-z8o
-@BenAndSam-q7u
 @MountainSecrets-x4x
 @SilentGodfather-u1x
 @Hoppy.Revenge.us22
 @Storyversetv-j1n
 @AyibaemiPrettyheart-q1y
-@FAITHFULNESS-b7o
 @Dinma-e1d
 @WhispersoftheAncestors-y7v
 @TheGriotsFire-m4f
