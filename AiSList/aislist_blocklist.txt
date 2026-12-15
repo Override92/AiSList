@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88277
+! Total Channels: 88267
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79252,7 +79252,6 @@
 @AlphaKingSecrets-g9p
 @Golden-Love-Stories-f8w
 @DeathworldChronicles-tv
-@DeathworldHumanTales
 @DeathworldSci-FiStory
 @DeathWorldDesigns
 @DeathworldHumans
@@ -79262,15 +79261,12 @@
 @Valkyrja-Calling
 @RavenNord_X
 @TorstenValhallaCyphers
-@epicmusicgo
 @Betonmischer-Hamburg
 @FreyaSkaldurYT
 @DRAUGHOLM
 @ZYPHANDRIUS
 @TheFinalLevel-x6i
 @StorylineAudio-h2t
-@jamalirlam-q6t
-@TrinhLe-k3m
 @OathofBlood-t3m
 @SecretsinSeconds-x5y
 @DramaCraft-c3t
@@ -79300,7 +79296,6 @@
 @tales2rutime
 @CrownBetrayalStories-t2g
 @FMSTORYHUB__2.0
-@RomanceBeyondTime
 @TheHFYArchiver
 @UntamedFrontierLove
 @DureQueen-w1b
@@ -79314,7 +79309,6 @@
 @OrdinaryOutOfTime
 @ColdMafiaBossStories
 @RRTExplainer-e5q
-@divinefavourtheophilus8661
 @BrightAffairsStories
 @MafiaStoriess
 @TwilightLantern2010
@@ -79336,7 +79330,6 @@
 @KindnessChronicles-t6x
 @thegentle_father
 @LunasLoveChronicles
-@EzraMoon97
 @tick-hunter-official
 @QuickSave-e2c
 @HFYWarlord
@@ -79387,7 +79380,6 @@
 @LanternsofArabia
 @travorwafula
 @AmaDoseVibes
-@CoolVibes-beats
 @AlfonePianoHub
 @ShinrinHarmony
 @TerraSoul01
@@ -79438,7 +79430,6 @@
 @TheOldWorldOrder
 @StoryDimension-k3o
 @ancienteartharchives-g7i
-@rootsnfolktaresbea
 @LanternVerse-r4q
 @thehumanandtime
 @HogwartsHistorianYT
@@ -79454,7 +79445,6 @@
 @ChroniclesofArda-x6b
 @StandFirmFacts
 @H.chronicle
-@CelticFantasyBGM-w2n
 @LoreofAeloria
 @Noxlurin
 @StorylineMoviesTV
