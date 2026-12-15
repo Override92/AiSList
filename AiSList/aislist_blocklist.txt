@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88697
+! Total Channels: 88687
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73319,7 +73319,6 @@
 @rhythmmotionzone
 @HFYNEXUSSTARBOUND9
 @HFYZeinth
-@GalacticHumanity18
 @HFY-Codex
 @HFYTerraVortex
 @OgdenBurstone
@@ -73336,10 +73335,8 @@
 @HistoriasSci-Fi-es7vf
 @HumanVerseHFY
 @HFYInfinity1
-@HumanidadSupremaHFY-f8
 @TerraRuge
 @OuterWorldTales
-@TheLostHumanRecords
 @GalaxyGirlsHFY
 @LostStarStories
 @Ironhfy-1
@@ -73350,10 +73347,8 @@
 @ZyphiraStarworld
 @TheAlienHeaven
 @DISTANTSCIFISTORIES
-@LilyParallelLove
 @HFYVastArchive
 @HFYGalacticHumans
-@IronStation
 @SecretGalaxyHFY
 @CosmicThroneTales
 @AlienStoriesHFY
@@ -73366,7 +73361,6 @@
 @Hfylegends-e1s
 @GalacticReckoning-1
 @ArthurEdward318
-@GalacticAlienStories26
 @EthansAlienArchives
 @MystoraStoriestoday
 @ginafay5103
@@ -73375,7 +73369,6 @@
 @Hfy-Rise
 @pooh10193
 @TheAlienGirlDiariesHfy
-@ApexBondTales
 @HFYSpaceTales
 @CosmicTerranTales
 @SpaceConquestHFY
@@ -73453,19 +73446,16 @@
 @Star-CrossedLogs
 @NyxterranHFY
 @TerravyrnHFY
-@Vexaltron
 @atlasofhabits
 @CrypticGrape
 @LegendBro-j8u
 @MidnightScience-l4g
 @TechUnpackedYT
-@GleefulReacts
 @behind_the_numbers_yt
 @StickManBoy989
 @WhatIfStoriesAnimated-i2j
 @CognitiveLab-2d
 @MapRoyale-u7w
-@GeoClashExtra
 @DuskmanStories
 @CurlyAsks
 @PipSimulates
