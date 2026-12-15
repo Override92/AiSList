@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88377
+! Total Channels: 88367
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78761,7 +78761,6 @@
 @VampireVelvetDevotion
 @VelvetShadows-l2y
 @VelvetVerdict-b8h
-@OrcVelvetChains
 @VelvetOvertureOrc
 @VelvetVibesOrchestra
 @VelvetVowsDrama-t3p
@@ -78775,7 +78774,6 @@
 @Mafiastorydecoded
 @WorkShopDecoded
 @DecodedDishes
-@ToolboxDecodedOfficial
 @SkyDdecoded
 @hfyuniversolusofono
 @el-ascenso-de-los-alienigenas
@@ -78810,10 +78808,8 @@
 @GalacticHorizons-c7z
 @DeathworlderTales-g7w
 @Tuy%E1%BB%81nNguy%E1%BB%85nV%C4%83n-c5d
-@HumanityUnleashed-u8k
 @%EB%8B%A4%ED%81%AC%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-y9r
 @GalacticVibes-o4u
-@CosmicCrucible-u2u
 @JamesSmith-c1h
 @countrymusicvibes4u
 @EDM_Galaxy
@@ -78824,7 +78820,6 @@
 @simpansitoys
 @AuraStories-l5g
 @HeartofABillionaire-w5i
-@BurningHeartsStories-b1y
 @VoicesandStories-s1u
 @FamilyTurningPoint-s4e
 @RedwoodChronicles-y3j
@@ -78839,7 +78834,6 @@
 @NarrativeNights-v3p
 @johnnguyen-j6j
 @Bedtimestories84-c7i
-@AlmasBondadosas-w1u
 @AncientEchoes-xw3wk
 @LaneMote-b7j
 @THUNDERMUSIC-p5d
@@ -78863,7 +78857,6 @@
 @UrbanWhisperStories-o3v
 @blakehunter-g9s
 @FrontPorchRadio-f2f
-@darkfrontiersounds-e5n
 @ViralCommentaryTV
 @Interspace-c7p
 @AnythingGoes-t9g
@@ -78882,13 +78875,10 @@
 @HeartStringsStories-e3b
 @WildWestRealStories-y5t
 @WhispersfromtheEast-k9e
-@UntamedHearts-v9e
-@LostStories-z5d
 @wildwestEnglishstories-k8y
 @FrontierStories-b7c
 @WesternEchoes1850
 @RealLifeStories-h9w
-@WildWestStories-d1j
 @KevinRiser-r2b
 @TheFrontierCompass-x5q
 @WildFrontierHearts-l4s
