@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87967
+! Total Channels: 87957
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -84835,7 +84835,6 @@
 @farxipicture
 @YumnaFairyLand
 @YorubaKids
-@FolkaraStudio
 @LamplightHistories
 @HistoricalLore-b9v
 @RhythmMozaic
@@ -84887,7 +84886,6 @@
 @MuratKipan
 @shmathsclasses
 @AtlasPointYT
-@Kids-Sphere-c9b
 @Night.dramaTV
 @digitaltipsarun
 @Short_Stories1993
@@ -84910,7 +84908,6 @@
 @ViperStories-f6x
 @CinematicHistoryTales
 @KingdomofAlphas
-@ZarasAudioRomance
 @Growedge-00K
 @ArchaicMental
 @officialsaliatmedia
@@ -84940,7 +84937,6 @@
 @Explainarium_Eng
 @GoldenMagical
 @abbansalkids
-@DamianjoKids
 @joecaptain254
 @BrokenPromisesStories-w1s
 @radix0222
@@ -84997,7 +84993,6 @@
 @WisdombyBuddha
 @brainmyths1220
 @AmericanOrigins220
-@Petrasfolktale
 @CowboySecretYT
 @WesternStoryVault-p5d
 @SpiritSparkHFY
@@ -85010,7 +85005,6 @@
 @AyeshaAizal-r7n
 @everydaytaxonomy
 @SpectraBLStories
-@OtomeRomanceClub
 @mafiashadowstories
 @SentinelCourt
 @SweetieDrama-q4u
@@ -85021,7 +85015,6 @@
 @driversden_tv
 @AlphaOmegaTales-j5s
 @samu698
-@NollywoodEraAnimations
 @TheWisdom_Jar
 @aistoriesbymano
 @MindoftheMystics
@@ -85082,7 +85075,6 @@
 @Literarykatha
 @rakrakanph
 @geraldfamily1307
-@BABBEEL
 @Snickletonkids
 @thewayofphilosophyedu
 @door_to_world
@@ -85094,7 +85086,6 @@
 @TheQuietHistoryt
 @RevengeMafia-666
 @hiddenconfessionspk
-@WhisperedTalesByKriz
 @WaterandFire.2026
 @AnimationLab123
 @mythiclopedia
@@ -85139,7 +85130,6 @@
 @DziedzictwoZiemskichWojownik%C3%B3w
 @HFYLoveHub
 @Onceuponavoice-v1g
-@SirraCricket
 @ImperiumCanon
 @funrushkidsfamily
 @novelsfmbook
