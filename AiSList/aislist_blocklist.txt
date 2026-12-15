@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88527
+! Total Channels: 88517
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76425,7 +76425,6 @@
 @alvinphilomac213
 @MoneyDisassembled
 @Frulique
-@PhilosophyFrames
 @PleH-j5y
 @IrieCultureCR
 @DreamReality-y3m
@@ -76465,7 +76464,6 @@
 @The.Meowcast
 @AADIVASI12K
 @AnilHembrom-h7r
-@bts_fart_on_haters_face
 @LightwaveEcho
 @CrispWaves
 @BtwoRF
@@ -76511,7 +76509,6 @@
 @justV5BES
 @NgonTinh119
 @afrosoulcover-d1l
-@ShortEntertainmentX
 @Melon_mint_a
 @MafiaCathedral
 @SheRoseStoriesS
@@ -76533,26 +76530,19 @@
 @Supernaturaldramas
 @beyondthepages-g6q
 @UgosStoryVault-l6u
-@RoyalLoveStories-q1r
 @BillionaireHearts-d3g
 @BeyondBetrayal-j8t
 @MillionaireDiaries-h8d
-@LuxuryLifestyleStories-p5f
-@BillionaireStorytime-b9j
 @BoundlessHearts-r9h
 @StoryWorld-n1d
-@millionairestories-s5f
 @BlackWaitressandBillionair-e5c
 @BlackQueenStories-blq
-@BeyondTheStory-h1v
 @WealthDestiny-x3w
 @DarkLoveSecrets-f1p
 @TrueHeartStories-f9e
 @TheHiddenEnding-g5i
-@BupStories-p3p
 @STORIESWEDONTTELL-m1q
 @DadsRevengeTales-m7p
-@VelvetRomanceStudio-p9c
 @MillionaireJourneys-b8t
 @BookRadiance-g2c
 @AlphaKingChronicles-e1fUS
