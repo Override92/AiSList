@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88707
+! Total Channels: 88697
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73198,16 +73198,12 @@
 @NewSci-FiStorys
 @StarboundHumanity-c2t
 @DramaKarmaFiles
-@Exovaryn
 @nguyendinh9775
-@GalacticEmergency
 @SilenceReckoningTales
 @AlienDefeatSci-if
 @DreadnoughtTalesHFY
-@StarvoltHFY
 @NexaVortexSci-Fi
 @OrbitalTerranTales
-@StarboundKinship
 @CosmicVanguardVault
 @choedpongy
 @EarthHiddenFleet
@@ -73230,7 +73226,6 @@
 @HFYGalaxyStoriesVideo
 @HumanityIsComing
 @CosmicConquerors0
-@hfyminhavampiraespacial
 @human.itybeyond
 @EarthReapers
 @BattleForgeHFY
@@ -73245,7 +73240,6 @@
 @LittleDrakenWorld
 @FarFromAverage
 @HFYPlanetfall
-@StarlightDragonStories
 @WildVanguardMyths
 @Echonoia
 @CosmicVanguardTales
@@ -73276,11 +73270,8 @@
 @HFYImmortals
 @Facc%C3%BC006
 @AfterSchoolReality
-@RightJanick
 @Sci-FiLegends77
-@HaribrokBrok
 @7aniasFilmzone
-@theparadoxreports
 @RelentlessBipeds
 @bucurpaliga
 @Elythekid52
@@ -73296,7 +73287,6 @@
 @Reinasdelanebulosa
 @ChicasC%C3%B3smicas
 @Sternenhafen0
-@SolarDreadnought
 @scifi-depth
 @HFYFighter
 @HFYFrontier1
