@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88747
+! Total Channels: 88737
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -58093,7 +58093,6 @@
 @TinySizzleAIShorts
 @doomdiapason
 @AIZ-n5w
-@LastShelter-r1y
 @B.C.-A.D.HeavyMetalChronicles
 @EduardoJRodriguez-t8y
 @thegeniusmoves
@@ -58135,7 +58134,6 @@
 @NaughtyTalesbyBala-p8w
 @HeavyMetalOrchestra
 @nebulifegame
-@oldamericahank
 @holdzofinance
 @HollywoodUntold-g4l
 @AfricanEpicTalesTV
@@ -72828,8 +72826,6 @@
 @MotoDecrypt
 @howgiantsstarted
 @ThePriceofEmpire-p1h
-@OrdersWithheld
-@VietnamSpecialOps
 @AutoReviewHub
 @Di%C3%A1rioAutom%C3%B3vel
 @ThrottleAndRoast
@@ -72929,7 +72925,6 @@
 @DeathworldChronicles-n2i
 @TheHumanChronicles-f4r
 @HumanFleetChronicles
-@HFYDeathworldChronicles
 @TheTerraChronicles-f4c
 @NovaheartChronicles
 @GalacticWarChronicles-m5b
@@ -72944,16 +72939,12 @@
 @HFYGalaxyChronicles
 @AlienLoveChronicles-h2y
 @DeathworldDominion-z3w
-@DeathworldDominion-f3y
 @DeathworldRising-d9m
-@HFYDeathworldRising
 @DeathworlderDominion
 @Class12Deathworld
 @DeathworlderNexusHfy
 @DeathworldDaughterHFY
 @DeathworldInfinity
-@DeathworldAcademy
-@DeathworlderElite
 @DeathworlderSaga
 @DeathworldX
 @DeepVoidEchoes
@@ -72989,7 +72980,6 @@
 @BeKindStories-z1k
 @EarthBornHFY-g2h
 @GalacticQueens-o9t
-@SciFiAiStories-c9x
 @HFYTALES_f9p
 @TheHumanSideOfEverything-w5s
 @HFYREDDITSTORIE-m1d
