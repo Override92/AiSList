@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88257
+! Total Channels: 88247
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -79613,7 +79613,6 @@
 @Tinyfoxtales-k5l
 @LegendsoftheOldWest-h
 @FrontierChroniclesStories
-@Keanuhumanity9C
 @CowboyStoryHouse
 @TheUntamedWestStories
 @Western-Chronicles-WC
@@ -79622,15 +79621,12 @@
 @LegendsBackToLife
 @TheForgottenGunslinger
 @Nextmindstories.912
-@mr_ms_creator
 @AiNinja-l8i
 @SabDesigns
 @Anyone2006
 @TechNaydu
 @CozyGhibli1
 @mrofficial1-b9n
-@sibghah.creations
-@NicheEngine
 @aisunnyy
 @VeggieFriends2209
 @AITuneCraft
@@ -79646,15 +79642,12 @@
 @Aisabjibazar
 @GROWINGGOLU
 @arishaipro
-@MeriAIDramaStories
 @roiseyt
 @aimanstoryworld
 @CampfireLoreWithDonQuixote
 @Firelight_Chronicles
 @firelightdreams03
-@Mr_GautamT
 @SujonsLab
-@riteshbhai98023
 @BalmukundRaj-y1s5s
 @floraexplained-w5z
 @MariusKiss-z3o
@@ -79680,7 +79673,6 @@
 @HeartsHorizons
 @FORTUNEWESTERNMOVIES1
 @princessstoryfm
-@UpYTsetting_pro
 @TechRaushan2.1
 @UnlockedAISolopreneur
 @TechVikasHelp
@@ -79700,10 +79692,8 @@
 @BetrayalVerdictsus
 @Style_Connection
 @HiddenLegacy9903
-@KarmaDiaries-n7n
 @TrueCrimeDispatchh
 @Eachexplained-e9z
-@NoBudgetPsychology-s7v
 @daveexplainstech-y1c
 @Dolphina-l3n
 @SilverVitality-j5u
