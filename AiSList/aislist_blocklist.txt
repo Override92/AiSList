@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88217
+! Total Channels: 88207
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -9053,7 +9053,6 @@
 @SoftMagic_AI
 @JoJoAi_Visual_Zone
 @aibabyzone07
-@MeltyASMR2
 @littlefoodies87
 @roy_cassette
 @zapiwala
@@ -9071,7 +9070,6 @@
 @HFYUniverse-p8u
 @FeuergeistHFY
 @tinyrealmshistory
-@Neon_Aliens
 @scifi.diaries
 @SC-iFiFutureWar-x6w
 @NeonAlieni
@@ -10667,7 +10665,6 @@
 @BritishManors
 @BiografiasIrrelevantes
 @Thegildedtrace
-@WhatRemains-11
 @yourmusictherapy-v4q
 @interdimensionalbasiccable
 @nimbo_moments
@@ -36031,7 +36028,6 @@
 @FatedQueenDrama
 @AxiomTale1
 @AsherUncovers
-@Ifscenes
 @RunawayPOV
 @WhatIfThat-c6e
 @Wild_Instinct-MVP
@@ -79875,7 +79871,6 @@
 @AstraOrchestral
 @OrchestraVibes14
 @UbuntuVoicesChoir-r1y
-@AfricanMoonlightStories-u8x
 @TalesofAfricanstories-m62
 @NnajioforOnyedika-x4m
 @DreamIgniters-d8o
@@ -79887,7 +79882,6 @@
 @DivineDrowsing
 @HFYGalacticTales-r8h
 @AsadHussain-n9j
-@NebulaNarratives-v4p
 @TerranApex-v3z
 @MafiaBossStories-q9d
 @LoveStoryLounge-n9s
@@ -79898,7 +79892,6 @@
 @DarkHistories6868
 @JitendraSingh-n8e2s
 @MowerYard
-@universeenergy-999
 @Wisdomliteraturre
 @ScarletInvestigates
 @GrimDarkLibraryMusic
@@ -79986,7 +79979,6 @@
 @SingleDadMafiaStories
 @VampireKingRomance
 @TheDonDaries
-@Talesbypb
 @CosmicCampfire-w6l
 @CourbesSombres
 @EchoesofMystery21
@@ -79996,8 +79988,6 @@
 @SecretVoice-h2n
 @TalesofaMafiaLord
 @echoreaads
-@DramaLinenDiaries
-@MafiaStoriesbyAdam
 @StoryHaven-us
 @SpinNova-c5w
 @SkeletonAILab
