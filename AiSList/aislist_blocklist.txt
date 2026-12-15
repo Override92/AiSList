@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88367
+! Total Channels: 88357
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -53179,7 +53179,6 @@
 @WaltBrandt
 @xv_aifruitdramas
 @TheLionReturns-up
-@AiFruitSalad
 @KenzoFinace
 @ivadoesai
 @BuildInSecondsss
@@ -78879,27 +78878,18 @@
 @FrontierStories-b7c
 @WesternEchoes1850
 @RealLifeStories-h9w
-@KevinRiser-r2b
-@TheFrontierCompass-x5q
-@WildFrontierHearts-l4s
 @kindnesshub-i1n
 @MiniMoralStories-f8h
 @KFamily-b4b
 @Cartoonstory-w2l8x
-@TinyFactWorld-z1w
 @MuntahaSaeed-f6k
 @PopiKids-y2z
 @AnVikidunia-x2q
-@FacelessToFamousAnimation
 @ElSalvajeOeste-k5t
-@StoryLoop88-g4c
 @DusTrail-c9g
-@%EC%9D%B4%EB%AF%B8%EB%B3%B5-n8l
 @%EC%9D%B4%EC%A2%85%EA%B8%B8-e7e
 @%EC%A7%80%ED%98%9C%EB%A1%9C%EC%9A%B4%EC%88%B2%EA%B8%B8-h8p
-@%ED%95%9C%EC%98%81%EB%A7%8C-d4l
 @%EB%93%9C%EB%9D%BC%EB%A7%88%EA%B7%B9%EC%9E%A5-x9n
-@ZyloraStories-o5g
 @ZuluPraise-b6y
 @THEG-d6x
 @THEG-t8z
