@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88287
+! Total Channels: 88277
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -78999,11 +78999,9 @@
 @Storyversetv-j1n
 @AyibaemiPrettyheart-q1y
 @Dinma-e1d
-@WhispersoftheAncestors-y7v
 @TheGriotsFire-m4f
 @ToheebAdewale-jr8ut
 @Oma-k7s
-@BelieveAchieve-p7p
 @RiseFromZero-v5c
 @PrimeStoriesStudio-x3t
 @EnterTainee-c1x
@@ -79051,7 +79049,6 @@
 @NightFrameCinema
 @CartoonWorldTV-007
 @Hfygalaxytales-z7s
-@DukoriaStories
 @HearthstoneStories-d8t
 @DukeRomanceStudio
 @lifevibes-s4m
@@ -79101,7 +79098,6 @@
 @%ED%95%9C%EA%B5%AD%EB%89%B4%EC%8A%A4-w6d
 @SharpBeaveer
 @TurfandTools-r4q
-@Truck_Nama1o5
 @PlateauOfPlato
 @TheAussieMotorist
 @AtlasModernMyth
@@ -79162,7 +79158,6 @@
 @LuxeWhisper-q3q
 @NyaboStories
 @SmartAIKahani
-@WaitressLoveStories
 @AttheFiresideYT
 @BarryHistoryHub
 @RichHeartsChronicles
@@ -79206,7 +79201,6 @@
 @Click_Movies_2
 @SovereignBossStories
 @PlatinumPages
-@MoonlightStories1212
 @Cinorix-w6h
 @AnimatedFlixStudio
 @ManhwaUniversz
@@ -79215,7 +79209,6 @@
 @ChicShortDrama
 @Mr.LucyStories
 @%E5%B0%8F%E7%94%9C%E6%95%85%E4%BA%8B-y8p
-@khanhle-z6s7e
 @LanLe-ch8vl
 @HFYStoryVault-o2p
 @AlienHFY-d9v
@@ -79244,7 +79237,6 @@
 @Midnight-Narrate
 @NightfallHistory-YT
 @BlackRoom-b3u
-@CosmicHorizons-o6l
 @TartarusSymphonia
 @DrowsyDiscovery
 @DreamHarbor-u9f
@@ -79256,11 +79248,9 @@
 @HeartfeltRomanceStories-j8l
 @EarthbornWarriors-p6s
 @LunasDestiny-h1y
-@TheHeartsLibrary-m6j
 @ReelDramaRoom-f2b
 @AlphaKingSecrets-g9p
 @Golden-Love-Stories-f8w
-@TheHumanSaga-q9m
 @DeathworldChronicles-tv
 @DeathworldHumanTales
 @DeathworldSci-FiStory
