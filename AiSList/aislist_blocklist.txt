@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88097
+! Total Channels: 88087
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -5197,7 +5197,6 @@
 @CNV-News-1
 @SimplebutSurprising
 @KolaDepth
-@CurrencyMatrix
 @Unfolded_Finance
 @NavyClash
 @SoldiersofValor
@@ -21222,7 +21221,6 @@
 @TimelessGlimpse
 @ai_immersive
 @SuboptimusPOV
-@asmar-5bj
 @moneyuntold_786
 @TheHistoryPortall
 @Suhanisolanki-c5w
@@ -24506,7 +24504,6 @@
 @mrbeaztwood
 @raymondsoy
 @hardearnedwealth
-@histrome
 @ptydrama
 @zippyzoo_lolo
 @buzztatler
@@ -30553,7 +30550,6 @@
 @rickyexplainsit
 @OddlyHumanExplained
 @iceageexplainer
-@WickExplains
 @OriginoraExplains
 @HowItActuallyWorksAI
 @F1ProExplained
@@ -56299,7 +56295,6 @@
 @FantasyGhibliStudio
 @Tinytadka199
 @VillageCookingAiStudio
-@Brahvion
 @meowchef23
 @Aichefstudiowithlove
 @ifwht
@@ -73685,7 +73680,6 @@
 @pricesofia2681
 @NotThePostcard
 @Mysterious5s
-@ZeroToEmpire-e2u
 @OpenTech-q3t
 @Legendares-Schwert
 @lofi_ghar01
@@ -81506,9 +81500,7 @@
 @MythologyOriginss
 @PastfallYouTube
 @Valuntoldstories
-@BloomLoveChannelyj
 @HistoryToYawnTo
-@TheIronTavern9Z
 @Urduhindistories695
 @AfricanTaleswithLois
 @AtlasExplainedChannel
@@ -81552,7 +81544,6 @@
 @LifeChoesStories
 @SectorExplain
 @Feravoxx
-@Africanstories111
 @AfricanFireside
 @TheHFYDefender
 @BackboneStories-b
@@ -81593,7 +81584,6 @@
 @AfricanFolktalesTV
 @YourAfroEyeTv
 @NichiAfrica
-@AFRICANSTORIESANDFOLKLORES
 @Africanstroybypff
 @AfricanTalesByBroDivine
 @Africanstories-By-Tay
