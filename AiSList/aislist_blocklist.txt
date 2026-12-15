@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88567
+! Total Channels: 88557
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -75824,7 +75824,6 @@
 @GoldenEraSound-r5b
 @zezomusici
 @TinkerPixelLab
-@the_aireview
 @Melodriftt__official
 @MethodMap
 @KidzorioFun
@@ -75857,7 +75856,6 @@
 @if_thissong
 @nunya-hq
 @Yucred_Music
-@VIBEVERSETV-k5w
 @ALLIECRUZAI
 @Neuro_elephant
 @Zoe00-v2g
@@ -75879,13 +75877,11 @@
 @StoneblightStories
 @ToshThomas
 @oldjapanuntold
-@%EC%8B%A0%ED%98%9C%EA%B7%BC-x4h
 @VioletAlienHFYStories
 @RustandRuin99
 @WhyAmericaIsBuiltThisWay
 @GalacticStoryVault-e8v
 @DragonBoundStories-y8q
-@%EC%B5%9C%EB%8C%80%EC%A3%BC-q1e
 @Mintimals
 @baby_ai73
 @GreywolfChronicles
@@ -75900,7 +75896,6 @@
 @WendyNwosu
 @theaidramahub
 @TearsAmongStars
-@DIARAFLIMSTV
 @krishanverma60734
 @DreamyNights06
 @K-FunStories
@@ -75978,7 +75973,6 @@
 @WesternWhispers09
 @HFYSentinel
 @HushfirePage
-@AkIslamicworld2025
 @%EC%9D%80%ED%99%94%EC%A0%95-g1c
 @MagicCarpetStories_IE
 @StoryverseVault-y9j
@@ -76005,7 +75999,6 @@
 @Epic-StoryVault
 @Myths_Melodies
 @TheHypeCheck-u1d
-@whisperswithinASMR
 @die-mon
 @LinasCampfirefolktaleszT
 @DimonDigital
@@ -76021,7 +76014,6 @@
 @Peaceful-t2c
 @UnintentionalASMREquipment
 @TheSimpleWhyTv
-@copiedtales001
 @JackTalksBackk
 @badshah89-y7p
 @TinyCurators
@@ -76068,7 +76060,6 @@
 @OcelaOhe%C5%88
 @VeilleduLore-FR
 @KiwiKidsWorld
-@LOVERSROCKVSROOTSREGGAE
 @onuelcreates
 @gadgetscorner00
 @Hv%C4%9Bzdn%C3%BDVzdor
@@ -76138,7 +76129,6 @@
 @FantasyStory_xyz
 @HFYIronstar
 @GoldenFrontierLegends
-@LunorixChronicles3
 @blobsessionstories
 @KADFLIX
 @WhispersofLoveLB
