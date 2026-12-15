@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88537
+! Total Channels: 88527
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76269,7 +76269,6 @@
 @TheCatFu
 @nrxry71
 @NullProtocol-dj
-@SunsetOutlaws-i2q
 @TheBookDoorMaiden
 @HogwartsReborn-n8k
 @PeacefulPulse-v5j
@@ -76278,7 +76277,6 @@
 @Veexora
 @azizxon-j2g
 @SatisfyASMR88
-@BhojpuriSadAiMusic
 @BabuzAiBeats
 @FoodBlissASMR
 @Melty_ASMRG_lazeGo
@@ -76319,7 +76317,6 @@
 @GalacticDefiance-q2z
 @MafiaLoveStories-h8r
 @MR-clips-x7g
-@RoyalLore-q7j
 @VelvetPromises-k8m
 @navegarhistorico
 @TheOtherName-w9b
@@ -76332,7 +76329,6 @@
 @EpicMyths-t3t
 @LifetimeStories-g4y
 @ToonKittens-f1e
-@zestanimate-l2b
 @oceanwonders12-m3s
 @AnimalHouseOfficial-c3c
 @AIPetStories-d2v
@@ -76350,7 +76346,6 @@
 @CascadiaCrossing
 @ScriptureScreen-c7l
 @SweetKarmaStories-e9s
-@LegacyUnderFire-w7q
 @LatchkeyYears
 @THESTORYROOM-c9v
 @DarkPsychology-2m
@@ -76366,11 +76361,9 @@
 @DreadWaveStudio
 @SpiritconnectSongs
 @auretune
-@NewBTSSong
 @CelestialDreamsMusic
 @WesternXFDAa
 @juliacutASMR
-@Infinitemediasound
 @LSoulTune
 @Freak-Arts
 @newfuturemusicnow
@@ -76395,15 +76388,12 @@
 @delnawazmusic1
 @seeparallax
 @Deedras-studio
-@mxmaya1
 @JoharSanthaliStudio
 @MomMomTv1
 @CalmAuraAsmr_360
 @NewSparkClips
 @VividASMR0_0
-@aihypnosisasmr
 @TheHumanDirector
-@santhaliaudiolab
 @MindCrafting-AI
 @KB011-n3q
 @MiniMoment-TV
