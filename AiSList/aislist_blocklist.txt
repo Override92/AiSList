@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88727
+! Total Channels: 88717
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73081,7 +73081,6 @@
 @AlienHumanStoriesChannelUS
 @RichHabitsPOV-t2k
 @%E5%A5%BD%E8%BF%90%E5%89%A7%E5%9C%BA-w3p
-@%EC%B1%84%EC%9C%A0%EC%B2%A0-m1z
 @HFYStellarStories-f3k
 @SolomonSmith-q2t
 @LastBattleshipHFY
@@ -73108,12 +73107,10 @@
 @creecher96
 @LunariAlienLegends
 @TerranStormfront
-@barusenov
 @EarthAvengers
 @LaGalaxiaC%C3%B3smica
 @TerranBattleArchives
 @GalacticPrincessTales
-@TerranSignalHFY
 @HFYCosmicSpace
 @NeedleDominic
 @HerFinalCommand
@@ -73125,12 +73122,10 @@
 @DarkCosmosHFY
 @ConsejoEstelarHFY
 @ReinadelVac%C3%ADo
-@GalacticKindnessStories
 @ManSnowsnow
 @fiuzas
 @DarkHumanityHFY1
 @HFYHumanityUnwritten
-@XytheraHFY
 @AbbyssHistoria
 @HFYFrontlines
 @kamivogelsanger
@@ -73142,12 +73137,10 @@
 @HFYFinalWarning
 @HumanityUnleashedHQ
 @AlienIndustrialComplex
-@BeutlerShafer
 @mimzo-d7j
 @imhere1122
 @Cosmic-Kindness_Tales
 @ZyvaraAlienTales
-@TheTerranEnigma
 @hfystorybox
 @AscendantSaga.11
 @StarboundStoriesYT
@@ -73159,10 +73152,8 @@
 @BeyondThePlotFiction
 @DarkstarHFY
 @earthbornempire
-@Xenovaryn
 @StarlightSci-FiStories
 @LoveBeyondEarthUS
-@HFYInfiniteWorlds
 @voidsenate
 @TerranSkyforge
 @HFYChronovex
@@ -73171,7 +73162,6 @@
 @AlienStoriesT
 @Sci-FiGirlsHFY
 @TheForbiddenTerrans
-@KindnessAmongStars
 @HFYSuprema
 @HFYMiVampiraEspacial
 @VelmiraHFY
