@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88047
+! Total Channels: 88037
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -12054,7 +12054,6 @@
 @RastenburgProductions
 @parodytrailerSG
 @ranking.menace
-@Fed_Up_Podcast
 @BigfootFeed
 @WW2DecodedChannel
 @zaneistheone
@@ -82192,7 +82191,6 @@
 @GrandmotherOldStory_US
 @RoyalShoutDowns
 @BLDreamVerse-h2d
-@AncientEgyptFantasy
 @HienNguyenthi-il8qr
 @spongebuck1004
 @SunshineBLStories
@@ -82222,7 +82220,6 @@
 @Ifyscreativepen
 @GalaxyShatterers
 @Mythicloretv
-@RedditHFYStoriesYT
 @trendingcrimestories
 @alphasvault
 @BensFrontierChronicles
@@ -82238,7 +82235,6 @@
 @OrcWhisperedHearts
 @VintageShortFlick
 @HFYSciFiCore
-@Regencyhearts-e9j
 @ScaredPotter
 @regencyromance
 @sonaleeroykarmakar
@@ -82253,7 +82249,6 @@
 @AfterMoonNostalgia
 @historyincognito
 @FrontierHearts-l2t
-@CowboyChronicles-t3q
 @RhymeyStoriesHFY
 @StoriesWithIfy
 @gameofaithrones
@@ -82279,7 +82274,6 @@
 @SiyahIshq
 @simishconiyev6858
 @yourGLgirlfriends
-@WildAnimalStories-bot
 @TheXenowarsArchive
 @MIDNIGHTSEOULSTORIES
 @theMafiasDesireo2d
@@ -82349,7 +82343,6 @@
 @HateSparksLove
 @ChronosNights
 @manusingh6143
-@FarmerLifeStories-43df
 @Regency-romance-story
 @TheWestEternalLove
 @ASMRTokyoLab
@@ -82441,7 +82434,6 @@
 @OriginalGrooveVault
 @Overlooked-No-More
 @Midnight_Historian-1
-@johnnytales1
 @boundlessechoes_us
 @Mr.AshfordStories
 @MysteriesReclaimed
@@ -82467,7 +82459,6 @@
 @storieswithaheart01
 @StormRats2026
 @Lovefantasyaudiobooks
-@LIFTEDSTORIESS
 @GalaktycznaPot%C4%99gaLudzi
 @BedtimeMonk
 @LovableMafiaBossStory
@@ -82510,7 +82501,6 @@
 @UNK-CRIMSONCHRONICLES
 @theplaindeep
 @Noxnote
-@kevinkevin6487
 @SagaFolkStoriesus
 @abedsonia
 @BLUnveiled1
