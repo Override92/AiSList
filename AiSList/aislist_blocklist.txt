@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88027
+! Total Channels: 88017
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -74559,7 +74559,6 @@
 @ats_ats_ai
 @ETH-%E9%87%8F%E5%8C%96%E4%BA%A4%E6%98%93%E9%99%88%E8%87%A3%E8%AF%9A
 @JeremyGoninweb
-@saku_bass745
 @preetamchhetrivlog7306
 @REVENUSIA.
 @TheHourglassAI
@@ -74627,11 +74626,9 @@
 @LowPoly-Whatifs
 @WhatIfArea
 @nothinginsane7219
-@CorporateFirewall-z5s
 @TheSoloCodex-f8p
 @TipsTricks-e7o
 @AnimeinRealLifeAI
-@MSNB1234-c4t
 @lowkeymediafeeds
 @FunnyPawsTV123
 @alexlane100
@@ -83420,7 +83417,6 @@
 @KJClinor
 @BigSaleTechs
 @EcodeVerdade-v2u
-@VereditoCru
 @OmniVantage
 @LentedePlatina
 @TheOffGridFiles
@@ -83670,7 +83666,6 @@
 @ElectroTech581
 @YJAtlas
 @RemindMeAgainTV
-@SQUATSYT
 @MilitaryRated
 @LeoFindsOut
 @BritanniaEngineered
@@ -83718,7 +83713,6 @@
 @Velvet.miniDrama
 @VelvetRevenge-j4r
 @TheVelvetRose-c3t
-@VelvetMafiaRevenge-ktt
 @VelvetStories-x1p
 @VelvetMercy-n2z
 @DarkVelvetMafia-e5f
@@ -83736,9 +83730,7 @@
 @VelvetTears.us22
 @VelvetReckoning-t6v
 @VelvetCrownTales
-@VelvetMovies-x5z
 @HerDrama-b1u
-@Velvet-Stories-r8s
 @VelvetMidnightJazz-o1g
 @VelvetPlotDrama-p2o
 @VelvetCoffeeCorner
@@ -83765,7 +83757,6 @@
 @Moneyfiles-x4d
 @VelvetNocturne1992
 @velvetamapianolounge
-@thevelvetnotejazz
 @VelvetRank
 @TheVelvetFunk
 @VelvetJH
@@ -83787,7 +83778,6 @@
 @velvetjazzhaven-m8s
 @VelvetLatinSession
 @VelvetLantern2
-@GloomVelvet
 @VelvetGuitarSoul
 @VelvetTrapDocs
 @thevelvetrealm-you
