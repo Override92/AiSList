@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88587
+! Total Channels: 88577
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -75082,9 +75082,6 @@
 @SnugAsABugSleepStory
 @NoSleepTunes-sessions
 @TheSleepy_Historian
-@spacesleepchannel
-@TheSleepyWonders
-@ScienceStudySleep
 @SleepAIOfficial
 @good_sleep_stories
 @PeacefulSleep-o6w
@@ -75294,7 +75291,6 @@
 @lunera_sleep
 @SleepyGTALore
 @niloria-sleep
-@TheSleepyUniverseChannel
 @SleeptotheEpicsRelaxingStory
 @TheSleeplessStoryteller
 @MythsstoSleep
@@ -75482,7 +75478,6 @@
 @factohistory-p2s
 @HushHistories-sleeping
 @SleeptaleHistories
-@ScienceForSleep-channel
 @SleepyEmpireChronicles
 @SleeplessExploration
 @CresseliaSleeps
@@ -75517,7 +75512,6 @@
 @Skyrimsleepstories
 @SledgehammerSciFi
 @SleepyEgypt
-@SciencetoFallAsleep-1411
 @BORINGHISTORYSLEEP-s4g
 @SleepytimeChronicles68
 @ancientslegends
@@ -75541,7 +75535,6 @@
 @RealmsOfSleep
 @WhereEmpiresSleepYT
 @Henryhistoryforsleep
-@HAPPYKIDSLEARNINGACADEMY
 @thesleepyyesteryeararchive
 @destiversestudios
 @AbasifrekeGoodnews-s5l
@@ -75555,14 +75548,11 @@
 @AfricanGrandmaStories
 @AfricanStoryDiaries
 @dailylifecat-g5d
-@africanfolktalesbyemmy
 @Scriptlessness
-@OmolayoAITv
 @brownCalabashTales
 @ElricStudioFilm
 @Anneepicfilms
 @evermoredramahub
-@Zavira_Movies
 @ZamaniFilms
 @Aistoryplug
 @AfroTalesBeats
