@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88497
+! Total Channels: 88487
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76756,22 +76756,12 @@
 @Dr.Samuel.Chronicle-i8u
 @TwistUncovered-q2s
 @HeartBloomStudio-m4c
-@EmpireHeartsStories-lmh
 @HiddenBillionaire-f2c
 @MidnightStories-o5v
-@SoulStories-d5r
 @ZerotoHeroDrama-u6v
 @KindnessHub-z7e
-@SoulofTomorrow-y7o
-@AdeyemiBukola-l1z
 @Beneaththesurface-f2z
-@LuxuryLifeStories-o6i
 @LoveRecap-w9y
-@LuxuryEmpire-t1b
-@AncestralWhispers-m1c
-@ShatteredObsessionTales
-@MidnightDiamondStories-b5z
-@LoveFlashStories-q9w
 @redditscreenn
 @KindnessEchoes-i9f
 @StoryVerseTales-y4c
