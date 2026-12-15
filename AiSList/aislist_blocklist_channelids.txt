@@ -3,7 +3,7 @@
 ! Description: YouTube channel IDs of all channels on the AISList blocklist
 ! Homepage: https://aisloplist.com
 ! License: CC BY-NC 4.0
-! Last Modified: 2026-12-14
+! Last Modified: 2026-12-15
 !
 ! This list contains the channel IDs of all channels on the AISList blocklist.
 ! Channel IDs never change, so they keep matching after a channel changes its handle.
@@ -15,7 +15,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 83491 (unique channel IDs)
+! Total Channels: 83485 (unique channel IDs)
 ! Entries:
 UC---VSS6clgbT9mXRPqzzZA
 UC--0UqGwM7yRxGwoWVLIOwA
@@ -3943,7 +3943,6 @@ UC1u-xU3hgezNW1JvfwPm0Qw
 UC1u0ejI87UEPOAdtnxGcprw
 UC1u2R61kRxVik8zdxvxa0eg
 UC1u3EwbeZhUB1WHnfF7KeOQ
-UC1u7ZIkcNFttQQhtK3N38fg
 UC1u8gDtR9c-jHt0p2XRJ1Fw
 UC1uHR3AvQwr8qEbbTippOqA
 UC1uHWASPvuE6xIryoqLMd0g
@@ -5963,7 +5962,6 @@ UC3SzO0MH6OrJdZJYz3pHopw
 UC3SzUr_OTB5ZTzaWTb1BNAQ
 UC3T-UZPeitUTUx8LYvGaGQA
 UC3T0f3kPCjw9HDAErgc8yaw
-UC3T2y8mdZHDZEHMutkH4U6w
 UC3T3AGB_mEd-hQ87Qd7kgPg
 UC3TFNTqArzruaHCKlKpDHOw
 UC3TH8exq3mZ8AMJv4wX1QyA
@@ -36435,7 +36433,6 @@ UCQdU_nXaKAb-HmR8Z8PbLyQ
 UCQdbb8PgILt9ywiR0ox7nLg
 UCQdcTVOaDKdzG4nDZrttTOQ
 UCQdemJxRWNNsggJzL6cahEA
-UCQdhO2lnu_XCXuPYFm10DNA
 UCQdnOAT4-WpWMgsvQ-ILEyQ
 UCQdq2sRxmVGUmJvOeHx_vFw
 UCQdwCEyLz5eDe5JcpXQiZPg
@@ -41228,7 +41225,6 @@ UCUJDtBhwj-dVFFs3UZBJSRA
 UCUJEwoskhlnp0mcFWD3NrbQ
 UCUJFJIO5mlzgZA9yXcq6-rA
 UCUJIu8TMQPfL2Hp9bV297nQ
-UCUJJ9_jBJvG7brAwIaMbXmA
 UCUJJMadsFUXSG7JjfqdOZDQ
 UCUJL-0axuNGzcAlbXCDGtXQ
 UCUJO4X81r8Q_X4qdWEanpxA
@@ -44004,7 +44000,6 @@ UCWPtupM6XqUo-CjKwrivQmw
 UCWPvVgaI9nXulV3q7EtugTA
 UCWPwSfjRlpMZz8-y2W4JfbQ
 UCWPzaZsfJoAmWgc5RxsxOUg
-UCWQ3IChv4FsvK6ED4Fy8dSA
 UCWQ9iFpJJGxlLhrqzxgd3eA
 UCWQA4bQidJMFH3odS-RGEyA
 UCWQCocb7iJ_8NuEA67JOubA
@@ -64493,7 +64488,6 @@ UClEE3gFo0mWeK0EltSXizEQ
 UClEIsx9wf_Q7HndB6mFn0tA
 UClELZKYGjIuASXNkJJ5EhXw
 UClEP2qmSN-ox5roB8fGflAg
-UClEWuBs73UxL-7v51KfH33Q
 UClEX74KjV5WTpVRSWI6m31w
 UClEZqjwYLISq7sPeTCSecQg
 UClEas1DNolU2yoqeAvsR-Xw
