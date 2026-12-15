@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87897
+! Total Channels: 87887
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -85793,7 +85793,6 @@
 @BabaBeatClub
 @HardcoreShortFlix
 @Zenvora-p8k
-@ArdentEpicFolktalkes
 @TheromaxTracks
 @HistoryBay
 @TheLoreMatrix07
@@ -85814,7 +85813,6 @@
 @AnnalsOfWar
 @kickersmusic7188
 @StarlumeDreams
-@HopeinGod.03
 @THEG_VIEW
 @WhiteMoonDramas
 @yawninghistorian
@@ -85870,7 +85868,6 @@
 @Gladisonus
 @NayaVibes
 @breakEven-m8n
-@KatesAnimalKingdom
 @MzansiStorytime
 @HamivAnimation
 @ApexXenodragon
@@ -85911,7 +85908,6 @@
 @Wall_llas
 @OST_REBIRTH
 @CountryHarmonyRadio
-@ItsRambol_VA
 @PrehistoricPeteTV
 @BasketballYoungDaddy
 @MagicDrumKiddies
@@ -85932,7 +85928,6 @@
 @TheYawnicles
 @BurmeseReggaeChannel
 @AishiiAiVT
-@KL008-u7s
 @theeweheritage
 @BuddhismPathways1
 @VendettaFleetHFY
@@ -85940,7 +85935,6 @@
 @DavidEchi-u8y
 @RagnarShield
 @glotyhistory
-@freeaudiobooksfull
 @Somnus-Sagas
 @DramaPudding-k4b
 @mysteryclass
@@ -85951,7 +85945,6 @@
 @KStoriesHealing
 @mitsstories
 @Dilkikahanian2026
-@onwuchekwachukwudi4019
 @WersiMusic
 @screenifypictures
 @chenlinlin8330
@@ -86011,7 +86004,6 @@
 @WesternRomance-v5k
 @NaomisFeralStories
 @EchoesoftheGreatNile
-@LightfallInn
 @besthindistories4050
 @TribalCalmSounds
 @MichaelStroudhistory
@@ -86021,13 +86013,11 @@
 @WILDLIFE_POV2
 @bd_storyhub
 @theElementusnetwork
-@mansurhythm
 @EthanColeStories2236
 @deamtvnews
 @BeyondOrionTales
 @AbbysekALTAlternate
 @CinematicRomanceTales
-@timelesswhispers123
 @TheHiddenCode2026
 @AbundanceSasBahukeDRAME
 @talesbynovi
