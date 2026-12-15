@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88717
+! Total Channels: 88707
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -73162,23 +73162,16 @@
 @AlienStoriesT
 @Sci-FiGirlsHFY
 @TheForbiddenTerrans
-@HFYSuprema
-@HFYMiVampiraEspacial
 @VelmiraHFY
-@StoryHeritage-n6e
-@ZoralythUniverse
 @baseballplayer1462
 @booielynn
 @HFYEryxios
-@ForbiddenGalacticLove
 @singularityfeed
 @MemeForgeHFY
-@FidelaDesutter
 @AI_melodrama-w6d
 @WardensofSol
 @%E0%B9%80%E0%B8%A7%E0%B8%AB%E0%B8%B2%E0%B8%A0%E0%B8%B2%E0%B8%9C%E0%B8%A5
 @TerranStation
-@TheStoryofaTerrifyingNight
 @HFYHumanVerse
 @HFYPrincessStories
 @HeroicsofHumanity
@@ -73188,12 +73181,10 @@
 @hfystorie
 @kageplayx
 @PhantomGirlHFY
-@QueenoftheStars01
 @HFYSpaceOrcs
 @RealTalkInfidelity
 @FamilialStoriesUncovered
 @VOIDCROWNHFY
-@HighQualityHFY
 @AlienTemptationion
 @StellarDreadForce
 @TheGalaxiesHFY
@@ -73206,7 +73197,6 @@
 @TheOtherHalf-f5b
 @NewSci-FiStorys
 @StarboundHumanity-c2t
-@%D9%85%D8%A7%D9%84%D9%83%D9%85%D8%AD%D9%85%D8%AF-%D9%884%D8%B61%D8%B0
 @DramaKarmaFiles
 @Exovaryn
 @nguyendinh9775
