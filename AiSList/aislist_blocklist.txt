@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88247
+! Total Channels: 88237
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -65412,7 +65412,6 @@
 @UntoldLies-z9d
 @InfiniteFrontiers-g9e
 @MainstreetGone-k3c
-@MukundaNl-h9q
 @%EC%98%A4%EB%8A%98%EC%9D%98%ED%95%9C%EA%B5%AD-z7e
 @VOIDBORN-x3f
 @XenosFearHumans
@@ -79696,23 +79695,17 @@
 @Eachexplained-e9z
 @daveexplainstech-y1c
 @Dolphina-l3n
-@SilverVitality-j5u
 @pears-n2u
 @NinjaExplains-k1z
 @DeepExplain-r5v
-@TheHumanCode-m6f
 @Explainer-y4k
-@Rockwell-v9z
 @TherollinghomeTV
 @TheExplanationguy-u9n
-@Afaf-m1g4p
 @HiddenEngines-l5e
 @fgawfwafg
 @TorqueTheory-k2w
 @thecosmicindex-e9u
 @CraveExplained-r2r
-@EveryType-j5i
-@BeautyExplained-x2y
 @MindSnack-o9v
 @Velora-n5s
 @SmartFacts-l3e
@@ -79720,14 +79713,11 @@
 @freedominthought-p3q
 @3DLabsDiY-l4d
 @oldcarsexplained-e9p
-@ExplainerStick-t3x
 @Taste-t4f
 @alldarama-i5y
 @HumanUnfolded-r6f
 @AmordelOeste-r1j
-@pawanPanda-z3v
 @LookLook-m5x
-@StoriesThatStay-m2m
 @JohnUpdates-q2z
 @manhwastorys-f1z
 @MoonlightStories-d7q
