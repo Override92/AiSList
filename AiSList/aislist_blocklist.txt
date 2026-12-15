@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88457
+! Total Channels: 88447
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -77192,7 +77192,6 @@
 @BossLore-e2d
 @khangduong-t7q
 @AlphaKingFate
-@StoriesOfHisReign
 @VAELORA-j5q
 @BlOmegaverseStories
 @GarageKing9
@@ -77202,11 +77201,9 @@
 @FaithAfter-60
 @TinaSinha-s3b
 @WildBlueRecords
-@LIFESONGS8
 @EbonySeoulRomance
 @HFYCitadel
 @LavaKingRomance
-@MafiaHearts-x2b
 @AfroKoreanHearts
 @TheAlphaOmegaCode
 @FearlessLove-g5e
@@ -77221,14 +77218,12 @@
 @folkloreanimated-w8u
 @TwinSunsYT
 @AlphaVerseStudio-huhu
-@MysticGrovemusic-g1e
 @Ariyanlupa
 @StoryBloom-i1p
 @Cacaomelon-s1o
 @ahuiimusic
 @Mamacat9889
 @HiddenSeoulStories_1
-@RedditDramaStoriesss
 @RealmWhisperer-YT
 @PastinSlowMotion
 @SADLYGURU.
@@ -77247,7 +77242,6 @@
 @TheDuchessChronicles-l4e
 @keyiamken
 @crossnwanderers
-@SS_Anomali_Brainrot
 @QUIZSHOW-q7e
 @CatieMano
 @LunaBites-lnb
@@ -77255,12 +77249,10 @@
 @peekture_dis
 @TVMalam-Miniseri
 @SecretPits
-@Heparistos
 @OvousuStories
 @ObsidianHeartsK-Romance
 @CowboyHearts1
 @BasilPrakash101
-@suklalmurmu9265
 @RainbowAnomali
 @ForgeHFY
 @VoidLegionHFY-o7x
@@ -77282,8 +77274,6 @@
 @SamarpanKarjeeOfficial
 @Toonbit_tv
 @GodsinStone
-@chaos-u7u
-@Echoesoftheancestors-u8r
 @AiRoleplay-fun
 @Puffymeowcat
 @DreamLifeStories-i8i
