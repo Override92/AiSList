@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87927
+! Total Channels: 87917
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -62530,7 +62530,6 @@
 @rumiverse-a3
 @MusicalConnection-p2r
 @LANANH-f2r
-@Battle.Symphony
 @K-Starai
 @Star_Storiesss
 @RumiStoryverse3D
@@ -85542,7 +85541,6 @@
 @GamerGamer-bo6de
 @WarMovieChannel
 @NewAiiiWorld
-@Thelorestorianss
 @LucianoWalker_
 @Psofficial2247
 @Peacelifestories
@@ -85555,7 +85553,6 @@
 @somnoscience2
 @mariakhan9177
 @Moonrest_Stories
-@HistoriasdeAlmal
 @ANIMEMOVIESROCKERS
 @VineandViolet
 @reaksameas3122
@@ -85576,11 +85573,9 @@
 @Diegoxnoob1
 @noctivair
 @the-auto-rev
-@time_scop
 @TimeWhisperers259
 @EchoDramaCo
 @FearlessLoveChronicles
-@HFYAvarion
 @Justin-LaFleur
 @BlackHoleHFY
 @wagonwheelsandweddingbells
@@ -85590,10 +85585,7 @@
 @HFYOutpostOfficial
 @DozinOdin
 @Silverline_Stories
-@PreshMafiaromancestories
 @MafiaDestiny-26
-@BeatStoryUniverseOfficial
-@MEDICSINTLTVMEDICSINTLTV
 @Chernosli
 @forestgaming483
 @DramaDrop-c3u
@@ -85614,7 +85606,6 @@
 @AlphaKingTales-us
 @MotherKittenCityDreams
 @StarlightRomanceStories
-@now_you-kno.w
 @BroDidYouKnow-t6f
 @Capyfun-do
 @ishqkisanjh
@@ -85637,7 +85628,6 @@
 @aaearenatv
 @BiblicalWisdomDaily1
 @MythosUnveiled-og
-@leklek7061
 @Buddhainspired5814
 @HeartAndHer
 @folktalesbyrhmz
