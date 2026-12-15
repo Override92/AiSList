@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88237
+! Total Channels: 88227
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -6772,7 +6772,6 @@
 @TheTippingPoint-f3y
 @EconomicsKingdom
 @chinchan21
-@storieswithmandy
 @stimmederwahrheit-a
 @eatatyourownriskyt
 @plotcorn-official
@@ -65642,7 +65641,6 @@
 @aibible-c5h
 @Aianimations-f1e
 @AIANIMATIONS-b1p
-@aianimatedkids1234
 @AIAnimation-j1d
 @AIANIMATION-q9x
 @AIAnimationDad
@@ -79718,11 +79716,9 @@
 @HumanUnfolded-r6f
 @AmordelOeste-r1j
 @LookLook-m5x
-@JohnUpdates-q2z
 @manhwastorys-f1z
 @MoonlightStories-d7q
 @LoveLies-u2d
-@Revengecafe-p2o
 @SmartDigitalTV-i1c
 @GrimdarkLives40K
 @MythosUntold-o5p
@@ -79745,7 +79741,6 @@
 @FogStoriess
 @irrstories
 @GentleSoulStories-c4s
-@AlooBabaTV1
 @GhibliWarmCorners
 @MafiaStoryCentral
 @ADMRewind
@@ -79761,7 +79756,6 @@
 @HeartfeltFamilyStories-l6u
 @UntoldBillionaireStories-d2i
 @HiddenMafiaLove-d8z
-@ShortStoryQueen-n5k
 @MafiaBosslovestories-o2f
 @BestJohn-u1m
 @RichStories-s6b
@@ -79789,11 +79783,8 @@
 @AImovieclub-c3j
 @draftspec
 @AlphaKingsHeart-d4d
-@WhisperingMoonTales-t3s
 @PowerBetrayalandForbiddenRoman
 @AriasStoryVault
-@PowerRealm-x4p
-@AdamAlpha-x9g
 @H_Storyworlds
 @cozyghibliicorner
 @THELOSTPRINCECHRONICLES-US
@@ -79820,7 +79811,6 @@
 @dignetmovies6
 @RedShift.99
 @TheUntoldBlackCaseFiles-t6l
-@HFYDeepSpace-k6h
 @HFYLegends-t8u
 @TheHumanCodex-o8n
 @OTAKU_HIGHBRAIN
