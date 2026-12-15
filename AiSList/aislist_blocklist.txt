@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88547
+! Total Channels: 88537
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -76165,7 +76165,6 @@
 @yaranamusic27
 @TastyHand1
 @funwithfun-b9k
-@Margaux-AI-Cinema
 @Navisonic
 @aicentraltip
 @KidzzyTunes
@@ -76176,7 +76175,6 @@
 @AestheticWaveMusic
 @ravindranimiya
 @ZubiDubi-Lullabies
-@MisingOinitomAImusic
 @leomeowlandia
 @AiCatzStories-v3y
 @PromptReelAI
@@ -76203,26 +76201,18 @@
 @RedLanternRec
 @ZMNMusic-i6y
 @murmukuriproduction26
-@PMGRUSIKAOFFICIAL
 @shrabankisku1
 @Seraphyra_off
 @NagVibeMusic
 @RealWildWest-r3f
 @LegendsoftheFrontier-k7n
 @WildWestStories-g1q
-@wildWestLoveStory2-m1e
 @WildPrairieStories-2ln
-@NightshadeNarratives-y4b
 @ScarsoftheHeart-g7x
-@CowboyChronicles-v3b
 @TheStoryVaul-v9x
-@TheEchoesofValor-x2i
-@WomenofHonor-z9u
 @dukestory-r5c
-@EchoesoftheWest-z2p
 @Cr%C3%B3nicasdelAlma-x2f
 @CourageinUniform-g6q
-@LeyendasdelOesteSalvaje-s5l
 @IvoryStudios-s5n
 @StoryplugTv-q5o
 @AnojKerketta-g3c
