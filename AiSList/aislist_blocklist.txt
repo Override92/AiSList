@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88427
+! Total Channels: 88417
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -58393,7 +58393,6 @@
 @AIHOUSEMADE-g6e
 @YasinAIStudio.f4
 @WoodCarving-y5q99
-@CHANTHORN-007
 @HamnaTales17
 @Cynstories_1
 @storiesmood_on
@@ -77909,7 +77908,6 @@
 @StoriesWithMisprachi
 @CalmSlumberStories
 @bimeshlama1117
-@Aimusicmontserrat
 @reinadelvacio
 @empires-mapped
 @TinyComrade2105
@@ -77970,7 +77968,6 @@
 @ObsidianCrownStories
 @MyStoriesTube
 @VenomandVelvetstories
-@loresmidnight
 @CanyonLore9
 @Mentor_Cut
 @auralume_world
@@ -77985,7 +77982,6 @@
 @SeoultoSoulStories
 @ColdBossStories-us
 @WaitressWisdom
-@CuteDramaExplainer-j1o
 @dadabldairy
 @The_Choosing_Duke
 @RosieHartwellRomanceLibrary
@@ -78023,12 +78019,8 @@
 @AlienTaleX
 @EnyeneabasiUbaha
 @HfySci-FiLegacy
-@BlackKarmaTales-l9l
 @EmpireofDesire-k9z
-@HeroesNeverFall-i3y
 @GILDEDHEARTSTORIES-u2o
-@TrueBlackVoices-s2y
-@TwistedRomance-z9f
 @AuroraWerewolfRomance-m2k
 @OdetteMitchell06
 @EviesRomance
@@ -78064,7 +78056,6 @@
 @PlotWaveDramas
 @MeowMysteries1
 @WhisperHistorian
-@Clorbfromkluklubkhu
 @BLove_Fantasy
 @K-BLSEOULMUSE
 @WesternIronridge
@@ -78088,7 +78079,6 @@
 @GalacticApexHFY
 @LegacyOfNations-e1k
 @InkandQuietHearts
-@BLBloom-f3c
 @YiyagiFriends
 @MythosUnveiled_MU
 @ForbiddenStoryDiaries
