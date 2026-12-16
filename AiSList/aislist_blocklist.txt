@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88865
+! Total Channels: 88875
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88881,3 +88881,13 @@
 @WorldPov-7
 @vidz-q3o
 @histopov
+@POVWorld2025
+@timepovtraveller
+@FirstpersonperspectivePOV
+@POV_Timehopper
+@DreamPOV_ai
+@POVAcrossTime
+@TheMoneyPOV-f2x
+@POVers3
+@GarageGearVideos
+@POVYOU812
