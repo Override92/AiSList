@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88774
+! Total Channels: 88780
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88790,3 +88790,9 @@
 @USARetireBriefing
 @ChristmasAmbience-d4o
 @CoffeeShopAmbience
+@ItsWackium
+@PaycheckPOV-e7v
+@MONVEX-w2k
+@WealthLifePOV-p1v
+@PovMoneyStories-1M
+@POVTwoWeeks
