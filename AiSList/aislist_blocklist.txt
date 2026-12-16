@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88431
+! Total Channels: 88441
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88447,3 +88447,13 @@
 @BambooMoonAmbience
 @AsiaZenVibes-c9n
 @Chibiloopdramas
+@midnightjazzlaunge
+@PolarisJazzLounge
+@TropicaMood
+@GoldenBluesCafev1
+@GroovyChords-q3s
+@uniqepark_jazzfunk
+@mooinnights
+@Carolina09-x3q
+@MasterKyotoJapan
+@BiswajitDas-gu8qd
