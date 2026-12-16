@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88909
+! Total Channels: 88919
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88925,3 +88925,13 @@
 @LegendsAwakenPOV
 @past_pov_1
 @povvideochannel
+@POVNerd
+@Noah-POV
+@DailyPOVs1
+@VoyagersPOV
+@RealmRushPOV
+@PovThroughTimeee
+@TheKingofPOVeng
+@POV-p9l
+@POVFinanceLensYT
+@TheQuietCreditor-US
