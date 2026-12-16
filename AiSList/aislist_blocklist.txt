@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88634
+! Total Channels: 88639
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88650,3 +88650,8 @@
 @nostalgiagrupera-m5i
 @HiddenGuitarArchives
 @yeher-t9n
+@lakesideretreatjazz
+@BeautifulMorningRelaxing
+@relaxingjazzmelodychannel
+@SereneEcho%E9%9D%99%E5%B1%BF%E9%9F%B3
+@QuietJazzAtmosphere
