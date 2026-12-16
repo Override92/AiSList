@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88768
+! Total Channels: 88772
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88784,3 +88784,7 @@
 @StarTimeTraveler
 @ElTestigoOculto-l4d
 @DestinosdelOeste-z4c
+@BajoelCielodelOeste-w9k
+@HISTORIASYRELATOSFANTAST-os3tc
+@DeeplyBuriedYT
+@USARetireBriefing
