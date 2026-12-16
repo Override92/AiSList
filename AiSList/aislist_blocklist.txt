@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88646
+! Total Channels: 88656
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88662,3 +88662,13 @@
 @JadeZither
 @endlessdepth
 @hoangmaivoi
+@TheUsual_Sir
+@serenasurrender
+@backroaddelta
+@Ancient_Restorer
+@LO-FICOZY
+@DramaVibe-X
+@QuietHoursSessions
+@StilloraWorlds
+@GoldenRomanceEra
+@kigokoroCaf%C3%A9
