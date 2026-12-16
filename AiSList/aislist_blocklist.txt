@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88100
+! Total Channels: 88110
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88116,3 +88116,13 @@
 @PlumbingGearLab
 @SimplyHelpfulReviews
 @LeGuidePremiumFR
+@lemondedesautos
+@BritishToolFiles
+@Outsideearthmedia
+@TheReviewLabInsider
+@handyhometools
+@KaufKrone
+@ScrollStopper0
+@awesomegiftschannel
+@FrontierTalesRadio
+@fixplainhome
