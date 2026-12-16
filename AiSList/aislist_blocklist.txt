@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88668
+! Total Channels: 88664
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -20546,7 +20546,6 @@
 @nextgenaifactory
 @digidoc.studio
 @bm_asawar
-@firdavs_qosimov
 @pooja-r3i6g
 @joker9898-x7i
 @marujeong
@@ -21667,7 +21666,6 @@
 @PALtae
 @DarkBlueSymphony-b2f
 @LacasadelBL-f2d
-@KeBLStories
 @LegacySwitchStories
 @ZackBLVoiceActedComic
 @blstorieshaven
@@ -22468,7 +22466,6 @@
 @DadsPerfectRevenge-y8z
 @smartTexture
 @MantavirusLoreMusic
-@RevengeGlowFamily
 @quadristories
 @learnexploregrowofficial
 @forgottenhistoricalstories
@@ -25779,7 +25776,6 @@
 @ASMRAI-o8o
 @Ethereal_Anime_AI
 @Souta-fantasy
-@Nova_Musicsofficial
 @JellyBlueD
 @MysticalHighlandAmbience
 @SOL077-i8m
@@ -27998,7 +27994,6 @@
 @SanctumFemina
 @AnimeKitchen10M
 @AIreddot
-@S3Mane23
 @SecretLoveDrama-z9w
 @Dreamydaysjournal
 @JY-KK17
@@ -40236,7 +40231,6 @@
 @aiieditsss
 @AI_KidsStudio
 @RoxAnimeX
-@AnimeNovel-l8t
 @TimeTravelerSquad0803
 @AiFruitDramaYT
 @aiIslamicpodcas
@@ -41365,7 +41359,6 @@
 @aisolutionsguru
 @HiddenMoralLines
 @EnormaFriday
-@dreamnestai07
 @GrandmaPearlsKitchen
 @PiggyStoryStudio
 @ELYRIA-ASTRA
@@ -88684,3 +88677,6 @@
 @senolsaydinburak
 @mapmoosees
 @煊煊看劇
+@novelaemcena.1
+@ahsanofficiallibrary
+@ajanish1106m7
