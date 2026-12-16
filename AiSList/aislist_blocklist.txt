@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88285
+! Total Channels: 88294
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88301,3 +88301,12 @@
 @roby.savi78
 @eka_velikaia
 @TuTurnoEnLaHistoria
+@NovaTunesProject
+@AmoralysMusic
+@REBELSOUNDROCK
+@GOLDENERAPOWERROCK
+@rammsteinmetal
+@RammsteinEvanescenceInspiredMe
+@lovedeathmetalmusic
+@WillowOak1
+@StickGamesLore
