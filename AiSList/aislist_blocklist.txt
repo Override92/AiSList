@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89074
+! Total Channels: 89082
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -89090,3 +89090,11 @@
 @TheTravelingDutchmanTV
 @ochreexplainer-8686
 @BrentKowal
+@HavocMaps
+@TheChessExplainers
+@the_tangent_theory09
+@ThermosAndSteel
+@MichaelDeSantaExplains
+@petronecosmetics9230
+@galakushi
+@SwordyLauncher
