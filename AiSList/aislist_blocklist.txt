@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89019
+! Total Channels: 89029
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -89035,3 +89035,13 @@
 @StoicLens-q5o
 @AncientCasefiles-s4l
 @OddlyHuman-99
+@AncientHuman-m5h
+@AncientDays-i7p
+@AncientOddities-w3c
+@AncientRalph
+@PrimalTales-v7o
+@AncientBrain-s5m
+@whyenginesrun
+@Curio-g4p
+@BeyondHistory-h2d
+@AncientMysteries-l3g
