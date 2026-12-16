@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89084
+! Total Channels: 89090
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -89100,3 +89100,9 @@
 @StormRider-w8r
 @josephikgaming
 @ThePocketMultiverse
+@CrimsonEdge00
+@sleepingbeastmusic
+@AIVideoGameMusic
+@MyTimeWorkoutMusic
+@MusicJazba-y9r
+@BomVerse-j4w
