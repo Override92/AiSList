@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87931
+! Total Channels: 87941
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87947,3 +87947,13 @@
 @StoriesWorthKeeping-m3t
 @MotionMode-m3l
 @WEIRDLYTRUE-e3x
+@HouseGadgets-g8j
+@PrimeGadgetHub-z5n
+@OfficalBoringHistory
+@qualitycart-j4t
+@rankcentral-m1c
+@NazliEymen-v6k
+@Indicators-j1n
+@ZenithScout-y5t7m
+@MkFish-y2n
+@NeonInsight-z6o
