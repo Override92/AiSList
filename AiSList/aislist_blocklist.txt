@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88807
+! Total Channels: 88817
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88823,3 +88823,13 @@
 @Atlas-of-Ages-k3l
 @POVFinancialLife-v4x
 @litemint09
+@MoneyologyPOV
+@FlappyTech7
+@PovMillionaire-e7b
+@Grapes_Ai
+@lanosai
+@povtimeline89
+@POVYouTravelThroughTime
+@mrdpov
+@povmoneymathstory
+@AIVisionaryPOV
