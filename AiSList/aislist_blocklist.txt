@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88219
+! Total Channels: 88229
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88235,3 +88235,13 @@
 @RuralHomeTruths
 @scoutella12
 @KevinD.Reviews
+@SpokeThrottle
+@meraxx12
+@canyonware12
+@ToolzGuy
+@vestig7
+@RivalRivet
+@avalis12
+@watchdevnull
+@MJLasVegas
+@thementalistfiles-g9s
