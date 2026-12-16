@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88498
+! Total Channels: 88508
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88514,3 +88514,13 @@
 @MoonlightLakeMeditation
 @Sonovella
 @%E6%B0%A3%E6%B3%A1%E7%9F%AD%E5%8A%87%E7%A4%BE
+@Gothamnightvibes
+@PeacefulHealingSoundds
+@PositiveWaterMelody
+@MorningRefreshmentAudio
+@SacredBalance-d6s
+@MidnightASMR-x6p
+@Oriental_SoundHealing
+@LostRockArchives-b1b
+@PandoraAIMusic
+@SERENEGUZHENG-o3z
