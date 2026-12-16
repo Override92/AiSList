@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88528
+! Total Channels: 88537
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88544,3 +88544,12 @@
 @sereneguitarnights-guitar
 @StarAIDrama
 @OasisMusic-c9e
+@JazzRB-j6h
+@IntentionalMind-t6q
+@SoftLifeMeditation-i5j
+@SlowBluesGuitar-d5e
+@MorningCoffeeVibes-92
+@TraditionalChineseMusicHall
+@OCEANBREEZE-c8d
+@Moments-in-France
+@eydismeditation
