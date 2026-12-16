@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88766
+! Total Channels: 88768
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88782,3 +88782,5 @@
 @QuirkBoost
 @SecretosdelaFrontera-l9r
 @StarTimeTraveler
+@ElTestigoOculto-l4d
+@DestinosdelOeste-z4c
