@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87881
+! Total Channels: 87891
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87897,3 +87897,13 @@
 @WhitakerArchives
 @ExtremeMatter77
 @whybehold
+@starbornscience
+@HiddenOceanVideo
+@HowItWorksMinute
+@Sarahsaigig
+@BlueprintOriginsTV
+@FreakyHistoryChannel
+@FeynmanExplore
+@AmericanWildReport
+@PaperBestiary
+@VanishedInventions
