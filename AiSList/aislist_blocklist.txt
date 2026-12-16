@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88619
+! Total Channels: 88611
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -29620,7 +29620,6 @@
 @FolktalesBy_KS
 @Folktalesbybenita
 @BlackTalesStories-f2j
-@WildWesterntales_1
 @Olytalesofloveandlife
 @DreamyTalesUniverse
 @GenerationsAfricanFolktales
@@ -31823,7 +31822,6 @@
 @StarCrusadeIP
 @OrctonAI
 @GusArtmanAI
-@SKD-w7n-h9z
 @GODANIMEDNA
 @NorseFireMusik
 @EpicAuditionsTalent
@@ -52509,7 +52507,6 @@
 @AiShortFilms-designbyroxy
 @TomTravelLogs
 @juliaxworlds
-@todayiwannacookforyou
 @empiresEye
 @DoomsdaySurvival01
 @ParallelFilmsAi
@@ -53330,7 +53327,6 @@
 @amishpetcare
 @Mythic.Foundry
 @Latestdramas-5
-@RaymondWhitakerHospital
 @d.kboss9105
 @OldBarnLegacy
 @user-hh7ef3py3x
@@ -53423,7 +53419,6 @@
 @TennesseeLiving-l4o
 @sajjad5166-1
 @OldSoulFarm
-@sporteraswap
 @OmegaStoriestv
 @zionbuilds
 @TedCarGuy
@@ -67469,7 +67464,6 @@
 @DoodleGulch
 @whichoneareyoudaily
 @FathomMedia-w1z
-@BRICKSTORY.Dollars
 @Tycoonized
 @hablando.con.jesus
 @oracionnoturna
@@ -67538,7 +67532,6 @@
 @hearthlineredditstories
 @arwajbloggerofficial
 @everydaysungstories
-@frontl1neww2
 @fluffle_store
 @neuralworkspace-x8q
 @mythicearthlegends
@@ -79547,7 +79540,6 @@
 @darkheirloom.official
 @TheMafiasDarkProtector
 @MafiaDarkLiebe
-@DarkHoneyMafia-k9z
 @DarkHistoryyyyy
 @DarkDevotionStories
 @DarkHistoryLab_Offcial
@@ -79588,7 +79580,6 @@
 @JameAndy-vm6qi
 @AstraOrchestral
 @OrchestraVibes14
-@UbuntuVoicesChoir-r1y
 @TalesofAfricanstories-m62
 @NnajioforOnyedika-x4m
 @DreamIgniters-d8o
@@ -88635,3 +88626,4 @@
 @novelaemcena.1
 @ahsanofficiallibrary
 @ajanish1106m7
+@hamazawith-f8z
