@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87844
+! Total Channels: 87845
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87860,3 +87860,4 @@
 @reddityeldestino
 @aiworshipmetal
 @星河劇場-s1x
+@CineSpark2-m5v
