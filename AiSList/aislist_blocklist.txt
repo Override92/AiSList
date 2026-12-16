@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88090
+! Total Channels: 88080
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -5544,7 +5544,6 @@
 @BlackChronicle-b2b
 @mindbaffled
 @aminuteterror
-@grahamsfiles
 @AIDiscoveryOfficial
 @itsRoland23
 @hammadalameer
@@ -38440,7 +38439,6 @@
 @INFERNALRIFFS-i6p
 @SmoothJazzMoments-u7t
 @ItsWhyVerse-YT
-@BuriedDramaStories
 @Markus2.00
 @LiamsRevenge2
 @NovellaLove-d1r
@@ -38789,7 +38787,6 @@
 @GrandLobby_Music
 @ExecutiveStakes
 @Mafiabossheart
-@SingleDadLifeLove
 @RevengeDaily-y7g
 @RippleofKindness-w7s
 @OneMoveLater
@@ -52715,7 +52712,6 @@
 @xJare-s1m
 @TungstenStories
 @AiFruitys
-@ChamaChama-b1i
 @AniNova1313
 @UntoldArchivesYT
 @arshibabycartoonnetwork
@@ -54005,7 +54001,6 @@
 @HFYSpaceOrcs-v9w
 @Fallout-Lab
 @StarfallDominion
-@EchoesofElvis-k1e
 @ThronesAmongStars
 @veksooo
 @ParisNeverAges
@@ -68060,7 +68055,6 @@
 @hfysci_fistory-l6h
 @canadafinest
 @proximityintelligence
-@백창주-o9y
 @eskiturkiye-p8u
 @maniamotera-h3c
 @mcfrost1234
@@ -71509,7 +71503,6 @@
 @pixelpunch-1m
 @pickwell-e1i
 @DesiDastanAsmr
-@RelationshipWisdom-t8i
 @TheLastHarvest-f4m
 @soldforscrap
 @TheForgottenLot-v4f
@@ -77567,7 +77560,6 @@
 @11vibes-official
 @BoringMyths
 @StoryVaultChronicles-w5n
-@NamelessGunmanStories
 @De-AngelaTv
 @WesternOutlawStories
 @HaChu-pv8px
@@ -79056,7 +79048,6 @@
 @EinhjarSagaMusic
 @tales2rutime
 @CrownBetrayalStories-t2g
-@FMSTORYHUB__2.0
 @TheHFYArchiver
 @UntamedFrontierLove
 @DureQueen-w1b
@@ -88051,7 +88042,6 @@
 @StoryByShaanu
 @IronManStoriesUS
 @DadMidnight
-@StarsReviewsWorld
 @CampWorthy
 @HistoryYT96
 @aproductreviews
