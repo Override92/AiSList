@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88412
+! Total Channels: 88421
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88428,3 +88428,12 @@
 @MaribelEnSuCasa
 @FormosaRockMetal
 @raysmoviereviews
+@PistasDeLaHistoria
+@AntonioRomaFlamenco
+@memoriadeunimperio
+@Lamplight_Myths
+@HistoryBattle01
+@asinomastelodigo
+@DARK-SOLUS
+@SticktionYT
+@TakeMyWord2103
