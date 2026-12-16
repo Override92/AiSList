@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88248
+! Total Channels: 88258
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88264,3 +88264,13 @@
 @HistoriaLoca2
 @UpsFuncion%C3%B3
 @BossGetsExposed
+@ReinoEternoMetal
+@ARCHIVOCEROHD1
+@CerebroVig%C3%ADa
+@TheCipherSymphony
+@HistoriasExplica
+@SendadelaConciencia
+@StratosRiffOfficial
+@VowShorts
+@ChStar_7
+@RammsteinEvanescenceSymphony
