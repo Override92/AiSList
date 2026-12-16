@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88460
+! Total Channels: 88470
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88476,3 +88476,13 @@
 @fireplace4kambiences
 @CozyFireplaceVibes4k
 @GoldenEraFolkRevival
+@SolitudeWhisperMusic
+@MochiCoffee79Hz
+@CountryRelaxRadio
+@BluesonStage
+@pulsefieldfm
+@BlueVocallJazz99
+@PineveilMeditation
+@BushinSamurai
+@NovaCalmRecords
+@Bossa_Brisa
