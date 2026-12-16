@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 87901
+! Total Channels: 87911
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -87917,3 +87917,13 @@
 @ChatterClue
 @FrontlineTalesOfficial
 @SubsurfaceAtlasUS
+@depthzerostudio
+@ocean_underworld
+@omivstudio
+@NoWayUpFiles
+@storygrainchannel
+@FarthestPlaces
+@GrandDocuEN
+@MyuRise30
+@aviVertex
+@dayzerodan
