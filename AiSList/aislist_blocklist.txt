@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 88090
+! Total Channels: 88100
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -88106,3 +88106,13 @@
 @bimjunemon5896
 @LegitCheckReviews
 @reviewmastermike12
+@UkraineDaily-news
+@goshopping12
+@captaincurate12
+@dealsavvyusa
+@unboxrevealgear
+@GadgetsHuntedCR22
+@kentonteachestech
+@PlumbingGearLab
+@SimplyHelpfulReviews
+@LeGuidePremiumFR
