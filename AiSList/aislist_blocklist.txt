@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89156
+! Total Channels: 89172
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -86250,7 +86250,6 @@
 @Hiplain
 @BossLevelShorts
 @AI-for-Anime-Writing-and-Art
-@aigenerated_musics
 @Giovanni-Ai-Generated-Music
 @Rihannavibez
 @RockVerse-j6g
@@ -86482,7 +86481,6 @@
 @RMAComputercourse
 @LSSRockStudio
 @FigBlushDrama
-@%EB%8C%80%ED%99%94%ED%8F%B0%EB%A7%88%ED%8A%B8
 @wispcoach
 @CradleOfTheWild1
 @Crimson-Rose-Drama
@@ -89172,3 +89170,21 @@
 @intransitexplained
 @thebingecircle-pf
 @StoriesWeRemember-w7y
+@voiceofthepeople01
+@stillfilming
+@koyel_roy001
+@homewardwithhank
+@sofaandsarcasm
+@qualitatsblick
+@bondokdaily
+@thuythu-w9c2g
+@upsfunciono
+@echodawnychpiesni1
+@cafesoncubanochill
+@grandpadoodle
+@dinastiasdeespana
+@secretos_de_japon1
+@asyanrggamer
+@tomorrowlandeuphoria
+@redlanternfilmstv
+@nombresenpiedra
