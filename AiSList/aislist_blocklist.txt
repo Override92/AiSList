@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89431
+! Total Channels: 89441
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -89447,3 +89447,13 @@
 @seasonjournal
 @zeromusicoo
 @QuietMorningPiano15
+@SouthernDeltaSounds
+@SpiritofLostSessions
+@JazzAtmospheric
+@bolerorumbastudio
+@RODEOWAVE
+@MyHealingTones
+@Inkdyssey
+@SmokyJukebox_1
+@reftstudio
+@Dreamfrequencies-1
