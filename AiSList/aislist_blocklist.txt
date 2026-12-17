@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89159
+! Total Channels: 89139
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -22786,7 +22786,6 @@
 @thehappeninghistory
 @TheHumanShift
 @DeepHorizonSounds
-@Deep_Horizon-z3n
 @The-Hidden-History-Project
 @History_Facts_Unplugged
 @StoryTime-oo3co
@@ -31655,7 +31654,6 @@
 @tanbihun_tv
 @Gameskeysnet
 @%EA%B8%80%EB%A1%9C%EB%B2%8C%ED%8C%9D%EC%BD%98
-@Kore_rok
 @Jiwamuslim
 @NurRahasia77
 @SessionsOnTheGreen
@@ -36283,7 +36281,6 @@
 @iamhistory-i1p
 @HistoryFootprints_US
 @sleepinghistory-10s
-@USHistorySleepStories
 @DeepSleepHistory-x7u
 @SALMONHISTORY
 @Dr.SleepHistory
@@ -52360,7 +52357,6 @@
 @parallelcelebsTT
 @mnu_terndingworld
 @BeforeItWasCommon
-@waseemtinywords
 @LasVegasHotelAttractions
 @daywithsohan
 @AIwalareels.92
@@ -72683,7 +72679,6 @@
 @GalaxyForgeHFY
 @HFYHistoriasenEspa%C3%B1ol-d2w4k
 @DragonheartRomance-g1q
-@StellarFrontier-k6w
 @HeroesofEarth-f5v
 @HumanityUniverse-g6m
 @HFYVeltharaSci-Fi-v9d
@@ -72829,11 +72824,9 @@
 @DreadnoughtTalesHFY
 @NexaVortexSci-Fi
 @OrbitalTerranTales
-@CosmicVanguardVault
 @choedpongy
 @EarthHiddenFleet
 @deskhand-dot-ca
-@SupernovaProtocolLore
 @PlatinumAliens
 @StickmanHistory-f5o
 @candlelit_history
@@ -72846,7 +72839,6 @@
 @HFYPulsar
 @ehon_yomi
 @ChatarrayEstrellas
-@galactictaleshubhfy
 @HfyErythos
 @HFYGalaxyStoriesVideo
 @HumanityIsComing
@@ -72867,7 +72859,6 @@
 @HFYPlanetfall
 @WildVanguardMyths
 @Echonoia
-@CosmicVanguardTales
 @HFYUniversoLus%C3%B3fono
 @El-ascenso-de-los-alien%C3%ADgenas
 @LA-GALAXIA-HFY
@@ -72907,7 +72898,6 @@
 @ArchivoViral88
 @TalesfromtheStars-f8w
 @HFYCouncil-s9j
-@GalacticTerranTales-g9u
 @cronicasdaterrahfy
 @Reinasdelanebulosa
 @ChicasC%C3%B3smicas
@@ -77133,7 +77123,6 @@
 @HeartBehindStories
 @GoldenAffectionStories
 @velvetcourtstories
-@MonkeyFamily-v8s
 @bedtimehistorian1122
 @PaulBlStories
 @CapoChronicles
@@ -78720,7 +78709,6 @@
 @WhyNexvore
 @HungaryAtWar
 @VEXMafiaStories
-@NightFrameCinema
 @CartoonWorldTV-007
 @Hfygalaxytales-z7s
 @HearthstoneStories-d8t
@@ -81296,7 +81284,6 @@
 @AfricanStorypot-01
 @FALADSTORIES
 @TALESBYFIJI
-@firelighttale
 @AfricanFolktalesTV
 @YourAfroEyeTv
 @NichiAfrica
@@ -86146,7 +86133,6 @@
 @purrvibes-cr7
 @catmiutopの物語
 @hfycronicasgalacticas
-@cartoonworld989-q6n
 @officialtrenchtheoryyt
 @min-drama分秒劇場
 @vitalcorehealth-q9h
@@ -88897,7 +88883,6 @@
 @thehistorypov
 @HistoryInYourPOV
 @Alternate_POV-e3r
-@richmondkwameacheampong839
 @TimetravelersPOVs
 @timejumppov
 @mhyticpovs
@@ -89016,7 +89001,6 @@
 @OddlyHuman-99
 @AncientHuman-m5h
 @AncientDays-i7p
-@AncientOddities-w3c
 @AncientRalph
 @PrimalTales-v7o
 @AncientBrain-s5m
@@ -89061,7 +89045,6 @@
 @Ancientary
 @thecoldestcasedocs
 @AncientRanks-h3w
-@%D0%A2%D1%91%D0%BC%D0%BD%D1%8B%D0%B5%D0%A5%D1%80%D0%BE%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B68%D0%B6
 @Sumerism
 @AncientHumansExplains_01
 @Ancientsoularchives
@@ -89099,7 +89082,6 @@
 @StormRider-w8r
 @josephikgaming
 @ThePocketMultiverse
-@CrimsonEdge00
 @sleepingbeastmusic
 @AIVideoGameMusic
 @MyTimeWorkoutMusic
@@ -89118,9 +89100,7 @@
 @%E7%AE%80%E6%98%93%E6%95%99%E6%8E%88
 @baohuo-z4g
 @AuroraMusic6789
-@CosmicTales-k3e
 @STOICWISDOM-v7v
-@PSYVERA-q3x
 @TheSteveMindset-g8c
 @HumanChess-t7c
 @FearlessPhilosophy-c9y
