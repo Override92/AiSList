@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89460
+! Total Channels: 89440
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -5564,7 +5564,6 @@
 @心聲新語
 @安好人生
 @HerFamilyStory
-@SilentThunderRiders
 @RevengeSignal12467
 @Blackceotales
 @TwistedRSTStories
@@ -18692,7 +18691,6 @@
 @AutoWissen123
 @LandSchicksale
 @TheCowboyStoryteller-p5n
-@DadHeartStories
 @LocomotiveGeek
 @WildWestChronicles-m9i
 @madeonwallstreetUS
@@ -21856,7 +21854,6 @@
 @MostafaZeinAii
 @BlushBot-i5h
 @nstorygem
-@Voixai
 @TailsXIV
 @lifeofnemi
 @GIANTANIMALS-m3r
@@ -26274,7 +26271,6 @@
 @OginiStudios
 @NazaTales
 @VelvetObsession77
-@lofiminazuki
 @ALERTAROJAUSA
 @EarthUnderSiege
 @RevengeChapters-j8z
@@ -40997,7 +40993,6 @@
 @jokes-295
 @BABYFUN-j1b
 @bizora091
-@OCN06WaveHunter
 @AnonTrueMystery
 @makusimz
 @EpicX.channel
@@ -41776,12 +41771,10 @@
 @GreenForgeLab
 @AIMetalMania
 @FelineExplained01
-@Pajamabrew
 @UncMatti
 @ChronosImperii
 @ViewNest
 @retrotelly1
-@MamaCatsDiaryJP
 @AuroraStudioUS
 @1950sAmericanaDreams
 @JY-KK07
@@ -42159,7 +42152,6 @@
 @TheoriaRooms
 @synap_sua
 @ChloeKao0914
-@SajuSagorMusic
 @TonyTheDoodle
 @FirstFire.v
 @Upgrade_Radar
@@ -42322,7 +42314,6 @@
 @physics_sentia_podcast
 @KurtFragtNach
 @spcellAI
-@StorySparksHQ
 @SeoulSoundkpop
 @FIELDSOFTHUNDERMUSIC
 @Thuggee-z4q
@@ -42380,7 +42371,6 @@
 @DataFactLab
 @JAmproductions0
 @VikingHeavyMetal1
-@CyberNuMetal
 @WhyJapanLocal
 @iainfinitaoficial
 @globalnovelinhas
@@ -45598,7 +45588,6 @@
 @DARKLYRA
 @djToosmooth-916
 @JasonerVampireRomance
-@TheSoftenedWord
 @EvaNiceGL
 @BharathaVaibhava
 @inchristanimation
@@ -45997,7 +45986,6 @@
 @KarmaChronicles-i8v
 @SoftNightAtmosphere
 @FOCUS365-j4h
-@MusiqueBossaClub
 @aratobeats
 @MidnightRainSleep_AGV
 @GraceRiverStudio
@@ -46597,7 +46585,6 @@
 @ElectricShepherd
 @Orbitimbre
 @3DSatisfyingCODE
-@SpaceLeagueNL
 @OrbitClashFun
 @da_mischievous
 @gocphimxin102
@@ -47258,7 +47245,6 @@
 @TheZeroHourEarth
 @AfrokoreanHeartwave
 @RavenWolf-b7l
-@LastStick1s
 @AfroKoreanStories_1
 @Albablueofc
 @mindflipperr
@@ -58917,7 +58903,6 @@
 @AMBOTDRAMASERIES
 @aianimationshorts007
 @Ai_trends1
-@Patricia-worldai
 @ahtheeDrama
 @AIshortsBold
 @AIFilmVers
@@ -59380,7 +59365,6 @@
 @rgshort-n9v
 @VlogsbyAbhinv
 @Funnandfun4u
-@KartikkaushalY
 @minibite_official
 @YuviDamor9
 @Ai_story_3313
@@ -77839,7 +77823,6 @@
 @KingstonSoulClub
 @natalisochatska
 @EvelynRomanceStories
-@TranscendentDrama
 @MoonshadowObsession
 @TheWesternLegendChannel
 @FutureForwardStories-b4p
@@ -77877,7 +77860,6 @@
 @RogueWaveSound
 @BlackQueenandKoreanBoss
 @LILYLOVELIBRARY
-@Drama-FantasyDrama
 @DarkRomanceThrone
 @Blflexi
 @OpalRomance
@@ -79774,7 +79756,6 @@
 @Moralstoryworldd
 @MundosdeDrama
 @TheSyndicateFeed
-@ElyravelleSerenityStudio
 @IronSagebrush
 @Mr.LoganStories-u4t
 @Legendsunlocked-s2t
@@ -87240,7 +87221,6 @@
 @G_AI_Learning
 @TechDromeda1
 @HamidSarfaraz-s7u7n
-@WARDEFENSEBRIEFINGS
 @EveryoneLived
 @UnsungRegiments
 @gentle_souls-h89
