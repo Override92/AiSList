@@ -31,16 +31,16 @@ Don't forget to set your username in the settings.
 
 | Rank | Contributor | Contributed Channels |
 |------|-------------|---------------|
-| 🥇 1 | [@crazypillx](https://github.com/crazypillx) | 20717 |
-| 🥈 2 | [@Thibaultmol](https://github.com/Thibaultmol) | 17370 |
-| 🥉 3 | [@www2](https://github.com/www2) | 5883 |
+| 🥇 1 | [@crazypillx](https://github.com/crazypillx) | 20719 |
+| 🥈 2 | [@Thibaultmol](https://github.com/Thibaultmol) | 17469 |
+| 🥉 3 | [@www2](https://github.com/www2) | 5897 |
 | 4 | [@Robert Ivens](https://github.com/Robert%20Ivens) | 4980 |
-| 5 | [@magikarp](https://github.com/magikarp) | 3781 |
-| 6 | [@FedupOfAI](https://github.com/FedupOfAI) | 2344 |
-| 7 | [@dv](https://github.com/dv) | 944 |
-| 8 | [@skepticman](https://github.com/skepticman) | 918 |
-| 9 | [@Davin](https://github.com/Davin) | 901 |
-| 10 | [@BallsMcTits](https://github.com/BallsMcTits) | 618 |
+| 5 | [@magikarp](https://github.com/magikarp) | 3782 |
+| 6 | [@FedupOfAI](https://github.com/FedupOfAI) | 2346 |
+| 7 | [@skepticman](https://github.com/skepticman) | 1199 |
+| 8 | [@dv](https://github.com/dv) | 944 |
+| 9 | [@Davin](https://github.com/Davin) | 908 |
+| 10 | [@sickc](https://github.com/sickc) | 703 |
 
 <!-- LEADERBOARD:END -->
 _This leaderboard is automatically updated once a day. You can find an hourly updated ranking on our Discord server._
