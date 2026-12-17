@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89130
+! Total Channels: 89138
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -89146,3 +89146,11 @@
 @StoicSpring
 @TheVoice-Library
 @CiHIWorship
+@QuitcoreOfficial06
+@otto-psychology
+@PhiloFlowtV
+@WiseOga
+@Murupuy
+@onyxpsychology
+@DumbellDesk
+@GreeneMindshift
