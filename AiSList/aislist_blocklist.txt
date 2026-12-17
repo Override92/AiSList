@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89262
+! Total Channels: 89272
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -89278,3 +89278,13 @@
 @Terravyn-v1e
 @bayfrontmatchup
 @ArthursOldFashionedHome
+@pinnacleversus
+@ladyunbox12
+@FiftyAndDone
+@ShortlistLab
+@flavorburst12
+@CoinTerrasse
+@MakeEveryChoiceCount
+@HorizonJardin
+@Dotnetreview
+@ZoneSixBroadcast
