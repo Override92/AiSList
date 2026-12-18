@@ -37,10 +37,10 @@ Don't forget to set your username in the settings.
 | 4 | [@Robert Ivens](https://github.com/Robert%20Ivens) | 4980 |
 | 5 | [@magikarp](https://github.com/magikarp) | 3782 |
 | 6 | [@FedupOfAI](https://github.com/FedupOfAI) | 2346 |
-| 7 | [@skepticman](https://github.com/skepticman) | 1199 |
+| 7 | [@skepticman](https://github.com/skepticman) | 1261 |
 | 8 | [@dv](https://github.com/dv) | 944 |
-| 9 | [@Davin](https://github.com/Davin) | 908 |
-| 10 | [@sickc](https://github.com/sickc) | 703 |
+| 9 | [@Davin](https://github.com/Davin) | 918 |
+| 10 | [@sickc](https://github.com/sickc) | 853 |
 
 <!-- LEADERBOARD:END -->
 _This leaderboard is automatically updated once a day. You can find an hourly updated ranking on our Discord server._
