@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89793
+! Total Channels: 89803
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -89809,3 +89809,13 @@
 @VORALYXO
 @IFUNLOCKEDSTUDIO
 @SimCurious4K
+@theneroverse
+@bordertoons
+@Claydefilms-022
+@plotbornestudio
+@IFPOPeng
+@ExumSung
+@zackmils
+@craftypawn
+@doodledstoriesofficial
+@GusMaybe
