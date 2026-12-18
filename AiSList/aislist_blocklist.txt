@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89329
+! Total Channels: 89339
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -89345,3 +89345,13 @@
 @kashifsaab786
 @MindRushOfficial
 @NationalCases
+@KnownSequence
+@KlennExplainsScience
+@Machine-Explainedlab
+@CurioNovaWorldTV
+@MegaProcess3D
+@CampUSAFiles
+@Wayward-Trilogy
+@MaximoTech-d5d
+@brightstack-h7y
+@NoHypeReviews-x3z
