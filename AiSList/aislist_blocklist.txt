@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89406
+! Total Channels: 89394
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -28891,7 +28891,6 @@
 @WesternNativeTales
 @RealDramaTales3434s
 @AmazingTales-c4e
-@MotherlandMythsTales
 @RemnantEchoesTales
 @HistorianSleepyTales
 @Folktales-c1u
@@ -29034,7 +29033,6 @@
 @Bedtime-History-Tales-w8j
 @Novas_Sleepy_Tales
 @RevengeTalesHD
-@NightcapTalesShow
 @wonderTales84
 @TalesFromSouthAfrica
 @africanfolktalesforu
@@ -31532,11 +31530,9 @@
 @FrankAIUniverse001
 @LeinadLevels
 @NobleHeartRomance
-@NovaDrama-e5i
 @ValhallaBeats-m6w
 @pizza_later
 @what_if_calculated
-@BuiltonYou
 @Goldencrest_studios
 @DD.DreamDrama
 @NebUlaFORGeStud1o
@@ -39993,7 +39989,6 @@
 @elvoratales47
 @MidnightStoryStudios
 @UniverseCha
-@abyranks1
 @datascienceinyourpocket
 @MohdNadeem-v5p
 @HistoriaeHistory
@@ -50139,7 +50134,6 @@
 @MapVignettes
 @par2labs
 @AISingings
-@TheAilenHumanStoryUS
 @Storylore_ai
 @CordaViva-q8o
 @RAIDShadowieeeLore
@@ -65366,7 +65360,6 @@
 @DGR-g1v
 @animelove
 @TonyPeaks
-@Music-Bgm-n7s
 @init.TechnoTsunami
 @Dr_Healthsimplified
 @FutureUnlocked-u1b
@@ -66585,7 +66578,6 @@
 @BeforePowerShow
 @FamilyDramaUS-l7i
 @howitworksin60s
-@LocomotiveLoreYT
 @WolfBoys804
 @PASTLIX
 @MoneyMovedHistory
@@ -66608,7 +66600,6 @@
 @RelaxingWorldzzz
 @AcousticSerenade_02
 @physicsloop.channel
-@DonlyChimutuwaGlobal
 @qrk9
 @thelab.67
 @kaetcor
@@ -66833,7 +66824,6 @@
 @HanaHayashiYT
 @BATTLEFIELDFILES-o2c
 @ValuewithV
-@EntirelyExplained
 @InkIslandYT
 @LongStrangeTales
 @Beyond_the_Hush_Tales
@@ -66868,7 +66858,6 @@
 @OnceUponAnAfricanTale
 @Evolution_Simplified
 @amanda_drama_house
-@KatyasTruckLife
 @PastandPencil
 @Historio-u5w
 @AncientHumans-l9l
@@ -66883,7 +66872,6 @@
 @QuickMindQuizHQ
 @GridAtlas
 @White_Owl_Studio
-@Karmaridge
 @Trician62
 @VehicleKnowledgehub
 @ThinkWiseChooseRight
@@ -67293,7 +67281,6 @@
 @thedisastermanual
 @TheAnciantStory
 @BESTDUBREGGAE-1
-@DocumentingtheFuture
 @HistoryChroniclesHQ
 @reactiondes
 @thepastsimplified
@@ -68465,11 +68452,9 @@
 @숨은뿌리찾기
 @小雨动漫社drizzleanime
 @نبض_القلوب_دراما
-@taleswith_joyce
 @aman_k_films
 @鬼手醫仙紀事
 @몽상가ai
-@mcmcode
 @iagenerique
 @diljitdosanjhauratour2026
 @赛博剧场
@@ -79412,7 +79397,6 @@
 @DarkWarRecords
 @questionabsurdes
 @CreepyDarkStories99
-@DarkRomanceRC
 @KingDarkRomance
 @DarkBossStories-r2w
 @darkWestStories
@@ -89422,3 +89406,7 @@
 @chromecactusradio
 @golpojunction-s
 @PolarOutpost-b5l
+@smallthings_bigchanges
+@casiposibleoficial
+@skshahbajaikitchen
+@goldenhearttales3d
