@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89405
+! Total Channels: 89406
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -89421,3 +89421,4 @@
 @boring_money_math
 @chromecactusradio
 @golpojunction-s
+@PolarOutpost-b5l
