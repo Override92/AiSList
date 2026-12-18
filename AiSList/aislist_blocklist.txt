@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89369
+! Total Channels: 89379
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -89385,3 +89385,13 @@
 @GoMyReviews
 @gizmogalaxyhq
 @ConsumerBetterment
+@TechPulseMZ
+@itemodyssey12
+@reviewexpert-l2t
+@ItemsExplorer
+@GeneralGifter
+@ScoutItem
+@Mealuxe12
+@starbound-legend
+@SAgheerBissada
+@HFYanthropic
