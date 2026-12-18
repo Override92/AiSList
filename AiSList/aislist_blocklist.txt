@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89849
+! Total Channels: 89829
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -9079,7 +9079,6 @@
 @lonecolonist1
 @auralionrealm
 @GrandTheater-GY
-@TheLoreCompanion
 @ManhwaSOS
 @AlMETALFORGE
 @Baelful
@@ -12217,7 +12216,6 @@
 @thepromptAIworld
 @SanaAITales
 @FutureKwaai
-@realclipguy69
 @vision.craft_02
 @KelvinMichael-gj5zm
 @NYNTechplay
@@ -14126,7 +14124,6 @@
 @DramaGo-Go
 @shoppingsuccessmore3336
 @witzmonolog121
-@Duzuai
 @Knabogit
 @NanXyz9
 @PodsliceAi
@@ -16565,7 +16562,6 @@
 @bestlifemovies
 @blindajedivino1
 @majooliy
-@zenithxgamer99
 @oldhollywoodechoes01
 @JulianGoldieAI
 @MillionaireDramaStories
@@ -16882,7 +16878,6 @@
 @HeavenlyStoriesAI-q5x
 @TheOutlawedWest
 @SciFi_Verse
-@Sci-FiOrbitWars
 @Stories-of-Slavery
 @EbysHeart
 @user.zi-yue-story
@@ -20803,7 +20798,6 @@
 @themillenniumrock
 @Cijomon-d2j
 @ai_artist8879
-@AIGlamourFree
 @PhantomCosmos
 @VLTHRLAB
 @桃小滿
@@ -30410,7 +30404,6 @@
 @wildwestjustice-y1n
 @WILDWESTREALM
 @WildWestPromises
-@WildWestRomance-n1w
 @WildWestTalesYT
 @MysteriousWildWestTales
 @WildWest1368-r1k
@@ -30984,7 +30977,6 @@
 @SkaldurOff
 @EchoesOfNimrodel
 @kushkushnir
-@pappyschannel
 @surreal.symphony
 @pixo_vibes
 @SharedWaves
@@ -33065,14 +33057,12 @@
 @HFYStarborn
 @ForlornStoriesHFY
 @scifidude73
-@HFYMyronisSci-Fi
 @ColdFrontierHFY
 @COSMICHYPOTHESIS
 @HSYStories
 @HFYStarbound
 @hfy_story_hub
 @VoidScarHFY
-@StellarSaga12
 @STARWARSBEYOND-z9s
 @StarVerseX
 @DarkSideTheories
@@ -38267,7 +38257,6 @@
 @Sketch.It.Simply-yt
 @SilentFleetUS
 @asgsrelaxepic
-@AcreTruthYT
 @ෆzarah_leecutie_chan
 @DamonsMelody
 @NextGenAIVideos-h8f
@@ -44843,7 +44832,6 @@
 @lifesciencesAI
 @QuizWit-q5b
 @AscensionofMan-official
-@HelionHFY
 @HFYNarations
 @HFYCena
 @ConqueredHFY
@@ -44944,7 +44932,6 @@
 @GalacticTaless
 @VoidBornTerranThrone
 @EryvonisShortHFY
-@HFYKytheronSci-Fi
 @StellarHFYStories1
 @uchiyamatakashi9940
 @RedditX-Sci-FiVault
@@ -57192,7 +57179,6 @@
 @HFYStoriesTV
 @WildheartGalaxy
 @SortnSolve
-@CrownsandStarships
 @SciFiTalesYT
 @TheCaptainHfy
 @HFYStoryExtra
@@ -57215,7 +57201,6 @@
 @HFYVORVANE
 @HFYGalaxy-h6p
 @EpicHumanityinspiredHFYStories
-@HumanLegendsUnbound
 @EchoesofEarth-e7x
 @DeathworldEchoes-w3u
 @LovingThisFood
@@ -70989,7 +70974,6 @@
 @ProductReviewGallery
 @vesperhomeaesthetics
 @device-idea
-@cozychristmas80s-09g
 @bizbox09
 @prowlbox12
 @Cyber-PulseUS
@@ -84687,7 +84671,6 @@
 @nonotoons2025
 @HeavenScriptStories20
 @taekook-lmn1456
-@%E8%8A%B3%E8%8F%AF%E5%8A%87%E5%A0%B4ShortTV
 @AcademyofHistoryandCulture
 @HotdramaEnglish
 @CrudelyExplainedYT
@@ -84772,7 +84755,6 @@
 @mostaryan
 @QuietLoreOfficial
 @Sci-FiUniverse.X
-@InzyBrother
 @MemoriesStories-y4y
 @TheSpyWars
 @humn00000
@@ -84900,7 +84882,6 @@
 @CowboyWhenTheDustSettles
 @LonglueaMusic
 @ZorcoLegends
-@RgdSecrets
 @sadrimusicproduction4343
 @SupernaturalSeeker-7
 @ng%C6%B0%E1%BB%9Dikh%C3%B4ngt%C3%AAnmusic
@@ -89834,7 +89815,6 @@
 @MentesDeMexicoOficial
 @FuturoMXOficial
 @BlinkStory-f6d
-@TheExplainerZ-c6s
 @BobTheExplainer-e1s
 @NemoExplainer
 @WaitExplainToMe
