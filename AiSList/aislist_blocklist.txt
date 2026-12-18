@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89790
+! Total Channels: 89793
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -89806,3 +89806,6 @@
 @OfficialBuzzline
 @baremetal3d
 @BusinessVault_18
+@VORALYXO
+@IFUNLOCKEDSTUDIO
+@SimCurious4K
