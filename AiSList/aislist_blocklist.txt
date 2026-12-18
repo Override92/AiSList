@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89423
+! Total Channels: 89405
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -6343,7 +6343,6 @@
 @Elixeo
 @MindsetCapital_Elite
 @BabyNewsNetworkYT
-@pink-lama
 @TalesByAI25
 @ratanstudios-z5x
 @iranusawarnews
@@ -7229,7 +7228,6 @@
 @Somnara-j3s
 @Strategic-World-View
 @BrokenLegends-t8n
-@justsomeguystories
 @TopHistory-c1f
 @ChillVibesMusic999
 @VectorNews24
@@ -8201,7 +8199,6 @@
 @HFYUniverse
 @HyperAI-x
 @RiseMotivationDC
-@LifeLessonsLibrary-p5f
 @TalesbyEli
 @SilkSilhouetteStories
 @Talesandplotsss
@@ -9403,7 +9400,6 @@
 @BoyansRealmofMusic
 @ThisSongDoesNotExist
 @mystic.dreamlands
-@lorenzobettoli1202
 @aiwalksthroughtime
 @meditaiapp
 @TheelseviewTV
@@ -10668,7 +10664,6 @@
 @KARENSSTORY-d5t
 @Screenstoryxplain
 @JohnGotClipped
-@MasterBot-69
 @Onkelunc
 @EproductsEmpireAISystems
 @TheUnforgivingPast
@@ -13430,7 +13425,6 @@
 @lockedRecap
 @DramaAnimé-p3u
 @HarutoRecapsAI
-@skyrevoramusic
 @OrcSwornRomance
 @ApexHumanityHFY
 @Susurrosdrama
@@ -26308,7 +26302,6 @@
 @HolyHavana
 @ShadowoftheWest1214
 @InsideTheJungleFactory
-@ModernJourneyTV
 @CreativeASMRAi
 @simple_dividends
 @SevenBest-lrh
@@ -35797,7 +35790,6 @@
 @BeyondTheFold-g9t
 @aiphoriamusic
 @AIScopeAI
-@dumbdivas
 @HighSpeedPursuit-b1h
 @FlashpointWatch-v4w
 @BillionsGotTalent
@@ -35907,7 +35899,6 @@
 @Kahaniwalamannu
 @ifdattrue
 @Hypothetica101
-@narevooriginals
 @Skyeweighibli
 @EveryLevelGuy_yt
 @desi-ghibli-life
@@ -45310,7 +45301,6 @@
 @CarlJungsSchl%C3%BCssel
 @T%C3%A4glicheMotivation-j6m
 @DanHa-u2q
-@Shayar-k3z
 @CounterTruth-h2r
 @C%C5%93urdeLune-d1s
 @PSXG-i7r
@@ -64001,7 +63991,6 @@
 @studioaikatha
 @VexaraZero
 @Oliviathemountaindog
-@noahkuhn6273
 @Levende-Ru%C3%AFnes
 @Cosmiwhy
 @nova_ai_daily
@@ -64039,7 +64028,6 @@
 @OldCatManTalks
 @FarjanaAkter-66
 @ForlornHopeHFY
-@Five6Empire
 @Starforgepro
 @FruityVerseStudio
 @TheExplainerArt
@@ -64131,7 +64119,6 @@
 @%E6%9C%AA%E5%A5%88%E9%83%BD
 @BuildersRadar
 @SYNODI12
-@Happiness-444
 @robobeastbattle
 @ternward-music
 @ARCSOUNDST
@@ -65145,7 +65132,6 @@
 @SundownSessions-26
 @Kuttipattalam-k7v
 @CountryTunes-t3b
-@benchforce
 @DeepHeartStudio68
 @audiochair
 @Brainrotgang246
@@ -65153,7 +65139,6 @@
 @EddieWatsonMusic
 @yesbobo_songs
 @KittenDancer28
-@Mewtownstories
 @Ai_Creator1995
 @AnimaTubbe
 @suhhcreation
@@ -68364,7 +68349,6 @@
 @praywithuzoamaka
 @staywithabhivlogs
 @gtapulsegamings
-@mythicrankclip
 @realbabyverge
 @looni-o26
 @mvrcolee
@@ -68385,7 +68369,6 @@
 @rahasiarumahtangga-x3k
 @mrrana_moon
 @worldspictures
-@sherubhaiaioffical
 @gta_6_suu
 @arenapoptoons
 @ravix_world_0429
@@ -71021,7 +71004,6 @@
 @HankDoyleMowersYT
 @GuiaGeekofc
 @Top5-Best-pk
-@BrickByDay
 @inspectorpackage12
 @ExclusiveTechProducts50
 @SmartBuyerPcks
@@ -78675,7 +78657,6 @@
 @EPICOLDWESTSTORIES-d5k
 @WildWestRomance
 @LearningWanderers
-@DUKELOVESTORIES-3
 @LucasBLAudioStories
 @DadSoulDiaries
 @ElizabethGarcia-r8i5t
@@ -89439,3 +89420,4 @@
 @ab_master1
 @boring_money_math
 @chromecactusradio
+@golpojunction-s
