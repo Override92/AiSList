@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89598
+! Total Channels: 89608
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -89614,3 +89614,13 @@
 @%E5%AE%8C%E6%95%B4%E7%9F%AD%E5%8A%87Drama
 @HiddenAssetsPOV
 @susumusicxx
+@JeyronixReworksOfficial
+@guanxinzhidu
+@%E6%9A%96%E5%B1%85%E5%8A%87%E5%A0%B4
+@MUJIBGM
+@xinling-Music
+@%E5%A4%A9%E8%BF%98%E8%90%8C%E8%90%8C%E4%BA%AE
+@puntode.quiebre
+@morningmotiversity
+@mensajebudista
+@Rurir-playlist
