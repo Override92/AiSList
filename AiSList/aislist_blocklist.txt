@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89820
+! Total Channels: 89830
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -89836,3 +89836,13 @@
 @BlinkStory-f6d
 @TheExplainerZ-c6s
 @BobTheExplainer-e1s
+@NemoExplainer
+@WaitExplainToMe
+@Wildvious
+@PrehistoricExplainer-q4k
+@TimeExplainer-y1z
+@ExplainerGuy-t9f
+@StickmanExplainer-h1d
+@CuriousInstinct-j1b
+@SpaceExplainer_Official
+@SparkofWhy-g4r
