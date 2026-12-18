@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89839
+! Total Channels: 89849
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -89855,3 +89855,13 @@
 @chronomapss
 @VeryFinnishProblems
 @CallMeKuroTheExplainer
+@GuyExplainerHQ
+@SimpleExplainer28
+@MerajExplainer-b7o
+@nexexplainer96
+@TheSimpleExplainer-x8686y
+@PrecisionExplainer
+@SticktotheFacts-OG
+@Mr.MilitaryExplainery
+@Businessexplainer-y4u
+@legomanexplainer
