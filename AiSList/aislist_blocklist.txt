@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90163
+! Total Channels: 90173
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -90179,3 +90179,13 @@
 @Course-stack-02
 @RuggedGearGadget
 @explodedworks
+@ByteBandit.Raccoon
+@Simply_Ranked0
+@toolnest77
+@Motorvehicleexplained
+@TechFalloutTV
+@KRAFTY.KRAFT01
+@TechTVus
+@EverythingPluggedIn
+@TheExplainatorYT
+@BESTREVIEWSTOP10
