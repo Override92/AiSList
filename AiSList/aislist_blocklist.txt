@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90173
+! Total Channels: 90183
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -90189,3 +90189,13 @@
 @HOAKarenExposed98
 @HOABoundaryBattles-w5z
 @HOAVerdictVault
+@HOA_Justice1
+@HOAUnfiltered-x3m
+@HOAShowdownUS
+@HOAStoryCentral-v7h
+@HOACrossfire1925
+@HOADramawithSarah
+@HoaReally
+@BEATYOURHOAOFFICIAL
+@TheHOADramas4310
+@HOATalesLab
