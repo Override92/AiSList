@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90188
+! Total Channels: 90168
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -9269,7 +9269,6 @@
 @GenreFlipMusic
 @vortexia7
 @whatifsound-22
-@MelodyCraftChannel
 @AstigRadio-x5w
 @theragaprojekt
 @AI_Re_Sound
@@ -19855,7 +19854,6 @@
 @CrownofValhalla
 @CelticMistSoundscapes
 @Яровит.ехе
-@DarkWesternRock
 @JoJinksMusic
 @SunOverStudio
 @MuzycznyKalejdoskopAI
@@ -23527,7 +23525,6 @@
 @Aistorypro1
 @Harkun_ai
 @NetflixAITrailers
-@ReeyVerseAI
 @TrailerLabAI
 @theaicinema249
 @LucrativeCreativityAI
@@ -27474,7 +27471,6 @@
 @MegaToneJamz
 @herbalrhythmtv
 @soothingsoundsai-o5g
-@DigitalJam-b4c
 @NeuralAudio1
 @FlowStateBeats-c2y
 @GospelVibesai-l7c
@@ -30859,7 +30855,6 @@
 @UbuntuSpirit-z3h
 @RunebornMusic
 @mbah_ai-h6e
-@japaneseparentingway
 @VOXENDASOUNDS
 @AislingFolk
 @TheSungjiun
@@ -30908,7 +30903,6 @@
 @ValhallaBeats24
 @MusicanDragons
 @MadMusic_2026
-@AYNE-70X7
 @LoneWolfUniverseAI
 @Echoes-of-the-Highlands
 @SilentWarden7
@@ -34883,7 +34877,6 @@
 @WWIIAIRCRAFTVAULT
 @TheGentlemanMind
 @token-drift
-@IronLegacy123-n2z
 @phyrix_Explainer
 @GalaTicRecOningHFY
 @GeneticsBlueprint
@@ -44158,7 +44151,6 @@
 @The-WealthPOV
 @wealthpov-c3z
 @YourWealthPOVtv
-@POV-g8i
 @WealthhPOV
 @COPCAMPOV234
 @WealthPOV-YT
@@ -44304,7 +44296,6 @@
 @CelebrityZoon911
 @RayDaltonHomeSafety
 @CrownPulseUK
-@TheQuietLedger-f9m
 @HiddenAcres86
 @DealershipMath
 @AmericanPOWBox
@@ -49622,7 +49613,6 @@
 @MrBonafar
 @SapiensAscendantHFY
 @audioarchives.01
-@HyperFocusMusic286
 @OldSoulStar-g5w
 @TheVeggieToons-d6c
 @fairytalesPashto-g1o
@@ -63208,7 +63198,6 @@
 @MRKADIREDITS
 @TimeTravelAI-c4w
 @Anjalisahu_79
-@sanjeebhsda7061
 @BOXINGUNCLE
 @Piyushshortfilms
 @maheshravaTV
@@ -63400,7 +63389,6 @@
 @AIBibleHistory-t5x
 @Renderwars
 @aniqai
-@MODINAARMATI6.0
 @BibleChronicles-q9b
 @aifoji0
 @CaptaleAi
@@ -67823,7 +67811,6 @@
 @tardimasmr
 @munchandcrunchasmr
 @theworldedit-c7g
-@pumpphysics
 @mrdg-7
 @history-on-easy-mode
 @hotoke-sukatto
@@ -71192,7 +71179,6 @@
 @cronicasdapedra
 @zindagikerang3d
 @business-youth008
-@minxd湊
 @alvin-hayes-official
 @techshankarsharan
 @wildmaniax
@@ -71906,7 +71892,6 @@
 @TheAervonWild
 @Rotorium
 @hajworks
-@BoatsRevealed
 @UpdatesNature
 @Abigailcinemora
 @laurofonte
@@ -71978,7 +71963,6 @@
 @AdamMinnesota
 @CinematicApex
 @undertheprairiesky
-@meghfilms1
 @franhal9000
 @Uncovered97
 @nythoria-l4n
@@ -73188,7 +73172,6 @@
 @ChainOfCommandExplained
 @DomesticLifeExplained
 @GrundrissDeutschland
-@EuropevsAmerica
 @BrainUcheStudios
 @aiHardstyleStudio
 @GlobalAutoReviewss
@@ -73395,7 +73378,6 @@
 @synthkrone
 @SilentRoninZen
 @TheWarmNight-m4h
-@roninzen0901
 @SnoopyJazzRadio
 @Rio2077FM
 @TheSilentArchive-q1v
@@ -75665,7 +75647,6 @@
 @humanevolutionlab1
 @Unclejani-q4x
 @RatatouAI
-@weststorieslove
 @giggletales53
 @AcappellaLab
 @HeartsOaths
@@ -82275,7 +82256,6 @@
 @StoriesRua9
 @DriveCulture08
 @AfterTheWW2
-@HankCalloway1
 @quietwealth360
 @carownersecrets
 @allaboutgenesisauto
