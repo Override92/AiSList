@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89967
+! Total Channels: 89977
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -89983,3 +89983,13 @@
 @Sokk79
 @Velblitz
 @LunexMind
+@Volqeri
+@DocParadox-1
+@watch.primal
+@Khemu23
+@TAKES100-bad
+@SuperWatchable
+@ByTheClock
+@officialwired01
+@World-Wise-Studio
+@HushHour9
