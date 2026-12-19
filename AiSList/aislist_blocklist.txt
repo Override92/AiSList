@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90193
+! Total Channels: 90196
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -90209,3 +90209,6 @@
 @SEMA-c7o
 @JakeMakesSense
 @TerrarumYT
+@QuantumAndThought
+@AbyssF1les
+@NotHypothetical
