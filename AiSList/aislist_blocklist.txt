@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90183
+! Total Channels: 90193
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -90199,3 +90199,13 @@
 @WaitHow-WL
 @VoxelMech3DHQ
 @josscinematic
+@LeventBulutOfficial
+@I_HaveFelt
+@ASTRENCE-en
+@StickPsychOfficial
+@SimplyStrangePhysics
+@DrMasInvestigates
+@ThomasBlackridge
+@SEMA-c7o
+@JakeMakesSense
+@TerrarumYT
