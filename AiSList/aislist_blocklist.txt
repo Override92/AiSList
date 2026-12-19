@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90015
+! Total Channels: 90025
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -90031,3 +90031,13 @@
 @Manhwahindiexplainer9999
 @ExplainerStudio-S
 @DetectiveExplainer
+@TechAIExplained-1
+@pinoypaintexplainer
+@chessexplainer
+@LearningLagoonExplainer
+@explainerbeforeus
+@AIMindTrapExplainer
+@Rana_explainer
+@simpleexplainer-19
+@Jackinexplainer
+@Nikostoryexplainer
