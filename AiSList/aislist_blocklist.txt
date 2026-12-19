@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90197
+! Total Channels: 90201
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -90213,3 +90213,7 @@
 @DarkMythologist
 @motivatedpotato
 @grimloree
+@thehumanpuppetofficial
+@Kaieah-z8j
+@Nekokittygrl
+@GlitchVerseFilms
