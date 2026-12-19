@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 89928
+! Total Channels: 89938
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -89944,3 +89944,13 @@
 @TheQuietSoldier-d5f
 @MidnightNurseLetters-i6j
 @coldkarma-u8g9t
+@Flint.AncientWorld
+@imperfecthumantv
+@HumanityBeforeHistory-n9s
+@Jackexplains-l5j
+@Figurism
+@thosestickyfellas
+@Slightly_Wrong_explain
+@Enochforeal
+@Explainthepast-h
+@Quba-r9y
