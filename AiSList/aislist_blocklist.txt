@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90187
+! Total Channels: 90186
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -27308,7 +27308,6 @@
 @DecodeScripture
 @SpiceScroll
 @Maiorianus_Sebastian
-@SciencephiletheAI
 @WHISThiztory
 @TheEpicHistoryVibe
 @QuantumSpirituality-lab
