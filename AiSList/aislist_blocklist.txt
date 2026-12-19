@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90167
+! Total Channels: 90173
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -90183,3 +90183,9 @@
 @donjerryfinance
 @mason.money929
 @radhebhaktisagartv
+@EyesOnlyHour
+@LostClassicCars
+@ClassicCarKeeper
+@TheSupercarInsider
+@EVInsiders
+@autovoltgear
