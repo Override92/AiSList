@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90196
+! Total Channels: 90195
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -6011,7 +6011,6 @@
 @adjisonyt
 @boxtube5115
 @botanics
-@shiga_96
 @pastab01
 @aublockz
 @grimmsmile
