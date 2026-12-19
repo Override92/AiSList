@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90113
+! Total Channels: 90123
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -90129,3 +90129,13 @@
 @the-way-tech-works
 @ITProGuides
 @WaitWhatIfLab
+@NullTheEngineer
+@FixtureMeter
+@ThinLineTheories
+@TheHiddenLogic4u
+@TheExplainerYtb
+@BLOOP-EXPLAINER
+@EncryptonOfficial
+@sticktowonder
+@HiddenExplainerTv
+@F1DecodedTV
