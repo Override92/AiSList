@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90073
+! Total Channels: 90083
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -90089,3 +90089,13 @@
 @grootfootball-1
 @movievsbookaccurateroblox
 @montyholdsworth
+@COLDSTIXExplains
+@HydraLabsAI
+@DFifthWheel
+@PinoyExplainer09
+@ZackUnpacks
+@social-science-explainer
+@HiddenLedgerNews
+@Sketch.Explainerr
+@Code2Cad
+@watchtheexplainer
