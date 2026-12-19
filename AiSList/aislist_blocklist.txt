@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90194
+! Total Channels: 90174
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -10527,7 +10527,6 @@
 @TRALALELO-v4b
 @sleepy_christians
 @DragonscaleEN
-@Oscar-Theater
 @MiniShortDrama-e7z
 @GentleHorseDrama
 @Backyard-Bounty-l9k
@@ -21486,7 +21485,6 @@
 @CatsEatFirst
 @ilovecat-3
 @Meowtrix.AI91
-@aicatstory_3d
 @LearnwithFun1099
 @InnuAI
 @CUTEMEOWSTORIES-y9f
@@ -21527,7 +21525,6 @@
 @pawsiestudio
 @AliSabit-h5l
 @theaistorymaker
-@AImemeplanet
 @AniHumanCartoons.267
 @AnimalDreamsStory
 @DogCatWorld-o8i
@@ -21621,7 +21618,6 @@
 @BLHeartstringsStories
 @TheMafiaCode-n9d
 @Romance-Bytes
-@LovePetalsStories
 @OnlyVampireRomance
 @FrontlineEchoes-c4c
 @KoreanMafiaHeartStories
@@ -51178,7 +51174,6 @@
 @eautobiography.e
 @GameTuber123-b8y
 @TerranPledge
-@RoyHendricks1
 @FredHarrison1
 @LenaHunterHFY
 @ForgottenHomeDesign
@@ -57933,7 +57928,6 @@
 @Kaldrsong
 @dikaratasmusic
 @Sundownranch
-@JohnnyJackson-k8j
 @%EB%BD%80%EC%82%90-z5p
 @SmoothJazzVibes-c5m
 @PNAEntertainment-y9k
@@ -57962,7 +57956,6 @@
 @WatchWithLucky01
 @Averon-g4b
 @AIArtMagic-m7v
-@Niteshparve
 @WOODCARVING-u4c
 @Aminashahzadi_ai
 @AIHOUSEMADE-g6e
@@ -58096,7 +58089,6 @@
 @ASMRbananaai
 @Kalbotra
 @HectorsLight
-@AutomaticChef3D
 @AiAnimationWithJk
 @geethusaianimationvideos
 @kidsstory-o3y
@@ -68736,7 +68728,6 @@
 @魔燃漫剧社
 @theknifewhispererswe
 @plotharbor-s4z
-@dreamforcebrand
 @พลกชวตดวยหนอเมรกา
 @pandas-officials
 @blstoriesbyk
@@ -68821,7 +68812,6 @@
 @unforeseenctruecrime
 @wickloprivate
 @ka1juwavy
-@cinepulseaistudio
 @dramapop666
 @worldsonscreen
 @megaharvesttt
@@ -76335,7 +76325,6 @@
 @MirrorFairytales
 @tuantieu7558
 @harsimrankaur2376
-@Vision2030-y7o
 @PrameswarTuduPrameswarTudu
 @KIDSUNIVERSE-d8f
 @DriftIntoBharat
@@ -85430,7 +85419,6 @@
 @MarmaladeBoy-ENFJ
 @HealingMomentsDrama
 @DramaEcho-j
-@Tails-m
 @Ebonylifelessons
 @AritsuneBulathgamage
 @DramaHaven-o3b
@@ -85699,7 +85687,6 @@
 @JaydeMusic-y3t
 @whatmythology3013
 @Binge_Shows-j7f
-@Craving_for_sushi
 @Just-Stories-q4m
 @%E6%98%9F%E6%B2%B3%E5%8A%87%E5%A0%B4-s1x
 @GamerOdyssey-f1v
@@ -90014,12 +90001,10 @@
 @AIMindTrapExplainer
 @Rana_explainer
 @simpleexplainer-19
-@Jackinexplainer
 @Nikostoryexplainer
 @TheHumanExplainer-YT
 @ExplainerFinance
 @NexExplainer009
-@OutdoorExplainer100
 @TheVerifiedExplainer-YT
 @TheSystemBriefOfficial
 @QuarterTurnCo
@@ -90030,16 +90015,12 @@
 @ExplainerSubhan
 @BlackWealthExplainerHQ
 @StayHungry4Facts
-@GlitchyExplainer
 @geoexplainerCH
 @SurgicalExplainer3D
 @FG-the-explainer
 @thesoopexplainer
-@deathexplainerr
 @Nova_Explainer
 @SaikomanExplainer
-@The-Bizarre-Explainer
-@StickmanExplainerTV
 @TheAstroExplainer
 @Yankee_Explainer
 @JamTheExplainer.official
@@ -90090,7 +90071,6 @@
 @IntoTheGreenTV
 @SummerianExplainer
 @FlokiExplainer009
-@stickmanhypeexplainer
 @tragicexplainer
 @QuietExplainer
 @SemiSense
