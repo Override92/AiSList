@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90123
+! Total Channels: 90133
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -90139,3 +90139,13 @@
 @sticktowonder
 @HiddenExplainerTv
 @F1DecodedTV
+@Bytefy
+@EverydayEngineeringHQ0
+@AnimalExplainer1
+@wizexplains_official
+@stickmenexplainer1
+@ExplainerGirl24
+@explainersstories
+@HabitGarage
+@ThatSavedYou
+@OddlyEducational67
