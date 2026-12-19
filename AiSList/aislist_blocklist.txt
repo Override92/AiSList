@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90195
+! Total Channels: 90194
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -51341,7 +51341,6 @@
 @kajvideos16
 @theanatomyofascam
 @Rovskysound
-@mysteryrecappedofficial
 @Asexplaining
 @fastforwardclipss
 @DiTiRecap2
