@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90200
+! Total Channels: 90180
 ! Entries:
 @ChickofHonor-l
 @ChickofHonor-3i
@@ -6544,7 +6544,6 @@
 @JoelleShenassa-w6t
 @NetShort-app
 @Fyra-d1u
-@recapqin
 @DailyManhwas232
 @Mr.CreepinessUncut
 @GodKingDrama
@@ -11113,7 +11112,6 @@
 @CalmStrength-1
 @LilysStories-i7l
 @OldiesRockMemoriesHits86
-@EchoMusic26
 @OldiesLegend
 @GoldenGroove70s
 @Seenbyothers-r1e
@@ -15536,7 +15534,6 @@
 @EveryMusicalDay
 @TheExplorer-i4x
 @YesterdaysAmericanLife
-@GoldenChapters-u5k
 @PawsTunes
 @NappingOrange
 @Catnap_lofi
@@ -17198,7 +17195,6 @@
 @besttrendzoo
 @STORYVERE-h6l
 @Davidmor-x3e
-@HumanFateStoriesbyYM
 @HeartVoiceStoriesByY99
 @KindnessHub2.0
 @FolktalebyAKAY
@@ -35999,7 +35995,6 @@
 @SoyAlinaaa
 @natureandskymagic
 @BatyaMazel
-@ravensoul85
 @StellarPrismAtelier
 @%E6%9C%88%E8%81%B2%E8%A8%88%E7%95%AB
 @The1950sDreamMachine
@@ -37019,7 +37014,6 @@
 @Sonavolt
 @ClubBeatsRadio
 @midnightjazzradio
-@EnchantedLibraryRadio
 @ProfessorNexusAcademy
 @Starsfamous7
 @JackTheHappyFarmer
@@ -42444,7 +42438,6 @@
 @AfricanMysteryVault-g5d
 @ConquestChords
 @ShockingAfricanTale
-@jojoaivisualzone-ahmad
 @wondernestkids2.0
 @CalmLittleMinds8
 @vikingoathstorm
@@ -42848,7 +42841,6 @@
 @ASMRJESSI-u8j
 @ASMRCute1212
 @Asmr8.2MSubscribers
-@AbcAsmr-e3y
 @RaiKhan-i5n
 @wolfstori
 @WowkidsdiscoveryUSA
@@ -50908,7 +50900,6 @@
 @Cognevo
 @KolozsMarcel
 @cwm606
-@TheVanishLegacy
 @desmondcole-k3z
 @CuriofinanceExplainer-h7w
 @AmericanBattleArchives-j6r
@@ -51237,7 +51228,6 @@
 @UndercoverBossMoments
 @PageStandUp
 @WarstwyPsychiki24H
-@SplotyLosu
 @%C5%9Acie%C5%BCki%C5%BBycia-i8t
 @thutruong7296
 @tratschtv
@@ -51287,7 +51277,6 @@
 @bobdinar36
 @truecrimejournal-f7v
 @personalfinancefunshow
-@laughanvil
 @kajvideos16
 @theanatomyofascam
 @Rovskysound
@@ -61391,7 +61380,6 @@
 @SecretosDiarios
 @pickwiselab8011
 @SmugBean
-@frutinovelastop
 @DobbLaconte
 @RimBrakeRodeo
 @AhsanAli-e2z1t
@@ -61413,7 +61401,6 @@
 @englishstudywithPooja-e8p
 @Lamstories1987
 @NarrativeMotionStudio
-@bestunder5000
 @BestSmartReviewer
 @yucheng-n2z
 @LyrixaSongs
@@ -61849,7 +61836,6 @@
 @CrashCulture-cc
 @ZAZStudiogames
 @FioraAmbience
-@MicahBlue_official
 @ClassicalImmortality
 @imperial.classics
 @factus_mandus
@@ -68265,7 +68251,6 @@
 @小雨动漫社drizzleanime
 @نبض_القلوب_دراما
 @aman_k_films
-@鬼手醫仙紀事
 @몽상가ai
 @iagenerique
 @diljitdosanjhauratour2026
@@ -71509,7 +71494,6 @@
 @TheRohnMindset-p9s
 @%EA%B0%90%EC%84%B1%EB%A1%9C%EB%B4%87-w7n
 @PANDABEATZMUSIC
-@Melodies-Hits-80s
 @LorienVale-x1q
 @echoes-of-the-forest
 @CelticWaves
@@ -71793,7 +71777,6 @@
 @SurviveInsideTV
 @BrainSpoonYT
 @HarvestTitans-b3c
-@SavannahKingdom-e2b
 @tvoymukalteen3
 @GOLDEN-HORIZON-f4z
 @WatchLegacy-q3x
@@ -71847,7 +71830,6 @@
 @TheAnimalKingdom-k8e
 @cali4facts
 @whimguytv
-@MidnightPapaa
 @OddArkive
 @Worldinfo.in20
 @Somethingdifferent-y9s
@@ -71926,7 +71908,6 @@
 @OblivaneChronicles
 @SciFi-StoriesTeller
 @UmaroBalde-n4o
-@YOUNGANDRESTLESSOFFICIALNOW
 @stickvalleytv
 @WestboundWonders
 @AnimalHeroesStories
@@ -90194,7 +90175,6 @@
 @HOAShowdownUS
 @HOAStoryCentral-v7h
 @HOACrossfire1925
-@HOADramawithSarah
 @HoaReally
 @BEATYOURHOAOFFICIAL
 @TheHOADramas4310
