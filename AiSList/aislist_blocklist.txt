@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90208
+! Total Channels: 90188
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -559,7 +559,6 @@
 @short_worldai
 @gammacrews
 @cartoonwalastudio
-@pawtracks-jnk
 @cutecat_lovely
 @bravestorychannel
 @rescuetales38
@@ -2164,7 +2163,6 @@
 @aicatcute-nx3kz
 @cutecatslover-m9i
 @cat_lovers_real
-@catcatcute911
 @cutecats-w4x
 @funnyandcutescats
 @catworldcute-3f
@@ -2801,7 +2799,6 @@
 @againstallodds11
 @HFYQuantumpro
 @HFYSci-fiStories-r8o
-@GalacticPrincessHFY
 @HFYGalacticHumor
 @TerraFistHFY
 @HFYGlobalTales
@@ -2884,7 +2881,6 @@
 @EpicSpaceChronicles
 @HFYRecorder
 @TheLastOnesStanding-k3v
-@HealingMafiaRomance
 @EmpireRomance76_US
 @FatesGentleHands
 @CuriousResource
@@ -15920,7 +15916,6 @@
 @DoorbellShortz
 @Trueguts-r6w
 @thecocoexplores
-@BeyondReality2.0-VR
 @anicent_history
 @PastGone_Wild
 @Mystic_journey09
@@ -29627,7 +29622,6 @@
 @TitanTalesYTT
 @MimiDreamTales
 @TheCalmBlackTales
-@DreamyFairyTalesStories
 @talesbydel
 @TalesBeyondEarthOfficial
 @raredocument
@@ -33209,7 +33203,6 @@
 @SchloesserBurgen
 @TheCrownHistorian
 @TheIntriguingHistorian
-@UnleashedSecrets472
 @EternalRiftTv
 @ChristianTOON
 @Westeros_Untold
@@ -50212,7 +50205,6 @@
 @LoveSongsPro95
 @ontheverge-YT
 @SafeSenior
-@slowrockstations
 @UnleashedEngines
 @TemplarKhan
 @HollywoodConfidentialOfficial
@@ -50953,7 +50945,6 @@
 @HFYStarsmithTales
 @alexchenbuildsai
 @TheUnbrokenSpecies-w2b
-@Britain-Breaking
 @TheoCounts
 @CineMonks-l1e
 @vgmarcheologist
@@ -51101,7 +51092,6 @@
 @RankExplainedyt
 @LittleXenosHFY
 @lanceroygames
-@GLOVARQ
 @LindaMaynes07
 @rayharlow-u4x
 @OrbitX-f5p
@@ -68775,7 +68765,6 @@
 @beyondtalesbypurity
 @abyssfilesofficial-n8i
 @darksilverstories
-@theanimalrewind
 @moley-09
 @tigrerugientedrama
 @borderloom67
@@ -70387,7 +70376,6 @@
 @NMinusOneGrid
 @WaldenHiddenEarth
 @CodingBite
-@naturestepbystep
 @FossilFilesYT
 @ScamBaitCentralExtra
 @ChaosGeneratorrmusic
@@ -72401,7 +72389,6 @@
 @TheLastRule09
 @MortalDominion
 @TheirWorstMistake
-@hfystorie
 @kageplayx
 @PhantomGirlHFY
 @HFYSpaceOrcs
@@ -73656,7 +73643,6 @@
 @TinnyToonworlds
 @chefNusratkitchen
 @CinematicAIShort
-@aifilmssphere
 @dreamforgefilms_official
 @VibhorAIfilms
 @pomepomepome2026
@@ -80588,7 +80574,6 @@
 @puvavi
 @DrowsyConqueror
 @DramaWorksOfficial
-@VonaStories9999
 @WesternCowboyHeritage
 @dabaiciyuan
 @MassDrama
@@ -88610,12 +88595,10 @@
 @SciFiOdysseyStories
 @HFYREDDITSTORIE
 @TheTerranAscension
-@DejoUltimo
 @AlphaVerseHFY
 @TheStoryGarden-j2p
 @ViolinHyggeID
 @cozypopsdial
-@rockversehq
 @%E7%AE%80%E6%98%93%E6%95%99%E6%8E%88
 @baohuo-z4g
 @AuroraMusic6789
@@ -89096,7 +89079,6 @@
 @maptalk360
 @zyciowehistorie09
 @简易教授
-@whatifit.wasyou
 @powerdramas-aff
 @capitol_notice
 @ragnarockscountry
@@ -90203,7 +90185,6 @@
 @RomanceDramaChronicles
 @deepstories6
 @NebulonOfficialYT
-@minifm_india
 @The-Brainster
 @ScienceBeforeBed
 @dotdietworld
@@ -90222,5 +90203,4 @@
 @CastRewindReal
 @TheWastelandHistorian
 @DramaRushTV-h7m
-@SF-CH-96-y9l
 @HumanityUnsealedHFYStories
