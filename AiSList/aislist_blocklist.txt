@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90432
+! Total Channels: 90436
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -90448,3 +90448,7 @@
 @sahityayeralay
 @VillageCookingLife2.0
 @GhostLinesUSA
+@IronGiantsExplained
+@TheRailStory-31
+@ForgottenLabor
+@TrainReport
