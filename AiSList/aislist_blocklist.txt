@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90237
+! Total Channels: 90239
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -90253,3 +90253,5 @@
 @amirverse2.9
 @nixfallstudios
 @abuelalolacocina
+@metalslimy
+@Misterul_Profe%C8%9Biilor
