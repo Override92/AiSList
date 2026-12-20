@@ -19,7 +19,7 @@
 ! - Community votes indicate probable AI usage
 ! - Awaiting additional verification
 !
-! Total Channels: 1492
+! Total Channels: 1493
 
 ! Entries:
 @PapaMeat
@@ -1514,3 +1514,4 @@
 @鴻途劇場
 @番剧库追漫
 @頂好劇場
+@storytv_asia
