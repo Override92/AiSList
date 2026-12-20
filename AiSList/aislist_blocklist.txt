@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90403
+! Total Channels: 90413
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -90419,3 +90419,13 @@
 @BedtimeScienceChannel
 @IdleHoursMedia
 @zawnainglwin8029
+@boddastudio
+@CraftAndListen
+@samanyika
+@TheWhispersKingdom
+@HowTheyActuallyLived911
+@relaxingIrish
+@saladotexas6950
+@ManhwaCollection09
+@EDENVERSEVX
+@FoodsUnmasked
