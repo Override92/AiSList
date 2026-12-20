@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90284
+! Total Channels: 90294
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -90300,3 +90300,13 @@
 @sanafairytale
 @SnoozingSquire111
 @Salexplained
+@Vargrheimr
+@RomiMusik1
+@ForbiddenLoveTalesUS
+@MissionSpotlightKids
+@pkaylifestyle
+@mortals-monsters
+@RogueSpur
+@AILa_ME
+@Taclemedia
+@MirevaneEverafter
