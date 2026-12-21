@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 92743
+! Total Channels: 92725
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -2875,7 +2875,6 @@
 @HFYZenith
 @EpicSpaceChronicles
 @HFYRecorder
-@TheLastOnesStanding-k3v
 @EmpireRomance76_US
 @FatesGentleHands
 @CuriousResource
@@ -16409,7 +16408,6 @@
 @TylerReads
 @storynamed
 @Slideshowsv
-@SharpenM
 @RedditSphere-10
 @DISCO-PLAN
 @Dogometery
@@ -20625,7 +20623,6 @@
 @EchoesFolktalesHQ
 @fatibobofilms
 @AInymous-b3p
-@talesfromtheroot
 @SIOAITUTORIALS
 @AfricanTaleHaven
 @AfricanFolkstories_80
@@ -27156,7 +27153,6 @@
 @ExplainTheThings
 @BonaOF
 @TheNeuronautYT
-@SychologyOf
 @Milko-TheExplainer
 @LiamsBrief
 @ChefCalebYT
@@ -29525,7 +29521,6 @@
 @Wild.West.Tales.1850
 @VelvetEchoTales
 @CowboyTalesoftheWest
-@RosaTales
 @AFROKOREANLOVETALES25
 @Africanfolktalesbylia
 @AfricanfolktalesbyNA
@@ -52192,7 +52187,6 @@
 @MiniaturecookingbyPrak
 @HouseMath-usa
 @Meavel.avengers
-@InkwiseExplains
 @Mick.Media1
 @Jeremdoesai
 @japanwithteruko
@@ -53477,7 +53471,6 @@
 @Franklinlawusa
 @Hfyempiretales
 @haidyhamdan
-@amishhealth-z8s
 @narrativefinance
 @EdBrannigan
 @OutdoorMini
@@ -63682,7 +63675,6 @@
 @TheOverthinkerStudios
 @levhain
 @morion.official
-@sunset79-79
 @sunsetbeasts
 @NoTimeToReadTV
 @Unboxworks
@@ -65061,7 +65053,6 @@
 @Aianimationdigital
 @VibeEngines
 @Muskan_ai_universe
-@Bhogesh14
 @AxisMedia-f6o
 @SAIMOON-120k
 @DramaBloom77
@@ -65651,7 +65642,6 @@
 @AI..animation-w8d
 @JelDucksOfficialYT
 @neirominutkaai
-@X-Global-373
 @bichon__cooking
 @AiTalesAfrica123
 @AfaqueAliBabAr
@@ -65749,7 +65739,6 @@
 @ApocalypticPixel
 @mangamiru8
 @kifr%C3%BCchte67
-@ASMRGhibliKITCHEN-i4l4v
 @Fruizz_ia
 @CatCineStories
 @Laobo-e5c
@@ -67757,7 +67746,6 @@
 @empiresuncoveredyt
 @animatemyhome
 @papertrailhistory-s3j
-@victor17391
 @vicecityt07
 @kimicompany
 @せんぞのふしぎちょう
@@ -68205,7 +68193,6 @@
 @AfroLevantDeep-sx7
 @AtlasAbacus
 @AUROLASTUDIOS48
-@the-life-factor
 @thisislunyra
 @YORUNE-t8f
 @BOXLAB-m7s
@@ -68223,7 +68210,6 @@
 @miacookbook
 @meeshostylefinds-h9
 @lizokethenpc
-@idea-j9v
 @CalmingRelaxationMusicPiano
 @Dreamy-Seasonal
 @AncientHarmony-u8m
@@ -69284,7 +69270,6 @@
 @hfysoundscape
 @SkertyYT
 @CrownforgeStories
-@mungnyangbriefing
 @LuxMotionhfy
 @SilasBusiness
 @TheIronVoidHFY
@@ -69444,7 +69429,6 @@
 @BuyRadar-23
 @WattWiseReviews-e4c
 @ShelfCareHQ
-@lahistoriadelacomidaof
 @MysteryWithin-s7d
 @MLegacyYGO
 @VEED-LABS
@@ -69871,7 +69855,6 @@
 @Made-in-AI-yt
 @WhiteCAM-n8w
 @Nisharoy-status
-@%EC%9D%B4%ED%97%8C%EC%9A%B0-s9g
 @SpiritualTalks-c3q
 @AuraVerc
 @ModuloReviews
@@ -70090,9 +70073,7 @@
 @sunsetk79
 @avenger-prime_marvel
 @UntamedStatesYoutube
-@JamesDiscoveryReportYT
 @AllenExplainer
-@completefactoryprocess
 @TurnpikeTable
 @gadgetronesp
 @RetireeEstates
@@ -92759,3 +92740,4 @@
 @holygroundapp
 @cinefocustrailers
 @electricstuffreviews
+@iamtiredokay
