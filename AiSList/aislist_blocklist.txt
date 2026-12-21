@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 92368
+! Total Channels: 92371
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -92384,3 +92384,6 @@
 @OutbreakSimplified
 @Curious_Qn
 @lilysteentips
+@EmberRoam12
+@DragonGaze-m1c
+@EverHeartDrama
