@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90623
+! Total Channels: 90633
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -90639,3 +90639,13 @@
 @Time_travel_vlog-f2u
 @SakibBoss-j2i
 @MiniAIKitchen-w3k
+@MINIDHABA-s5e
+@NewAiLifee
+@JmanMarvelAI
+@WokeInTime-n9v
+@Tung-f4h
+@storyzooAi1-q2m
+@TalesbyFaith-m2r
+@storyAiBible-q5n
+@TheBiblePath-xAi
+@TheCatholicAI
