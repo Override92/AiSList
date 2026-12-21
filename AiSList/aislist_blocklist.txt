@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90633
+! Total Channels: 90643
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -90649,3 +90649,13 @@
 @storyAiBible-q5n
 @TheBiblePath-xAi
 @TheCatholicAI
+@AIinterestingfacts-c2k
+@Humaliaqat-h1x
+@AiCartoon-n1w5o
+@AI_Shortsrealistic
+@AICuteKidsCartoonindia
+@holadee2
+@AmitRajbhar-l7t
+@BananoAi-r3z
+@AthalZone-o4j
+@Officialgojo-r4l
