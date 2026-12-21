@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 92527
+! Total Channels: 92537
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -92543,3 +92543,13 @@
 @Vantage.America
 @ShadowsOfWar2
 @BuriedInTheDetails
+@Flight-Vault
+@MythVerdict
+@ForgottenGiants1
+@Forgotten_Files911
+@GigaFoundry
+@futurefeed3
+@JIGYASAWORLD09
+@InsightShip1
+@WWIISkyStories
+@UnusualStrangeExtreme-Bios
