@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90444
+! Total Channels: 90454
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -90460,3 +90460,13 @@
 @WhatIFandFriends
 @RaphExplores
 @GrowItEasy
+@DogTagFiles
+@addborder
+@ParadoxMint
+@ModernCombatMartialArts
+@Simplychemistry-l8d
+@BonusStageTV
+@HeyJamieTalks
+@SAMFILMS-e4f
+@oxua-tech
+@Chadi_Lahbat
