@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90653
+! Total Channels: 90659
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -90669,3 +90669,9 @@
 @21Game-q3m
 @tomandjerry-s5p
 @FruitflixAI-j5i
+@AISCHOOL-r6t
+@AIVLOG-j3i
+@FANTASYWORLDWITHSUGAM
+@SamerlyVidz-x9f
+@Delulubb-j9o
+@peterschink2189
