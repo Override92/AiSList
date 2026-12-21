@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 92355
+! Total Channels: 92360
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -92371,3 +92371,8 @@
 @infocafe4926
 @ZoyanShek
 @hongchenghuang-j6m
+@KayAndTay
+@FUYAOJVCHANG
+@StarlightMoment-en
+@%E7%9F%AD%E5%89%A7%E6%98%9F%E7%90%83-x8x
+@%E4%BD%B3%E4%BA%BA%E4%B8%80%E7%AC%91%E5%89%A7%E5%9C%BA
