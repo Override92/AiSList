@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90417
+! Total Channels: 90424
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -90433,3 +90433,10 @@
 @WhatIfKaiAnimated
 @KoboKai
 @technetiumm
+@RealAside
+@WonderVerseAIYT
+@ulinity-x3v
+@BornAsThemm
+@Justttt_Someone
+@cribtolegend1
+@Low-KeySuperhuman
