@@ -3,7 +3,7 @@
 ! Description: YouTube channel IDs of all channels on the AISList warnlist
 ! Homepage: https://aisloplist.com
 ! License: CC BY-NC 4.0
-! Last Modified: 2026-12-20
+! Last Modified: 2026-12-21
 !
 ! This list contains the channel IDs of all channels on the AISList warnlist.
 ! Channel IDs never change, so they keep matching after a channel changes its handle.
@@ -15,7 +15,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 1455 (unique channel IDs)
+! Total Channels: 1466 (unique channel IDs)
 ! Entries:
 UC-3EFheERl1W1z7IwmduzTg
 UC-4jBCkBdDLoxY_zrYkW9iQ
@@ -91,6 +91,7 @@ UC25jAu-PvMBZBmTWwSgw_GA
 UC27gdNzzYMrcjsVBbhwkL4g
 UC28P_vFSUQXFtqu0U2SSsyg
 UC28mudr47-QkO-WCCQi3SsA
+UC2Drr1d40twaDSgwQ3wG-pA
 UC2Wr9TnxcXSV_jG6316JRVA
 UC2YRbL8wY0LGOyKcopEQl9w
 UC2aTyawjhd8jthv9yeoz4qQ
@@ -177,6 +178,7 @@ UC6Hdb0rYhUk-11ZfgirRHoA
 UC6Iaz96RkYE-MOjnq5NPgqw
 UC6Lsx3Tgjs4A54rQJE10PKg
 UC6Lwv5jV4jZ2CcqxMT7GoVg
+UC6MQBzkP2-4EfhCe7QlN1_Q
 UC6NKG05LJRjwnI3Gc6-UmSg
 UC6NOA9puYPy_xZHArAPHWyw
 UC6OFGusZ5H7oXQZeKuOydHg
@@ -519,6 +521,7 @@ UCLYiXjmjNssmxXs5lGhJNbw
 UCLbv2cfPU3kn1-OuzP87Qvg
 UCLoe46vokIWT50lOoqcr5kg
 UCLp2cR0NxY60YM5FwabfgnQ
+UCLpG1PUwBMc0qsdBH5Vq3bQ
 UCLrEnhme_6p29fKrwBMXqnw
 UCM02SXOvv2r8-F2bA_FTONQ
 UCM0YvsRfYfsniGAhjvYFOSA
@@ -575,6 +578,7 @@ UCO8NvIONTw-S-T5CFX3W2Lw
 UCO9FPdeeveiA3MDGO4Ns3sw
 UCO9fJcmUP6CIoaTuVIVlgPw
 UCO9g5Ey1SEO3PnqDEFIOsIQ
+UCOF9cae-USj1p7QuQRocvNg
 UCOGqdfDRmzeiKZ0iHX6P5TQ
 UCOHDVn_NZ5jeFXLeGGqZEzw
 UCOHMCpEle7BqBh3BnIGuYGA
@@ -757,6 +761,7 @@ UCVeOmLDA8IVTTkmw1wEZRyQ
 UCVf4vsJR03GKwmQtRRiLG2A
 UCVls22oYFwUZAEEiRcqOYiQ
 UCVrQrS77rOEakNu5r8UBAYQ
+UCVrrEzxFvIDjM0w5a8LKYwg
 UCVsOquFq9G-ShGnR08IN8yg
 UCVtjBLca8zTePP7S2HFg4IA
 UCVu4yIoZbiReo_ddCxdYgXA
@@ -958,6 +963,7 @@ UCcKeTbUZa34td1DfziJid8g
 UCcLtvVZHBCB81ws0z63yexg
 UCcMRevq80ET4sogENuX1tng
 UCcSaYH4z0xeBsKQXtaVA2kg
+UCcTiROua8D7PlB0yvbCT3vA
 UCcY_XLrCSInSpk6-Ofg7USw
 UCc_Km1vjZ6vmkNOe3BonoMQ
 UCca--XnlRXIfVkdatHXpqcg
@@ -1009,6 +1015,7 @@ UCeKtz8WG4vaQTVLKRhh69tQ
 UCeLvlbC754U6FyFQbKc0UnQ
 UCeMcDx6-rOq_RlKSPehk2tQ
 UCeQxako6VfMVhgM9zFhvNZQ
+UCeVoqqNvUVH3NUCVWE3D83g
 UCeY2aiGS_XT0TlmXWEpF8ag
 UCeY3n48V6yKJz3YmKzqhyUg
 UCedhTLon8woMxSNpCdrqetg
@@ -1051,6 +1058,7 @@ UCg42eFhfw3VMvoxbnmNS74A
 UCg856ZKuI8NZ4aKupRCjPOw
 UCgEEamOZGJ5W5YzWtSKhGOg
 UCgG_Io05vof57-NowIkHf0A
+UCgGqR_4m9RB53Nuyb7ynwQQ
 UCgITnYOtD8EN_6XcIYv5U5A
 UCgJFQVCc44eJM96kFAWIrcQ
 UCgKehuPjghhQu-gq1EeM7IQ
@@ -1223,7 +1231,6 @@ UCnh2G2rvrQ5fHrPwOIa47Aw
 UCnilNjbFRRzPTkyq8p0o7kw
 UCnirSC-LvdZuhr3xsExK42w
 UCnkk8oBCC0HYqN0RL5zeqyg
-UCnp7taGqeR7DvVrt__U0_Wg
 UCnrSnjp0p2kDB-rN37077Rg
 UCnwUjPK7dXety-AJ4fNw_RQ
 UCnyrbg0-3GvZyqDSUqVXo2Q
@@ -1241,6 +1248,7 @@ UCoH2qJSyODQpBKsK63Moc6Q
 UCoIANUjak3te54EmXQnmZ0Q
 UCoIXU9as5xeCFQRD5SuKPiQ
 UCoJtvr8M8ODRDO7hnGMWJZA
+UCoLAPLQRFDCQDTnyl-KjU6w
 UCoTDAh0EkxeH9bgLiJV63Rg
 UCoXJtQ89Or4IR8IlzPf6VqQ
 UCo_XbucNz1018ouzp5_3GXA
@@ -1388,9 +1396,9 @@ UCvYP1_TiqTJtI9--wEQ5pyA
 UCvajGa7bYD0mycr3tgAgKIg
 UCvdoC8M-NFjhLSQuwhByf5g
 UCvfcAHwmUdicRdJ8qNwruew
+UCvhfPdU4HJvA2wZby-taqKw
 UCvmzAoR0Dl_by5ef76-TOfQ
 UCvrMHsFBJObry1PQ55bjFXQ
-UCvv0Zy25K_9wj_YyP4nDX3g
 UCvvd2QBVcOletZqoyuXr-IQ
 UCvyGjSdi4EHz9lGSSBukpnw
 UCvzD4cO8M-nxVncX_Hc_Jfw
@@ -1431,6 +1439,7 @@ UCxyvbETkZsC7cBHMkrbwgbA
 UCy-aBM4PCg9nBjZLaHLDaCw
 UCy6-V0dTuvNB_uFXpE5K5uQ
 UCyHHCzsbk0LM-FCfyri0rgA
+UCyJCIIjqeYaw4nKTwj_fkLQ
 UCyNGUfyQB1Er-fy_9zCrfgw
 UCyNfVP4kr0SHRg0ItzvNLiw
 UCyQoeqE8DGTy4Bijx58vDbg
@@ -1441,6 +1450,7 @@ UCyd4PuKBXbPZdKO-jI4h9jA
 UCygluA94sJGF_q0wN_mExSA
 UCyhabfslEClORFj_Qn1Rg_A
 UCyiUQhgQBn1XqgtUkW5XrFA
+UCyifcDuKtUk5oSIBWDDO5RA
 UCytcI-0uCaJ-bc2bAyu9LhA
 UCyu-qrB8I7BBxgKwoBu-UOA
 UCyvCPzaONFvrgp0f2ULyLkw
@@ -1448,6 +1458,7 @@ UCyvdWMCAGV-tx4XsFdK9s-g
 UCyxNr3Jowo7gODQ2q1t7lAQ
 UCz-DQStlLMBOTMGOlDoahlw
 UCz-rxehhsrMAyBEJdf4NG2w
+UCz0tMdOXzAVygbb_hIjGUXQ
 UCz11I1eKS5dJeGF-Ef2f5LA
 UCz88yatQ-tLMnbXhv7ZOozQ
 UCz9MVSo4yzjSl2AHSYidnpA
