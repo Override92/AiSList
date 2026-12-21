@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 92760
+! Total Channels: 92743
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -13576,7 +13576,6 @@
 @gechytech
 @TheAfricanStoryKingdom
 @nnesfolktales
-@veggietooniaa
 @FolktalesByLawrenceJames
 @Talesbymjruby
 @reallajaadeoye
@@ -13737,7 +13736,6 @@
 @voice_of_jose
 @Obscurience
 @HazardousHDTV
-@военныикурьез
 @MarvelAIVideos1
 @FractalWisdom
 @Empire-of-the-Mind
@@ -16203,7 +16201,6 @@
 @Process_to_Product
 @NextGenFactorAI
 @TechDotSumit
-@worldenglishhubtv
 @doodlefactsyt
 @智者talk論
 @story-verse85
@@ -16701,7 +16698,6 @@
 @musicihanproduction
 @MEALTIEYSTUDIO07
 @thesecretsofthebibleaiofficial
-@cedarhollowstories
 @puffdot
 @PKA-c7l
 @BillSmith-z6y
@@ -28346,7 +28342,6 @@
 @shoxrux_creatorai
 @ForbiddenAiFruits
 @SweetFruitDrama-l
-@Aifruitstories-t7f
 @FruitAiDrama
 @FruitsStories4you
 @Fruitstories-d5x
@@ -42375,7 +42370,6 @@
 @peregrinefalcons314
 @AbisAfricanStories
 @HfyNavalBattleZone
-@Nehas-Baking
 @AfooProject
 @DarkvikingsEpic
 @SHs_Mind_Matrix
@@ -43229,7 +43223,6 @@
 @simplyvikings
 @Northerntide13
 @AnyaMetalRequiem
-@VikingosDePalo
 @VikingStromSong
 @USMilitaryArea1
 @VikingFlame
@@ -43463,7 +43456,6 @@
 @thefinalshiftDocumentary
 @rodneyberg6742
 @skillworks1001ways
-@MotoLogic_real
 @TheDarkHourFinance
 @Scandal-qt7wf
 @oorigoo
@@ -46792,7 +46784,7 @@
 @EndlessForecast
 @WildActuallyFacts
 @Unvela
-@ShieldwallSaga
+@gianthandkr
 @quietworldproductions
 @UnsentDiary-j3p
 @humanlyte
@@ -48714,7 +48706,6 @@
 @BabyComedytvz
 @ADEOLATALES
 @crooked-fm
-@English_Story_Learning
 @Midnight_citypop_records
 @TechBoulevardTV
 @BellyBitesASMR
@@ -49670,7 +49661,6 @@
 @risewithmindd
 @zebsal
 @rraphcat16
-@shashygames
 @MagicAITools-pr2ys
 @larpboss
 @HFYHunterPlus-x1k
@@ -62473,7 +62463,6 @@
 @LaksAIChannel
 @sjai-t2k
 @Angel.AIstoryfaceless
-@babyshorts-f3x
 @Ankushff4-5
 @aiaamir00
 @Aibledllab
@@ -64618,7 +64607,6 @@
 @DecemberAfricanDarkTales
 @Ojayzstudio
 @aitafoolumese346
-@TheUntoldChapter-001
 @theconcourseyt
 @Queer_History_Explained
 @readable-z6b
@@ -64867,7 +64855,6 @@
 @AIARTBible
 @aibabycartoon-h3o
 @AiBible_Journey
-@AiBibleChatolic
 @AIBibleMessages
 @aibiblemotivationtelugu
 @aibiblemusicchannel
@@ -65159,7 +65146,6 @@
 @GhibliHome333
 @%E9%9D%92%E8%95%AA%E5%8A%87%E9%9B%86
 @tinyaikitchenai
-@BabyTalking-l5k
 @Neorender94
 @%D8%B9%D8%A7%D9%84%D9%85_%D8%A8%D9%84%D8%A7%D9%85%D9%86%D8%B7%D9%82
 @MissAI234
@@ -66727,7 +66713,6 @@
 @StevenSeagalConfrontation
 @HanasCloset
 @MartinEllsworth
-@Tatertron-AI
 @peoplehistory-d5n
 @toonreality55
 @TransformationShortFilms
@@ -67845,7 +67830,6 @@
 @unsolved_earth_mysteries
 @吴玺-j2e
 @arthurgabrieldutradesousa-d9h
-@auntymask
 @pastorolojaa-storyteller
 @praywithuzoamaka
 @staywithabhivlogs
@@ -68465,7 +68449,6 @@
 @appealbyduke
 @moviesdramavideo
 @loxlandia-p7r
-@brokenbolttv
 @vistargta
 @camdocket-us
 @michaelcainememories
@@ -69084,7 +69067,6 @@
 @SmartDealStudio
 @BikeFuture-o7z
 @SparkleVibes-g2j
-@WhatIfthishappensto
 @FactDiscovery-q2n
 @cartcheck-e3s
 @snazzyset12
@@ -92776,3 +92758,4 @@
 @alanbensonfansbbb
 @holygroundapp
 @cinefocustrailers
+@electricstuffreviews
