@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 92597
+! Total Channels: 92607
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -92613,3 +92613,13 @@
 @Oddlywise-060
 @OddlyRenderedClips
 @whenmusicstopped
+@OddlyXplaned
+@OddlyTruePainting
+@oddly-doomed
+@TheOddlyCrucial
+@OddlyHuma-n
+@OddlySketched
+@Oddly-Physical1
+@oddlyphysicshq
+@OddlyRenderedShorts
+@OddlyHystorical
