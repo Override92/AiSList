@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 92767
+! Total Channels: 92775
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -92783,3 +92783,11 @@
 @explained_well
 @Zona-Primitiva
 @jlewvibrations
+@NORTH1WOODSTUDIOS
+@Weltakte-q4r
+@espelho_da_mente
+@KaitoShinkan
+@ArquivodoMovimentoPerdido
+@KaiDrakOfficial
+@LucroDisfar%C3%A7ado
+@ChapterunknownAI
