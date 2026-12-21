@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 92385
+! Total Channels: 92395
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -92401,3 +92401,13 @@
 @ReggaeLegends-w5r
 @ReggaeBassFactory-r6n
 @Akreggaeska98
+@ReggaeNextWave
+@GoldenRocksteadyReggae
+@NovaWave45
+@reggaedreamremix
+@DeepBassReggaeDrive
+@ReggaeRootsss
+@ReggaeNova68
+@CountryRoostReggae
+@Reggae_Flux
+@REGGAETROOTH
