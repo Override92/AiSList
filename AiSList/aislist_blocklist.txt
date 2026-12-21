@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 92427
+! Total Channels: 92437
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -92443,3 +92443,13 @@
 @CowboysReggae
 @Justreggaesoul_ph
 @ReggaeMusicParadise
+@islangreggaeph
+@DeepBassReggae-i1f
+@MAHINAHONReggaeMusic
+@RelaxReggaeTunes0805
+@ReggaeHitsTagalog
+@SunsetReggae-v1v
+@RusticReggaeRecords-j6l
+@ReggaeLoveVibes-v2d
+@Reggaereborn-k2f
+@ReggaeMood-f8h
