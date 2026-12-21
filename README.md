@@ -31,13 +31,13 @@ Don't forget to set your username in the settings.
 
 | Rank | Contributor | Contributed Channels |
 |------|-------------|---------------|
-| 🥇 1 | [@crazypillx](https://github.com/crazypillx) | 20786 |
-| 🥈 2 | [@Thibaultmol](https://github.com/Thibaultmol) | 17482 |
+| 🥇 1 | [@crazypillx](https://github.com/crazypillx) | 20937 |
+| 🥈 2 | [@Thibaultmol](https://github.com/Thibaultmol) | 19418 |
 | 🥉 3 | [@www2](https://github.com/www2) | 5989 |
 | 4 | [@Robert Ivens](https://github.com/Robert%20Ivens) | 4980 |
 | 5 | [@magikarp](https://github.com/magikarp) | 3794 |
 | 6 | [@FedupOfAI](https://github.com/FedupOfAI) | 2348 |
-| 7 | [@skepticman](https://github.com/skepticman) | 1299 |
+| 7 | [@skepticman](https://github.com/skepticman) | 1300 |
 | 8 | [@sickc](https://github.com/sickc) | 1202 |
 | 9 | [@dv](https://github.com/dv) | 966 |
 | 10 | [@Davin](https://github.com/Davin) | 921 |
