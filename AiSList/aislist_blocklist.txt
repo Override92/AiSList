@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 92537
+! Total Channels: 92547
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -92553,3 +92553,13 @@
 @InsightShip1
 @WWIISkyStories
 @UnusualStrangeExtreme-Bios
+@WorldWarofficial01
+@CompassClaw
+@HiddenWarChronicless
+@WW2Fragments
+@TwinOldStories22
+@ReefReportV1
+@Knowctopus
+@EcesCuriosityCabinet
+@AirplaneEnthusiastsPlayground
+@AnimeToneIRL
