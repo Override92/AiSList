@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 92517
+! Total Channels: 92527
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -92533,3 +92533,13 @@
 @StickTheExplorer
 @ModalAiKiDuniya
 @TheObscureArsenal
+@zoobletv
+@BuriedHistoryYt
+@MachinesWeaponsofHistory
+@PigeonDispatch-e
+@TheFactForgeLab
+@SIDDUSIMULATOR
+@Vector-Tales
+@Vantage.America
+@ShadowsOfWar2
+@BuriedInTheDetails
