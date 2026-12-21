@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90497
+! Total Channels: 90500
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -90513,3 +90513,6 @@
 @AgathaGrace-m7c
 @jamesfadeyi-pv3jl
 @EbubechukwuEsther-e9v
+@Americanpulse-e4w
+@Yaseen_vlog-n7p
+@UnderEngineeredShorts
