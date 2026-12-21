@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 90550
+! Total Channels: 90553
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -90566,3 +90566,6 @@
 @marvelAI-q4z
 @LighthouseAI-z1y
 @AIStoryScapes2
+@cinema-f5m
+@AImaker123-z2o
+@fruitsstoryailand
