@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 91578
+! Total Channels: 91588
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -91594,3 +91594,13 @@
 @KPopDemonDrama
 @KolenangY
 @Timeless_P_O_V
+@HistorischesErfurt
+@MiniCar_X
+@Ghibliminiature
+@GhibliCozyStories-j9y
+@TheTalesOfGhibli
+@Ghiblitimes-4U
+@AnimationFunwithAI
+@HappyToonsanimations-p8n
+@miniature.ai.cooks07
+@KidsPoemsPlanet
