@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 91608
+! Total Channels: 91618
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -91624,3 +91624,13 @@
 @AiKidsStory09
 @SmalldogsBreed
 @jesus_beyond
+@RedoubtLog
+@BackseatPranks
+@ManhwaNovaRecap
+@Animerealistai
+@EtherealWebworks
+@jennymakescontent
+@Podcastic_Queen
+@kpstories-Tv
+@letghiblicooks
+@TamilGhibliKitchen
