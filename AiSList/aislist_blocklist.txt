@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 92547
+! Total Channels: 92557
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -92563,3 +92563,13 @@
 @EcesCuriosityCabinet
 @AirplaneEnthusiastsPlayground
 @AnimeToneIRL
+@WWVAULT2
+@The_Flight_Files
+@ww2lifelines
+@naval_doctrine
+@storygram-01
+@tunientertenmenttv
+@Oceanwreck
+@PropellerLabAviation
+@%EB%9D%BC-j2f
+@RiseAndRelic
