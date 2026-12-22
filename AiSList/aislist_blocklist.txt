@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 92982
+! Total Channels: 92992
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -92998,3 +92998,13 @@
 @MarioKartFlix
 @SATORSQUARE_EN
 @GlobalGearWatch
+@BerkSCIENCE
+@VerdictSansFard
+@Margin-Tales
+@PaperLanternHistories
+@GadgetStarReviews
+@OriginOfScienceBD
+@SquareOneNotebook
+@KineticKeen
+@EpistemeVirtuousQuerier
+@dealdashh
