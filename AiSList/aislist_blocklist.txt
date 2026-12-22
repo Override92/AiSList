@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 92872
+! Total Channels: 92882
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -92888,3 +92888,13 @@
 @VaultOfBetrayalUS
 @HankDawsont
 @rebarlab
+@BareBonesPhysics
+@micadocs
+@streamlinelineup
+@SpaceMadeVisibleYT
+@ChoiceCrafterZone
+@KingsAndLedgers
+@AcquistoPerfetto
+@YardGearMath
+@CosmosInQuestion
+@ironbarklane
