@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 92772
+! Total Channels: 92782
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -92788,3 +92788,13 @@
 @TestedChoice01
 @shoppinghouse240
 @SmartHomeFinds-i2h
+@beyondcurios-f4x
+@GearReviewFindsHQ
+@clayfield-v9n
+@AliExpressReviewHub
+@GreenBatteryTools
+@EverydayEssentialsExplained
+@CosmicMystery-w2u
+@electronicsproductreviewer
+@BeyondtheUnthinkable-l9e
+@BTFStories-o1t
