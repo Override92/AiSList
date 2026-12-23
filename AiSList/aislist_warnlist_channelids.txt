@@ -3,7 +3,7 @@
 ! Description: YouTube channel IDs of all channels on the AISList warnlist
 ! Homepage: https://aisloplist.com
 ! License: CC BY-NC 4.0
-! Last Modified: 2026-12-21
+! Last Modified: 2026-12-23
 !
 ! This list contains the channel IDs of all channels on the AISList warnlist.
 ! Channel IDs never change, so they keep matching after a channel changes its handle.
@@ -15,7 +15,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 1476 (unique channel IDs)
+! Total Channels: 1485 (unique channel IDs)
 ! Entries:
 UC-3EFheERl1W1z7IwmduzTg
 UC-4jBCkBdDLoxY_zrYkW9iQ
@@ -72,6 +72,7 @@ UC1IhbQTh-wGnTEhmO0FT0Iw
 UC1KNH2NZXNpdGJy7dAcCIrQ
 UC1KTF8Fdk4Ss56D0OIRsHwA
 UC1MKpOYvNwrMH5wrMOXBlFA
+UC1NBZNkGMjkjtIpKIpvO9Ew
 UC1R_lI0qCWtlaZXDFCG73Rw
 UC1T_xmvd6_eT2BQFy6CQ1rA
 UC1Y-1UXMdumHgRiEjfSp1Fw
@@ -200,6 +201,7 @@ UC6zBA-vFwjqHv3A3YfiAFPg
 UC73J4LOqaz9ybAC4lO_mW6A
 UC75D8GjbdsBw9VgmGViVxJQ
 UC75Ul4Pj3pwNhtx3LY0qbrA
+UC761iZf6zKQACGm6Wsu_b5Q
 UC7AzlnaS5lix7JzFnVjr_iw
 UC7CZHOwiQt_1QWk0_OHHT3Q
 UC7Eef1bJ18d-ComE-V7YpJw
@@ -498,6 +500,7 @@ UCKoo9Wmjawt9F3NI5L4wdnQ
 UCKpSeX1L6Xqk8td7O1ChfgA
 UCKudD3b4NC8JfRVMFTrtOEg
 UCKwk_aV0yL8e_xe_NYQLROA
+UCKxV7t9tK_vJ4xk-PsjeCbQ
 UCL-TofzedtcmjmeH8X8hWjQ
 UCL01QG9rG7Nvv5OBRZ7P-Fg
 UCL2hOcfXAxD44bGz0JIf-dA
@@ -674,6 +677,7 @@ UCRYJYIAQ4jZ6Hep_lEoih4Q
 UCRaCL1MVwbBPvwSX4cePNOg
 UCRbuh5Eyfv6OQvd2hPX5ziw
 UCRdwltwQcTHPkGiUJd_0kkg
+UCRefRVzYfJj98e4b1BcgP2A
 UCRgGQFlVnBKsZoOw85ddpPQ
 UCRjAkxgaKK_XUNGBLqCF3tQ
 UCRjKgbDjd7W8VVHCpVA4p6w
@@ -790,6 +794,7 @@ UCWlCqtz7CLEG4VAeeBXpaSQ
 UCWoR-AjB3qrmnijD5YBB67g
 UCWtIko1Z11VcOTFjXxgSPpg
 UCWv5trnhnHLvHRKicdqIjMw
+UCWvt5ezyPV0AcAD23Gg0Gew
 UCWxOhNQZrXbNn53txJy8jZA
 UCWyfdVMtW2EKglqhmKVteGQ
 UCX-UD3rfzqN03alrKVy7tMg
@@ -1071,6 +1076,7 @@ UCgMT8CmtTMs5R2CKdCpgPUQ
 UCgOdxeldBqWbmy3TWYHPEiw
 UCgSuOp7yg020sIHlES2KMNw
 UCgV0XiAesMW_-P4nkvMdVSw
+UCgZ6m5x00aYCaNilAVK_nPw
 UCgZ7vi_salfbAQ5bV_2U61g
 UCga21giCua6II2w2spgaJ5w
 UCgbz3NyfdS_D2RDau5Xenow
@@ -1177,6 +1183,7 @@ UClSl0XvOt5PzJWDUkwsQURA
 UClTnNoi8zUqyNAzsUl68F8Q
 UClU4X_4-eq_NSQYY9RoQ1wg
 UClUV-xB6kX1dg6X-US9U7OQ
+UClV3Ej41J5jhAPMsjIxiQ9w
 UCldnLLYMXEISsAtGEV7UPzQ
 UCleIDRmHszshxvWFeAAn0Yw
 UCleoRM6IOsrBvPuNKUvPrNw
@@ -1272,7 +1279,9 @@ UCp0ABbzLbN0y2krx6_1bJMA
 UCp8rrxaN7NLimXb3xk1f5Bw
 UCpA6kmaK39eCxnlhD8bHOeQ
 UCpCvRlo4kDed8v28wELYGhQ
+UCpMtKD8YJQMC3SL4WEg7MEw
 UCpRDzm5RzyizuFt_Qj4JuOQ
+UCpTFC55IczUdsmyAqKPR1zQ
 UCpW03DNoiLlt9eEhFlHqADw
 UCpX7qamEPxpEp3SPamHirFA
 UCp_2i1GzK99k5JsbuPPL8iA
