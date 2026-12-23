@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 93146
+! Total Channels: 93136
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -2533,7 +2533,6 @@
 @TradeX-194
 @QuickLitExplained
 @FeynmanExplained
-@Artificialproductions_backup
 @worldwidedeception
 @BritishWarWeapons
 @HistoricalPhotos-o5r
@@ -3813,7 +3812,6 @@
 @AfterAutomation
 @WorldwideCourt
 @HOAOutcry
-@harborhoa_k24
 @SovereignJustice
 @theHOAlab
 @HoaKarenToday
@@ -14931,7 +14929,6 @@
 @WhatIfDance
 @DuceGT
 @ookklllllll
-@LuqmanAutomation-e5v
 @The_Daily_Downshift
 @FearlessOutdoors
 @militarylabtv
@@ -30068,7 +30065,6 @@
 @FinanceBureauOfficial
 @CheatingTruthTales
 @CIBERTALES
-@MeerkatExplainsFinance
 @InteresThinkss
 @ItsThinkerLounge
 @CyberTales-channel
@@ -30084,7 +30080,6 @@
 @RadarTales
 @Thinkly5
 @Thinkplicit
-@RomanticWestTales
 @ThinkPopus
 @ScallingTales
 @ThinkSparkz09
@@ -32935,7 +32930,6 @@
 @OrchestralRock
 @WaveEchoes-universe
 @BLACKRIFF-s8h
-@CrownOfShadows-t7l
 @Kelnova-d8s
 @Wisdomfriday-p1d
 @sdqawwaliurdu-r7s
@@ -32943,7 +32937,6 @@
 @elzoratv
 @clone.creatives
 @fellnahde
-@merryspark.official
 @aiunlocked19-f1f
 @cosmicsoundmeditation
 @theexhibitbox
@@ -38017,10 +38010,8 @@
 @GrinHFY
 @NexorianSci-Fi
 @WesternWriters-y6y
-@Sketch.It.Simply-yt
 @SilentFleetUS
 @asgsrelaxepic
-@ෆzarah_leecutie_chan
 @DamonsMelody
 @NextGenAIVideos-h8f
 @DatumTv
@@ -54835,7 +54826,6 @@
 @RNVisionFilms
 @AIKitchenWonders
 @AIverseIndia-g7k
-@WorldPowerInsider
 @Project_Starbound
 @Papriofficial12
 @HealthMinuteAIOfficia
@@ -55345,7 +55335,6 @@
 @Tinychefs-AI
 @TinyTaleWorldEveryone
 @alys_ai_world
-@mia_cozy_haven
 @TheDailyDoorbell
 @povguy_12
 @AuraterraFilms
@@ -55367,7 +55356,6 @@
 @GhibliStudio-e2c
 @eSIMGenius
 @JARVIS_AI_2.0
-@past_visions-p4b
 @LoQueMiPadreNoMeDijo
 @Ancientscollstv88
 @Ai_for_you-2es
@@ -57245,7 +57233,6 @@
 @PaidForwardStories
 @StoryVerse-f2v
 @storytime-s5x
-@AhamadullaHasan-jk6yd
 @StilleHelden-v7i
 @TheMidnightArchive-y9g
 @ComfortTales-c7p
@@ -67768,7 +67755,6 @@
 @byeol가루
 @happiness-studio1
 @thedistilledstory
-@trapversegame
 @mayavihub
 @blackhatmrr
 @fraclipp
@@ -70670,7 +70656,6 @@
 @BeastlyTrue
 @ManchuMike
 @YardToolGuide
-@leeko-h4n
 @baronessbanter12
 @GearFindsS
 @casaforte12
@@ -93162,3 +93147,8 @@
 @kenuntilted
 @theointheorystudy
 @divyakathasansar-v8u
+@dabaddest1.8.7
+@truptighiblismallvillageshorts
+@aibast2026-u5
+@kagalroblox
+@lafzesukoon_01
