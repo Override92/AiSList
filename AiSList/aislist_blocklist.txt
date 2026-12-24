@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 93062
+! Total Channels: 93057
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -25658,7 +25658,6 @@
 @FactoryWorld0.1
 @AI_Veggie_Tales
 @ItsWaitWhatTV
-@BRO_AI5
 @NexifyHub-123
 @FBILegends365
 @bodhisamudra
@@ -33811,7 +33810,6 @@
 @AlphaRomanceVault
 @WordWeaverRoom
 @runeborn-shaman
-@valerie_dark
 @MelodiousGospelHymns
 @MoodVerseMusic-z3f
 @VERSEUNEARTHED
@@ -46432,7 +46430,6 @@
 @AfroMafiaRomanceChronicles
 @SoulChoirAfrica
 @AfroKoreaMemoirs
-@gloriaAfricanFolktales-f6j
 @Afro-KoreanLore
 @AfricasUntoldStoriess
 @JCStories-RealandRetold
@@ -46967,7 +46964,6 @@
 @marymarytubbey
 @Enfooyoo
 @AfroKoreanStories2
-@rival_riz
 @BoneFatherOffical
 @AfricanAdventureChronicles
 @Whattopiaofficial
@@ -47147,7 +47143,6 @@
 @FuriousCars1-g3t
 @LadysMart%C3%ADnez-k3y1m
 @%D9%88%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D8%AD%D9%82%D9%8A%D9%82%D8%A98
-@WhatifStudios-h
 @taviesi
 @AftertheFadee
 @minutetheoryanimations
@@ -47168,7 +47163,6 @@
 @Imagina-Si-yt
 @KabeyGuy
 @ifsimfilms
-@impactsimulations
 @1Dot-tv
 @R.tTalks
 @Khayali8
@@ -52464,7 +52458,7 @@
 @algorithm-fuel
 @MohamedSayed-vu2hr
 @HeritageIconsYT
-@TexasRob87
+@southofnormaltv
 @homeguardusa
 @NobleGooseAnime
 @BarristerEthanBlackwood
@@ -58887,7 +58881,6 @@
 @SolVerseHQ
 @ClayJayMovies
 @NammaDogChef
-@aiworld88g7z
 @AIChefLabOrg
 @RekuAiWorld
 @Ansari4Anas
@@ -58928,7 +58921,6 @@
 @Ai_unlocked-17
 @AIVIKINGMUKBANG
 @3channel-t5g
-@orginal_ai_video
 @Aminationmotionverse23
 @AiVlogs217
 @orinyachinyerejuliet9486
@@ -67296,7 +67288,6 @@
 @nova_and_zeph
 @bubbledramaai
 @inquisitionsoundscapes
-@perfect_tales01
 @realchinaindollars
 @titansagatv041-mj
 @paperliliesstudio
@@ -71265,7 +71256,6 @@
 @WestboundWonders
 @AnimalHeroesStories
 @madanscourtroom
-@loveframestudio44
 @BATTLEWARMOVIE
 @ULTIMATEDramaMovie
 @QueenofTwists
@@ -80094,7 +80084,6 @@
 @pokasdear6482
 @WildMafiaRomance
 @TheRavensScrollHQ
-@MSVAFRICANFOLKTALES
 @nhuho5496
 @TheeSportsGuy
 @martycamm1153
@@ -80389,7 +80378,6 @@
 @HistoryScrollsTV
 @78destiny1
 @Loreveil-TV
-@mubexplain
 @FortunefolktaleTV
 @Selinastorytime1
 @Dj_Nemu_Sagarpur
@@ -93078,3 +93066,10 @@
 @konsum-kollegen12
 @balkanstil-o3n
 @evermorepictures01
+@storytimewithkizzy
+@oddlyengineered0
+@kicdtv
+@videodraft
+@otherworldstoriestv
+@zubialiyt
+@afelum
