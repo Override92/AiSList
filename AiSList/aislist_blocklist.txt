@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 93082
+! Total Channels: 93062
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -9893,7 +9893,6 @@
 @fantasyASMRrooms
 @MugenPalette
 @DoorToAmazingWorld
-@MinionASMR1
 @asmr.gem5
 @AIRevealASMR
 @LumoraAIASMR
@@ -11062,7 +11061,6 @@
 @NaturalHealthRemedies
 @GardeningandSunshine
 @KeithRichardsTheUntoldLegacy
-@GreeneWisdom
 @hyjju-w3s
 @FroggyFreshUniverse
 @FamilyJusticeServed
@@ -18212,7 +18210,6 @@
 @MidnightAi-w3s
 @IslamicKidsOficial
 @CyberSciAIStories
-@AI-Story-Houses
 @AIUNIVERSESTUDIO-97
 @Next_Episode-c
 @Mz_sohee
@@ -24525,7 +24522,6 @@
 @SmalltownHearts-s9r
 @HeartlandAfterDark
 @AmouraMusic1
-@NashvilleDreams-7
 @UltraSonic-k3k
 @EllaVibes-z1u
 @NocturneFM-k5y
@@ -25361,7 +25357,6 @@
 @Official_AIuniverse
 @What-x1y
 @Scratch-karau
-@ai.storyedit-2
 @Altech-o4u
 @Nooruzzamaai
 @storytime-7-a
@@ -33708,7 +33703,6 @@
 @frecuencianocturnax
 @mohamedabdelsalam2066
 @LumiaCreations
-@halowakemusic
 @hananbar8
 @encrypt_kartikeya
 @alexanderkuznetsov9124
@@ -33781,7 +33775,6 @@
 @GHIBLICHATTLA
 @LastKingofUrbania
 @frankdoogangolf
-@SwordAndSeraphim
 @kinedeev
 @AfroEchoes-o9u
 @BluePhoenixTunes
@@ -34343,7 +34336,6 @@
 @ElenaCastilloMusic
 @50sdreams
 @MTOEnemyDaily
-@CallOfValhalla-i3o
 @CozySarah
 @ProjectICARUS-x6x
 @TheLostEmpireDocs
@@ -34460,7 +34452,6 @@
 @SabinaVeyra
 @cyberpunkbeat
 @DarkFantasysound
-@So_Music_S
 @ElectroLayla
 @ENTRETENIMIENTOSVDN
 @Serenityuniverse-z2e
@@ -41874,7 +41865,6 @@
 @CosmicResonance_Lab
 @NAK_Tech
 @TheDustMusic
-@GildedAlmanac
 @Ikaros_Music
 @RakutenMobile_Real
 @MAKIEXISTS
@@ -42367,7 +42357,6 @@
 @africanmoralstories247
 @Mira_Pesni_Sveta
 @AfricanCreeps
-@TheGriotsFire-z2g
 @Africanfolktalebywizzy
 @skogarmaor_Lars
 @BloodSuckerStories
@@ -46037,7 +46026,6 @@
 @Scifistoryq2g
 @Eldrwyn
 @JocelynAIFilms
-@LunaShortDrama-d2n
 @ReddirtSouthernAnthem
 @Citl%C4%81liAn%C3%A1huac
 @ForeverCountryLyrics
@@ -48169,7 +48157,6 @@
 @sketchofmindpsycho
 @royalreelszone-f1t
 @dirkstmusic
-@ninetynine_records
 @HeartstringHarmonies-v7j
 @loremp4-ytb
 @telugu_movie_update
@@ -48474,7 +48461,6 @@
 @MesKaLiTOXs
 @labia97
 @AIVIBES-y7z
-@K-Fusionglobal
 @AlexAIStudios
 @Ramiella_7
 @tavsiyeetmem
@@ -48487,7 +48473,6 @@
 @laviolabeats
 @Momo_Ger
 @Arpondas33
-@AmericanBuildFiles
 @DJLULIBI
 @LilianaNovaMusic
 @WoodenVehicles-n3r
@@ -48506,7 +48491,6 @@
 @LiliesProduction
 @grafimotive
 @DuniaCeritaTanpaBatas13
-@Rockyvibesmusiclab
 @SecondAxisYT
 @epicstoryhq
 @FamilyStarRumi
@@ -48542,7 +48526,6 @@
 @Midnight_citypop_records
 @TechBoulevardTV
 @BellyBitesASMR
-@BTSVibes-bts
 @DarK_RoTTeN
 @VelvetSignalRock
 @tensorworksfte
@@ -48595,7 +48578,6 @@
 @BlackSummerTheoryMusic
 @AI_Marunage
 @KylloOfficial
-@Reality_AI_Stories
 @StorytimewithFinnley
 @PeerReviewedShorts
 @pawarmusic06
@@ -67172,7 +67154,6 @@
 @livingmartyrstudios
 @flickerfable-w3h
 @cpa_nirob_live
-@us24_news
 @camcatches1
 @gta6gameplayuntilgta7
 @gta6clips.5d
@@ -79316,7 +79297,6 @@
 @lore.wright
 @JennieSecretCourt
 @YourCinematicHorizons
-@RustCreek-c
 @Echoesofchoice21
 @HiddenHFYStories
 @HypnosArchive
