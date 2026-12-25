@@ -14,8 +14,10 @@ assignees: ''
 
 ## Which channel should be blocked?
 
-## Why you think this channel should be blocked?
+[Please replace this with channel's handle or url here]
 
+## Why you think this channel should be blocked?
+tock the boxes k teviden
 ## Do you have evidence
 
 
