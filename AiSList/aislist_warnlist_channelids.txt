@@ -3,7 +3,7 @@
 ! Description: YouTube channel IDs of all channels on the AISList warnlist
 ! Homepage: https://aisloplist.com
 ! License: CC BY-NC 4.0
-! Last Modified: 2026-12-24
+! Last Modified: 2026-12-25
 !
 ! This list contains the channel IDs of all channels on the AISList warnlist.
 ! Channel IDs never change, so they keep matching after a channel changes its handle.
@@ -15,7 +15,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 1485 (unique channel IDs)
+! Total Channels: 1486 (unique channel IDs)
 ! Entries:
 UC-3EFheERl1W1z7IwmduzTg
 UC-4jBCkBdDLoxY_zrYkW9iQ
@@ -892,6 +892,7 @@ UC_HGJRgQg6oYP3lFPJUo93Q
 UC_JEf2Bd5bVeHgnSckGinbQ
 UC_KiIBZ1o3hC_vp-B3KdOGw
 UC_KlgyjL07Jwyn65TA19wig
+UC_M4UVsgjMuaD1nO12Cp8iA
 UC_MkCvtIoZ38WJq3j-4Af2g
 UC_RovKmk0OCbuZjA8f08opw
 UC_Ruu-Hb9_ZvG7LHRd7_NBg
