@@ -3,7 +3,6 @@ description: Template for contributing to blocklist.
 title: "Add @channelHandle to Blocklist"
 labels: ["new channel"]
 projects: ["Override92/AiSList"]
-assignees:
 type: new channel
 body:
   - type: markdown
