@@ -16,3 +16,11 @@ assignees: ''
 -Please provide channel's handle or url(both in title and here)
 
 ## Why you think this channel should be blocked?
+-Please this any box that fit
+
+- [ ] Uses AI-generated voices (text-to-speech, synthetic narration) as primary content.
+- [ ] Uses AI-generated visuals (Midjourney, DALL-E, Stable Diffusion)
+- [ ] Uses AI-generated scripts
+- [ ] AI-generated music
+Heavily relies on automation with minimal human creativity
+- [ ] Mass-produces content using AI tools
