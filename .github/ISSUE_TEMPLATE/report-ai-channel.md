@@ -13,16 +13,6 @@ assignees: ''
 - [ ] I confirm I readed [How to Contributer](https://github.com/trnahuman/AiSList#how-Contributeute)
 
 ## Which channel should be blocked?
-
-[Please replace this with channel's handle or url here]
+-Please provide channel's handle or url(both in title and here)
 
 ## Why you think this channel should be blocked?
-tock the boxes k teviden
-## Do you have evidence
-
-
-Provide:
-   Channenel handle or URL
-   - Reason (ai voice, generated visuals or scripts,...)
-   - eedEvide (demonstrativideo demonstratingAIIuusage)
-   - Confidence level (high or medium)
