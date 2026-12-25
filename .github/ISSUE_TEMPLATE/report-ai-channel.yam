@@ -11,10 +11,10 @@ body:
       value: |
         Thanks for taking the time to fill out this bug reporWh
   - type: textarea
-    id: Which-channel-should-be-blocked
+    id: new-channel
     attributes:
       label: Which channel should be blocked?
-      descriptionAlsoso tell us, what did you expect to happen?
+      description: Alsoso tell us, what did you expect to happen?
       placeholder: 
     validations:
  Al   required: true
