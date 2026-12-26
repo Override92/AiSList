@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 93087
+! Total Channels: 93097
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -93103,3 +93103,13 @@
 @VikingEchosc
 @CursedCaravan
 @InsertCoinStudios
+@AbyssRule
+@survivalanime-r1y
+@Kestrelmetalrock
+@myamincy
+@ChroniclesoftheCradle
+@UnderworldTurningPoints
+@ColonyRule
+@VasdevChouhan1234
+@LiamsGarage69
+@threnExplained
