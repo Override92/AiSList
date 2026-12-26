@@ -39,8 +39,8 @@ Don't forget to set your username in the settings.
 | 6 | [@FedupOfAI](https://github.com/FedupOfAI) | 2349 |
 | 7 | [@skepticman](https://github.com/skepticman) | 1538 |
 | 8 | [@sickc](https://github.com/sickc) | 1202 |
-| 9 | [@dv](https://github.com/dv) | 969 |
-| 10 | [@Davin](https://github.com/Davin) | 921 |
+| 9 | [@dv](https://github.com/dv) | 989 |
+| 10 | [@Davin](https://github.com/Davin) | 938 |
 
 <!-- LEADERBOARD:END -->
 _This leaderboard is automatically updated once a day. You can find an hourly updated ranking on our Discord server._
