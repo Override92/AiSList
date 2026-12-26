@@ -7,7 +7,12 @@ assignees: ''
 
 ---
 
-Provide:
-   - Channel handle or URL
-   - Detailed description
-   - Evidence
+## Confirmation Checklist
+
+- [ ] I confirm this channel has **NOT** already been reported in [issue tracker](https://github.com/Override92/AiSList/issues)
+- [ ] I’ve read and followed [How to Contributer](https://github.com/trnahuman/AiSList#how-Contributeute)
+
+## Which channel should be unblocked?
+- Please provide channel handle or URL here
+
+## Explain why you think it should be unblocked
