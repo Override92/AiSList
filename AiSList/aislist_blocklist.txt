@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 93442
+! Total Channels: 93449
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -93458,3 +93458,10 @@
 @KUROTHARION
 @DARK-9-VERSE
 @AnimeSummarizeWorld
+@PlumManhwa
+@ManhwaNexusArc
+@ThePerplady
+@JY-KK118
+@LendaStudioYT
+@TAnother_Earth
+@TeatrodeRenacer
