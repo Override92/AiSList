@@ -3,7 +3,7 @@
 ! Description: YouTube channel IDs of all channels on the AISList warnlist
 ! Homepage: https://aisloplist.com
 ! License: CC BY-NC 4.0
-! Last Modified: 2026-12-25
+! Last Modified: 2026-12-26
 !
 ! This list contains the channel IDs of all channels on the AISList warnlist.
 ! Channel IDs never change, so they keep matching after a channel changes its handle.
@@ -15,7 +15,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 1486 (unique channel IDs)
+! Total Channels: 1490 (unique channel IDs)
 ! Entries:
 UC-3EFheERl1W1z7IwmduzTg
 UC-4jBCkBdDLoxY_zrYkW9iQ
@@ -274,6 +274,7 @@ UCAq1pbf311ir8AH6d2g3mjg
 UCAqteep1Z1aHjN043TcSXbg
 UCAvBLYjFkvSUbSTOnmorvgQ
 UCAwHGmvgI0mIYTkfxK6zy6A
+UCB-rM6L8lL_XqoHVYrGZgGg
 UCB2u-l1NGQAmVg1k41nEg3g
 UCB3TowjYa-mt7odSM9MHZ4A
 UCB4imn3VQHXcpmejlOeg1QQ
@@ -315,6 +316,7 @@ UCCezQHEpWPdwzLlEPfHdQIQ
 UCCh31eOasG1TCyd0By5lWXw
 UCCknxuhTIf2Ve4YG4Dhnqww
 UCCmVjrjC8K6qFImPVj7O_Zw
+UCCpad0qsGc96pe9TbPlG95w
 UCCrew-wfuu5zDCllDnSfVsw
 UCCwJrkjEsVa9pwwB6WbYGJQ
 UCD30zr4K0YkLhxEMh8bJw9A
@@ -418,6 +420,7 @@ UCHDu-gSMmCaviRiKdo4EL9A
 UCHH9k39k3ZMYFnVYbVGAn5A
 UCHMQmn_xnYvVr__Eq4bloxg
 UCHSUVHPQuUEatasvoEmiXqQ
+UCHWxs-hJKyjhzaRo8KbtqxA
 UCHXLx_WGu4zQAq4fLVurzfA
 UCHXsfCoSKFEIsQdkY2G-eBg
 UCHYpMaudAG9TTXOa97uaftQ
@@ -533,6 +536,7 @@ UCM02SXOvv2r8-F2bA_FTONQ
 UCM0YvsRfYfsniGAhjvYFOSA
 UCM2HFzGP2cgPQ8JhsFLEl0Q
 UCM5vNmxPkqo_XyElEuCP2hw
+UCM7EjjwsshQzCe0c_HsHmaQ
 UCM9KYjneOS8LIATDm32q8Zg
 UCM9LAvzmLnM-aXXFOnDIq8g
 UCMA3DbSKleVofUC_5KetUMg
