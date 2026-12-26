@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 93048
+! Total Channels: 93058
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -93064,3 +93064,13 @@
 @ZionNuMetal
 @ChaosWithClassOfficial
 @PoliticalCompass-7
+@EdenMni
+@QuaesitorIustitiae
+@djcrazynice1
+@MiraCloud-r1b
+@StormHearted
+@Echoes.of.Tomorrow.Official
+@PrometheushistoryOfficial
+@ashesreborn0
+@ShenmiOriyuki
+@RegisNightcore
