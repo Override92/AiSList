@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 93038
+! Total Channels: 93048
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -93054,3 +93054,13 @@
 @Zendro-1
 @TheOddsEngine-u8s
 @SuperLox01
+@GoldieGuyYT
+@YouStudio5
+@gameinop
+@Rich-Playboy
+@povclosecalls
+@choicehistor
+@bradleygage
+@ZionNuMetal
+@ChaosWithClassOfficial
+@PoliticalCompass-7
