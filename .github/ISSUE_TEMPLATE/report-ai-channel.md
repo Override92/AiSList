@@ -13,7 +13,7 @@ assignees: ''
 - [ ] I’ve read and followed [How to Contributer](https://github.com/trnahuman/AiSList#how-Contributeute)
 
 ## Which channel should be blocked?
--Please provide channel's handle or url
+- Please provide channel's handle or url
 
 ## Why you think this channel should be blocked?
 - Please tick any box that fit
