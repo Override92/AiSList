@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 93197
+! Total Channels: 93198
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -93213,3 +93213,4 @@
 @lorelightambient
 @thefactnova-d3v
 @the-memoryshop
+@%EC%98%A4%EC%84%B8%ED%98%84-n9x
