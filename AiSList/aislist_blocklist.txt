@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 93406
+! Total Channels: 93407
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -93422,3 +93422,4 @@
 @copmeetsjudge
 @legendarytvseries.l.k
 @kwentoball
+@L%C3%A9gendesdelOuest-y1p
