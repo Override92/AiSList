@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 93407
+! Total Channels: 93409
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -93423,3 +93423,5 @@
 @legendarytvseries.l.k
 @kwentoball
 @L%C3%A9gendesdelOuest-y1p
+@ExitosDeOro-c2f
+@CarolWilson-k1o
