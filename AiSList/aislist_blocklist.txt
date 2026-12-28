@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 95033
+! Total Channels: 95043
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -95049,3 +95049,13 @@
 @PettyAtlas
 @KingsoftheMist
 @WW2Sitrep
+@LuminoxArchives21
+@LissaMona-g4u
+@thefirekind
+@WildlifeWonders_4K
+@HealthSimplified-w5z
+@RoyalWatchUK-i6h
+@TheWarDocumentary-c5w
+@TheMysteryArchive-i7t
+@TheSpaceBrief-1
+@BuiltBusted102
