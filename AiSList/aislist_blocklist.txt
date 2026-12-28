@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 94739
+! Total Channels: 94749
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -94755,3 +94755,13 @@
 @TheStickmanTries
 @StickmanExplains92
 @Explain_withstickman
+@StickTheory2.1
+@STICKMANMONEY500
+@SimplStick
+@ITStickmanDude
+@stickytales67
+@thelastdiscipleanimated
+@TomorrowMan-009
+@stickmananimation-10M
+@CuriouslyStickman
+@Stickular
