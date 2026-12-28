@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 94573
+! Total Channels: 94574
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -94589,3 +94589,4 @@
 @GeeoYT
 @WHA2TIF
 @TVAEFruitFriends888
+@Mindsetanimationse
