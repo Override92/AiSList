@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 93614
+! Total Channels: 93624
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -93630,3 +93630,13 @@
 @SirComparer
 @TheVastUnseenDocs
 @EliteReviewHu
+@PulseAggregator
+@goodsassessment12
+@WildShockEncounters
+@BarbsToolBox
+@HushmereStudios
+@Gigatronaudio
+@EssenzaGiardino
+@VettoreDinamico
+@IamCrunchynacho
+@Timeless.Chronicles.Studio
