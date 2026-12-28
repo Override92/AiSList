@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 93544
+! Total Channels: 93554
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -93560,3 +93560,13 @@
 @TheGreatSilence-AI
 @Test%C3%A9ParMoi
 @BiomeOnEarth
+@LeCoindesTests
+@thesculleryomega
+@Growinomics
+@CosmicHorizon-j5n
+@StellarGlowTV
+@SmartPicksX
+@HuisTuinTechnologie
+@DadWrathUS
+@StyleDeJardin
+@org.LogicLeap
