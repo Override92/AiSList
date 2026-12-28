@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 95162
+! Total Channels: 95172
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -95178,3 +95178,13 @@
 @Haze-ink
 @WWIICommand
 @ZeroOverthinking
+@PsychologyLearn1
+@WW2StoryArchives
+@EmotiveStories-official
+@ProfessorJiangReport-e3
+@GoldenYearsHealthUS
+@BenHodgesIntel
+@TheGentlemansRevenge
+@WarCommandFiles1
+@DrDemiVet
+@BenjaminJosephYT
