@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 95454
+! Total Channels: 95464
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -95470,3 +95470,13 @@
 @plainlawus
 @TheRightsFileUSA
 @InstantClassicTVShows
+@SeedstoBounty
+@RichRouteUS
+@NS-lb4if
+@SeedMagic9
+@howfoodisgrown6
+@CuriousCornerLab
+@tableprotector
+@BoardVerdict
+@MixoraMixStudio
+@Bibleflixyt
