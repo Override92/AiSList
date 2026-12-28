@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 95322
+! Total Channels: 95332
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -95338,3 +95338,13 @@
 @QuietScienceWorld
 @dnaparadox
 @AnimatedMathOfficial
+@PassportProfficial
+@DevilDogFiles
+@UnderwaterEarth4K
+@breaking-ground2025
+@AmericasForgottenFathers
+@Leoz-Docs
+@FrontVerdict
+@SeraphimChristmasChoir
+@FlightClever25
+@TheNaturalEnemies
