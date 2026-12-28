@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 95262
+! Total Channels: 95272
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -95278,3 +95278,13 @@
 @ActorsRevealed
 @ruthlesslyclever
 @DrJuliaCarterSeniorHealth
+@Trigger_Line-x6b
+@KindScripture
+@TheForgottenledgers
+@WW2DarkLegacy
+@GlobalFaultlineHQ
+@GIANTWORLDS
+@ximenesasx
+@GlobalWarDesk
+@britainroyals
+@AcrosstheWire08
