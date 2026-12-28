@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 95354
+! Total Channels: 95364
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -95370,3 +95370,13 @@
 @OthersideViews
 @Intellex_newro
 @ItTakeASec
+@ARCANUM800
+@Divinewisdomofgod
+@BattlefieldLogicExplained
+@Cosmorium4K
+@KinzoExplain
+@HistoryInDepthWW2
+@BibleTalkSimplified
+@InheritedSecrets1
+@benexplainsstuff
+@CatholicStatistics
