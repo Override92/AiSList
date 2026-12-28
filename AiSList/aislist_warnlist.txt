@@ -19,7 +19,7 @@
 ! - Community votes indicate probable AI usage
 ! - Awaiting additional verification
 !
-! Total Channels: 1592
+! Total Channels: 1593
 
 ! Entries:
 @PapaMeat
@@ -1614,3 +1614,4 @@
 @TheFrontlineAnalysis
 @ModernMuscle213
 @themilitaryfront_tmf
+@CasualGP
