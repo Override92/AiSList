@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 94107
+! Total Channels: 94117
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -94123,3 +94123,13 @@
 @AiMovieCinemas
 @AIMARVEL_1234
 @aimusicchef-h7t
+@DefenceMotion-c3t
+@aimovietrailers-official
+@Sunil_Rezz
+@TheInfoLogYT
+@Gen-z.FU.studio
+@tukinoyonoutage
+@TeluguAiMacha
+@AtlasUnclaimedEarth
+@GM_NAIM
+@hyundaimedical
