@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 95023
+! Total Channels: 95033
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -95039,3 +95039,13 @@
 @ApexProtocol-z9i
 @MoveSmartUSA-n6f
 @Nexora-j4r
+@DoctorMaren
+@CenturyCabins
+@LostTablets-z5k
+@PaperFrontlinesTV
+@After_the_Reich
+@TheDigSiteReport
+@ElsLisa
+@PettyAtlas
+@KingsoftheMist
+@WW2Sitrep
