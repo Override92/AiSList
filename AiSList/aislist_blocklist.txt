@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 94206
+! Total Channels: 94215
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -94222,3 +94222,12 @@
 @valleycreator1
 @darijaverse-ai
 @poooptoon
+@SubscribeSTICKMAN
+@GlossForgeAuto
+@GlossForge-k4w
+@ByteGloss
+@gloss_atlas
+@biglossifmisss
+@GLOSSORAFLOORS
+@FriesStudio-i4v
+@thequietarchive-d2r
