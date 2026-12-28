@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 93564
+! Total Channels: 93574
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -93580,3 +93580,13 @@
 @ResenaqueEnsena
 @MiniSpeedWorld
 @lanternlineup
+@Robelony-1
+@ReviewBusket
+@pickzenofinds
+@TheClassifiedPages
+@TopPickr
+@FrogyD
+@ProbandooAndo
+@cosmic_drawer
+@sandstonehill
+@PrizePicks-Official
