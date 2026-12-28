@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 95000
+! Total Channels: 95010
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -95016,3 +95016,13 @@
 @ITWorld-y2r
 @Skitterly-s9d
 @FFactoraKnows
+@SMGGUYREMASTERED
+@mathcuriousofficial
+@Wavelengthphysics
+@finSavvy10
+@TheForgottenMachinist
+@So_called_whatif
+@itsMarkoMaybe
+@beyondthegraphphysics
+@Axxor_YT
+@ThePixelBench
