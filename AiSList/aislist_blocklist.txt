@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 94117
+! Total Channels: 94127
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -94133,3 +94133,13 @@
 @AtlasUnclaimedEarth
 @GM_NAIM
 @hyundaimedical
+@phonkanime-edits
+@Abushaimakitchen_malayalam
+@AiLoinPodcast
+@TrueTrailAi
+@CookingDog-i8i
+@AiLifeTales
+@AILife_Story
+@everydaywithjesus2025
+@ItsAnAILife
+@TrailerVerse-l6u
