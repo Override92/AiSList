@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 95344
+! Total Channels: 95354
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -95360,3 +95360,13 @@
 @TodayintheSpaceWorld
 @GardenThatLasts
 @WarTechX
+@Insidethefeeling
+@RewildingArchives
+@MindNestEnglish
+@James_Veindrich_videos
+@Wild_Lessons_Education
+@FrankHoldenWWII
+@EverWiseOlderWomen
+@OthersideViews
+@Intellex_newro
+@ItTakeASec
