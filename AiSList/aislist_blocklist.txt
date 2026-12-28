@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 94702
+! Total Channels: 94712
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -94718,3 +94718,13 @@
 @StickNova-z2n
 @thedoodlelabtv
 @StickmanFocusAndGrow
+@HollowLightHQ
+@GiggleStickman
+@stickmanmindmoney
+@Tokyostickman
+@BankrollStickman
+@StickManexp-l8u
+@StickmanExplains-x2j
+@StickmanScienceOfficial-u8t
+@StickmanNation-h3u
+@ItsStickman-g2v
