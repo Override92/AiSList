@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 94416
+! Total Channels: 94426
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -94432,3 +94432,13 @@
 @MamoruManhwa
 @ManhwaHeroRecaps
 @OptimusGenZ-k2k
+@VerseASMR-i1s
+@TinyTunesClub-g7w
+@ThebestAI-u3i
+@YourCuriosities-u6e
+@MaxwellAII
+@MidNightAiAsmr
+@pipa_ai
+@AITrackStudio2
+@CoralBeckerai
+@SlyceStudio
