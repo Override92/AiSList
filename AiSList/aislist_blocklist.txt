@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 93584
+! Total Channels: 93594
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -93600,3 +93600,13 @@
 @BlepbeanBandits
 @AWBODocs
 @StayAliveProtocol
+@CryptidHiddenTV
+@MiLianShort_TV
+@NextBuyLab
+@jongmallab
+@JackofHacks
+@buildsmart21
+@Nothing_But_Space
+@ClothCrush
+@BigBangHistoryUSA
+@MowerCadence
