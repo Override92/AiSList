@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 93644
+! Total Channels: 93654
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -93660,3 +93660,13 @@
 @VerdeVoglia
 @GarmentFoundry
 @UumtaHermi
+@warenly12
+@TerraCuriousMedia
+@AvorixEdge
+@BeforeYouCheckout
+@WisemanChannel
+@BosquetVecteur
+@HanzerJure
+@TechnikLotseDE
+@DeepRewindTV
+@WiseBuyerPicks
