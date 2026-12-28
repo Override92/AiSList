@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 93694
+! Total Channels: 93704
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -93710,3 +93710,13 @@
 @CajayCalibra
 @tee1gertjuh
 @Char-Gen
+@SilentUniverses
+@UnscriptedMomentsAI
+@engineeredbyandrew
+@AlicStarr-w7u
+@ArabiaBarboza-r6j
+@BounceTheory-v7m
+@PrimeShirt-p4x
+@artofthepossibleai
+@Vantorra
+@QIPRODUCTIONS
