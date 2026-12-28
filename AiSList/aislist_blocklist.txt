@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 95501
+! Total Channels: 95493
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -7279,7 +7279,6 @@
 @AIMikeLabs
 @AImazonas
 @KrakenHaul
-@SciFiRealm1
 @historytochill
 @elamistan
 @CINEMATICCODEX-k5w
@@ -29282,7 +29281,6 @@
 @EchoTalesSTV
 @Haunted-Folktales
 @AfroKoreanSyndikatales
-@TalesfromtheFrontier40
 @DarkAfrican_Tales
 @FolktalesAyra
 @WhisperingTalesNg
@@ -35616,7 +35614,6 @@
 @Markixx-j8s
 @TheAI-TelierOG
 @SurrealDigitalDewdrop
-@TheAIVault_us
 @aifictionalaffairs
 @Thommy-KI
 @AIGOD1616
@@ -35769,7 +35766,6 @@
 @BORINGHISTORYFORSLEEP-r7j
 @pastbyte-history
 @HistoryMadeReal
-@TheHistoryMeta
 @whatifme_z
 @DeepSleepwithHistory
 @afterdarkhistory
@@ -37249,7 +37245,6 @@
 @SP_swashbuckling
 @HistoryUnvarnished
 @WolfCrownTales
-@Waitwhat-n3h
 @TheeconomicGold
 @RomanLibrary-m4o
 @gynter1
@@ -64750,7 +64745,6 @@
 @AliandZara1378
 @noraanimationai4
 @udaypatilsir
-@Ai.Amu.1
 @TheGhibliLife-g7d
 @RexionDramas
 @Zo.hustles
@@ -65524,7 +65518,6 @@
 @SunshineFarm-j4o
 @WhereTheySummered
 @InAudiobookSpective
-@asbdata
 @Aitrepreneur
 @simulationstudiosofficial
 @mrsheyana-jl8mn
@@ -66211,7 +66204,6 @@
 @MSPhone25
 @LatentMan12
 @%EA%B2%BD%EC%A0%9C%ED%95%99%EC%9D%BC%EB%B2%88%EC%A7%80
-@jigap_structure
 @Kelvix-h5x
 @beanyexplains
 @TheQuietBill
@@ -66262,7 +66254,6 @@
 @カズミ-m5v
 @pedrokaio-s9h
 @redhoodieexplains
-@demonamericanreaper
 @hindibmmusic
 @jurandirjuniorseujura
 @kari-katurcu
@@ -66387,7 +66378,6 @@
 @whatverse-83
 @folkfracture
 @tinyottertoons
-@planetaextremo07
 @viceatlaas
 @rainyumbrella.official
 @haaikaaystoryempire
@@ -72047,7 +72037,6 @@
 @highlandspiritmusic
 @mixsyousa.t
 @thedanometer
-@snapsnipstories
 @stickdude1-1
 @novory_net
 @behindthecase_tv
@@ -75148,7 +75137,6 @@
 @DivineMoralMagic555
 @Candy_Cloud_ASMR-l9l
 @DangerousAffectionStories
-@bliss.ful_fx
 @PotentiaPodcast
 @orchestr-ai
 @retrogeet_sbm
@@ -79254,7 +79242,6 @@
 @WildWestlovestories.cowboy
 @BibleStoriies
 @TalesofTortoise
-@olufunkealonge
 @awan886-z6q
 @NationalAnthemStories
 @Talesofafricabyliker
@@ -84531,7 +84518,6 @@
 @hardcodedfix
 @ultimoturno-x1q
 @sanjiv_magic_ai
-@yourexplainervids_00
 @openmusicmexico
 @thecombatdispatch
 @fabdecoded
@@ -95517,3 +95503,9 @@
 @campanarotahistorias
 @khamoshdilmusic-n1p
 @mukeshtech120
+@atlasderstadte
+@akusakusayas
+@maf9ny
+@ariaserenova
+@creatortipsbypriyu
+@sandexplainer
