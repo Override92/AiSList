@@ -31,16 +31,16 @@ Don't forget to set your username in the settings.
 
 | Rank | Contributor | Contributed Channels |
 |------|-------------|---------------|
-| 🥇 1 | [@crazypillx](https://github.com/crazypillx) | 21082 |
-| 🥈 2 | [@Thibaultmol](https://github.com/Thibaultmol) | 19467 |
+| 🥇 1 | [@crazypillx](https://github.com/crazypillx) | 21083 |
+| 🥈 2 | [@Thibaultmol](https://github.com/Thibaultmol) | 20168 |
 | 🥉 3 | [@www2](https://github.com/www2) | 6022 |
 | 4 | [@Robert Ivens](https://github.com/Robert%20Ivens) | 4980 |
 | 5 | [@magikarp](https://github.com/magikarp) | 3795 |
 | 6 | [@FedupOfAI](https://github.com/FedupOfAI) | 2349 |
-| 7 | [@skepticman](https://github.com/skepticman) | 1539 |
+| 7 | [@skepticman](https://github.com/skepticman) | 1794 |
 | 8 | [@sickc](https://github.com/sickc) | 1202 |
 | 9 | [@dv](https://github.com/dv) | 989 |
-| 10 | [@Davin](https://github.com/Davin) | 938 |
+| 10 | [@Davin](https://github.com/Davin) | 940 |
 
 <!-- LEADERBOARD:END -->
 _This leaderboard is automatically updated once a day. You can find an hourly updated ranking on our Discord server._
