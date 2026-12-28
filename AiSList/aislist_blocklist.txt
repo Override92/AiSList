@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 94406
+! Total Channels: 94416
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -94422,3 +94422,13 @@
 @storyversestales
 @judgeampiar
 @legendsfilestv
+@HeroRBX-i6s
+@TobsManhwa
+@NightCoffeeStories
+@AlCaponyTV
+@manhwamisa
+@AnythingX2-g2o
+@LoveManhwa24
+@MamoruManhwa
+@ManhwaHeroRecaps
+@OptimusGenZ-k2k
