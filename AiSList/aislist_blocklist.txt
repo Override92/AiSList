@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 94524
+! Total Channels: 94534
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -94540,3 +94540,13 @@
 @NichefruitsOfficial
 @hypotheticallyif
 @GamelyzeYT
+@VunoEnglish
+@TheSoloEngineerAA
+@BloxDaze
+@PlanetXperiment
+@Valhala_Clips
+@PDaddyEgg
+@TheExplainer791
+@AvyaDiaries
+@FRUITBABIESCARTOON
+@W4llyRants
