@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 95332
+! Total Channels: 95342
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -95348,3 +95348,13 @@
 @SeraphimChristmasChoir
 @FlightClever25
 @TheNaturalEnemies
+@LastCandleStoriesTV
+@SmartishStuff
+@BioCoreOfficial
+@GlobalDealWatch
+@TheUnwrittenWarDocumentary
+@RayGreywolfNative
+@TheHistorySwitchh
+@Fatal_Adventures
+@worldchill88
+@TodayintheSpaceWorld
