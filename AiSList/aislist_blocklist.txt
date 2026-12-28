@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 95282
+! Total Channels: 95292
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -95298,3 +95298,13 @@
 @bloodprint-dna9
 @VornicYT
 @EpicWarExtra
+@WW2Legendary1
+@tactiscope01
+@RetireSmartwithKim
+@DumbstruckHistory
+@faithinthehouse
+@BastionNationsVE
+@TheBibleTrain
+@SusskindSpeaks
+@FlightRecordBx
+@HealingPathWellness
