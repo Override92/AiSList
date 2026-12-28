@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 94980
+! Total Channels: 94990
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -94996,3 +94996,13 @@
 @NFLverdict
 @BoringHistoryDocumentary
 @beyondwhatif.science
+@InkIntelligence
+@PunkrockersHighMusic
+@XTech101
+@Rasoira
+@TheHereticFiles
+@BrainyWhizBros
+@TheLatentDark
+@TechFactsNFigures
+@XehtherVerse
+@9thholder
