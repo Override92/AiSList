@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 94645
+! Total Channels: 94655
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -94661,3 +94661,13 @@
 @ZuhNationShorts
 @PsychoSketchbl
 @SketchlyA
+@Sketchwise1
+@SketchedIntoHistory
+@sketchesshadow
+@WatchTwistByte
+@SketchyBusinessClips
+@Sketchlore0
+@TheAncientSketchy
+@SketchbookofEverything
+@Sketchronicles
+@GrimSketcher
