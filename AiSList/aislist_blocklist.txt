@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 95103
+! Total Channels: 95113
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -95119,3 +95119,13 @@
 @WW2Official
 @PrimeAncestor
 @JackMercerWWII
+@PrimalPathChannel
+@psychoseri
+@stickypausez
+@ALEX_Historian
+@Ancetra2026
+@JiangPoliticsNow
+@warintheframe
+@BrandReckoning
+@PacificCommandYT
+@capitalinsight-j7v
