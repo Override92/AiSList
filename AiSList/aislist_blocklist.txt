@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96094
+! Total Channels: 96104
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96110,3 +96110,13 @@
 @RetroEchoes-i5f
 @Stratovryn
 @Sorrow-Creek
+@station80
+@AtelierdYvon
+@BennettsBallads
+@VertigeOfficiel
+@Arabian_Soundline
+@nostalgiapopzone
+@RushSpeedSlow
+@kayanerelax
+@RichesElectrica
+@trieunhan22
