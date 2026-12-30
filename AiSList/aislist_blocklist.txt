@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96054
+! Total Channels: 96064
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96070,3 +96070,13 @@
 @NoirBluesSocietys
 @realsurvivalmath
 @MoonlightAvenueRadio
+@Goodjazzcafe
+@NOMADSTONGUE
+@Atomgrad1
+@RustedBluesRadio
+@InnerMoods-ok
+@NeedleandTube
+@roadtrip-cn
+@Slow-Blues-Rock
+@ShadowcoilBluesRock
+@DrGrahamWhitmore
