@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96224
+! Total Channels: 96234
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96240,3 +96240,13 @@
 @BronzeStories-m5g
 @PoppysRevengeStories
 @MR-RevengeMomentum
+@SoftGoodbye-t8h
+@UntoldFamilyStoriesUSA
+@SpielMitDemFeuer-y3f
+@InfidelityTalesClub
+@SeniorDadRevenge
+@QuietResolve-o8q
+@BoundariesWithMom-t8g
+@TinStories-j3w
+@MarriageSecrets-g2s
+@TheQuietComeback-y6n
