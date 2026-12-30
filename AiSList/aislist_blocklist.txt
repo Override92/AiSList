@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96785
+! Total Channels: 96794
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96801,3 +96801,12 @@
 @ItxVikiMalik99
 @Mosselby
 @21st-centuryskills
+@VIKINGTHUNDERSAGA
+@EtikettenSchwindel-DE
+@EverydaySimpleScienceWithRey
+@sleeplearningacademy
+@TheoBearWorld
+@SynthwaveRoom
+@LittleFarmBeats
+@AIPulseRadio
+@GarzolatexStudios
