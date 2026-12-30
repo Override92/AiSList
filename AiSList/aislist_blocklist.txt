@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96034
+! Total Channels: 96044
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96050,3 +96050,13 @@
 @Midnight80sRadio-y7x
 @SerendipitySeekers-ef2gh
 @SunsetSaddleMusic-z6z
+@VisionaryInsights-v8j
+@%C3%A9conomiefran%C3%A7aise-e9e
+@SoulFunkAvenue-c8d
+@AtlasDesk-b7g
+@WhiskeySlowBlues-b8m
+@DeltaMoonRadio-k5q
+@GuitarHeritage-t3z
+@MidnightBluesClub-x7f
+@MidnightParade-r7i
+@VelvetNoirBlues-m6q
