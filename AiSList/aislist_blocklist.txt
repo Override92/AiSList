@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 95770
+! Total Channels: 95780
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -95786,3 +95786,13 @@
 @TheFrontlineLedger
 @yegafilmstudios
 @Shollychronicles
+@DramaStashStudio
+@SilkveilDrama
+@WildroseFrontier
+@HollowKilnStudio
+@TwistHarborDrama
+@RoseveilDrama
+@TenderVowLoveStories
+@HaldenFilms
+@PlotTwistCinemaTV
+@IVINSIDIADrama
