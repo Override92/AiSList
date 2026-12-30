@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96818
+! Total Channels: 96827
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96834,3 +96834,12 @@
 @WarRoom-s
 @dylan-sinclair-canada
 @QuantumFrontier-i2p
+@ProfBrief-v2e
+@WorldDispatch-j4d
+@WallettoWallStreet
+@SupplyChainAutopsy
+@Theinfiniteairspace
+@SeniorTravelHub
+@LuxuryLife-m5m2
+@Megaproject_Autopsy
+@DOCS187s
