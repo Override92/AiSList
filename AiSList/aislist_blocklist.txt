@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 95979
+! Total Channels: 95989
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -95995,3 +95995,13 @@
 @ObviyusTutorials
 @UnclaimedOrbit
 @Cold-War-Close-Calls
+@SpaceLikeImSleepy
+@ForgottenDriveworkss
+@EnginesofBritain
+@Behind0theordinary
+@HeritageStories-1
+@CircuitBaseTech
+@dungtafly
+@OldAmericanHomeSecrets
+@HelmRelicFiles
+@AsJapanRecordedIt
