@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96254
+! Total Channels: 96264
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96270,3 +96270,13 @@
 @HiddenTruthWhispers
 @VivoVivo-tg4dn
 @HollowOakDramas
+@TheCatholicShepherd-d2s
+@Scripture_Rebuilt
+@The19thCentruryVoices
+@PaintedSkyUS
+@LONESTARRECKONING
+@vutruradio
+@PappasRevengeStories
+@DadSoloStories
+@TheuntoldChapter-d
+@HISTURN89
