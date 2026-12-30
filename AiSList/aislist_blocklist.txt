@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96488
+! Total Channels: 96498
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96504,3 +96504,13 @@
 @OzymoraHistory
 @theanimatorshow
 @ForkandCurious
+@HistorysHarshTruths
+@ThinkWault
+@TheBigIF12
+@ALifeWorthBuildingWithBruce
+@As.k-yt
+@impact3333
+@StickTales-b4y
+@abillionmore
+@VanguardofEras
+@HiradExplains
