@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96478
+! Total Channels: 96488
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96494,3 +96494,13 @@
 @SpiceRunStories
 @MoneyHasAMap
 @builttoruleofficial
+@BibleUntoldStoriesTV
+@hyporevia
+@BROSPY-Know
+@ForgottenChroniclesArchive
+@Katha.Galiyara
+@HiddeninHogwarts
+@UnmappedAtlasYT
+@OzymoraHistory
+@theanimatorshow
+@ForkandCurious
