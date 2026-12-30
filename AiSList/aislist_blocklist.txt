@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96548
+! Total Channels: 96558
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96564,3 +96564,13 @@
 @MovikRecap
 @StayMildlyCurious
 @THEIFISODE
+@chessbuffs
+@CommonThingsHistories
+@CivSimIsland
+@TuesdayFoxTV
+@BudgetBrent
+@TheSportsMap
+@WildKingdomA
+@Hist%C3%B3ri4Narrad4
+@DungeonofFenrir2
+@BibleNight1004
