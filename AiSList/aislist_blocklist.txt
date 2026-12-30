@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96636
+! Total Channels: 96646
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96652,3 +96652,13 @@
 @FronteiradaF%C3%ADsica
 @meiofoton
 @GoBeneath-10
+@MaxonShire
+@Patosmo
+@Hist%C3%B3riasLunares
+@OCanalOrbis
+@Jur%C3%A1ssicosemfiltro
+@SrCiencia-s6j
+@ForjadoMundo
+@CascalhoExplica
+@gigantesemqueda-h3r
+@regigexo1976
