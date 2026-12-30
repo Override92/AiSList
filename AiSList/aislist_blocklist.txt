@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 95696
+! Total Channels: 95705
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -95712,3 +95712,12 @@
 @SavageTalesUS
 @ITGStudio-c8c
 @Wailing-c5t
+@RelationshipRevenge-x9z
+@HearthsideStories-v2q
+@SingleDadStoryverse
+@FathersRevengeStory-u2q
+@EchoHeartStories-l7z
+@DadsLifeStories-i7j
+@FreshRevenge-j3o
+@RoadLegendsStories-i1m
+@BetrayalRevealed-l6i
