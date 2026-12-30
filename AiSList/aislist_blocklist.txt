@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96304
+! Total Channels: 96314
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96320,3 +96320,13 @@
 @POPSQUIETRECKONING
 @WillowcrestStories
 @NASCARExposed
+@QTPoints
+@DivineMercychrisfan-1n
+@thesoulcompass-official-M
+@LithiumStories
+@WillowRetribution
+@BloodlineVows
+@PetBarmy
+@RevengeStories-srs
+@ICelebrityUncovered
+@CypressRevenge
