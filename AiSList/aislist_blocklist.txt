@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96794
+! Total Channels: 96804
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96810,3 +96810,13 @@
 @LittleFarmBeats
 @AIPulseRadio
 @GarzolatexStudios
+@Cutilulu
+@GreatMindsBlueprint
+@PawpawMellow
+@JotherMindset
+@Tacdel
+@SHINESPORTSS
+@TheSlanderClub
+@whatifpip.official
+@HopefulTech
+@AnimeOnRecord
