@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96314
+! Total Channels: 96324
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96330,3 +96330,13 @@
 @RevengeStories-srs
 @ICelebrityUncovered
 @CypressRevenge
+@HackmatackRevenge
+@CafeBoothConfessions
+@BudHarlow
+@InfidelityTalesDesk
+@GrandmaStoriesTrunk
+@BruceLeeRevenge
+@BoundariesWithMama
+@THECATHOLICVOICE-0
+@LastingRevengeDrama
+@GracefulStyleGuide
