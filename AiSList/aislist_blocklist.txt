@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96458
+! Total Channels: 96468
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96474,3 +96474,13 @@
 @thefargazetteer
 @beyond-the-chronicles
 @perasperafilms
+@RerunLore
+@TRW-TheResearchWhiteboard
+@SlowFuseGeo
+@filexdocss
+@TheMeddlingPotterhead
+@TeslasWarning
+@InsideNewMexico
+@CatholicTreasury
+@Not_Drawn_To_Scale
+@SquareOneTopic
