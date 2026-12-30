@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96577
+! Total Channels: 96587
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96593,3 +96593,13 @@
 @UntoldBibleSecrets
 @springairchannel
 @Curiostics
+@WorldCraftTales
+@Morrowen-TV
+@TheAncientMap
+@HiddenScienceLabs
+@GeoDecodedSimple
+@encounterwithgod2026
+@geographyatlas433
+@geraldwashington2337
+@Cookie727
+@DoctorGrimwort
