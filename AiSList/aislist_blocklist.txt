@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96656
+! Total Channels: 96666
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96672,3 +96672,13 @@
 @NeugierPlanet.93
 @GenesisoftheEveryday
 @HinterdemLogo
+@GeschichteDerEinfachenDinge
+@DeutschlandDamalsTV
+@MeisterderReise
+@CivilwarGiant
+@SpurVerloren
+@DeutscheAutoss
+@DieFirmenakte
+@DeutscheEBilanz
+@Quantenvakuum
+@SpaceZone-d8z
