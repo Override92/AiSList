@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 95666
+! Total Channels: 95676
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -95682,3 +95682,13 @@
 @ToolsRating
 @TechMatrixEngineering
 @LadyEvaluate
+@TrendyGds
+@MysteryBrainQuiz
+@MarketMantra01
+@c1context
+@steelman77
+@history-ledger
+@mraki121
+@QuizJetApp
+@flintwaterlane
+@ScenifOfficial
