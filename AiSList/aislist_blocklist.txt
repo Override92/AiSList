@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 95800
+! Total Channels: 95810
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -95816,3 +95816,13 @@
 @GoldWatchLife
 @Silver-Charm-Studio
 @OneshotFilmStudios
+@MoonMesaUS
+@LifeInLevelsTV_YT
+@VeloriaBLStories
+@TheDukesBrideTales
+@FirstSparkOrigins
+@MidnightDramaHearts
+@CrimsonHeartDrama
+@Precious_Storiess
+@HardwareInmortal
+@NotOnThePostcard
