@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96768
+! Total Channels: 96748
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -4103,7 +4103,6 @@
 @CosmoAcademia
 @HistoriasConFania
 @NoirJazzCats_Playlist
-@Nate-Bishop
 @empireandmoney
 @YourJohnUSE
 @FinanceCompass111
@@ -14844,7 +14843,6 @@
 @FearlessOutdoors
 @militarylabtv
 @redditstories_dino
-@GibertoShultz
 @Hero1-b7v9l
 @TheDarkMythArchive
 @History-Rest
@@ -36754,7 +36752,6 @@
 @Titanverseshorts-m3t
 @MarketingHub-p5l
 @LuxuryCarTv-z6q
-@RockstarRunway-s2i
 @FeatheredVengeance-q7g
 @retro_tape_music
 @HerBrutalTruth-t2o
@@ -36885,7 +36882,6 @@
 @HYF_Unhold
 @HFYIronWill-e9n
 @HatersWillSayItsAiofficial
-@diasporadrama
 @Hindcast26
 @ProPicks.Official
 @ChillMoriBGM
@@ -53735,7 +53731,6 @@
 @InformierteEntscheidung
 @AllenGallagherYt
 @NextGenhype1
-@SheOnAMission
 @yorukumo-r9
 @HfySmith
 @TheAmazingPicks
@@ -53782,7 +53777,6 @@
 @lucaswme
 @DramaManisPermen
 @EraExposed
-@ForbiddenHumanSpaceLegendHFY
 @AmeenaAdanvlog
 @Wildly_Australia
 @ElectricSoundProject
@@ -54063,7 +54057,6 @@
 @aistoryforkidsofficial
 @MuhammadAminSamejo-t1p
 @HistoricalPov12
-@TheViralAIVideos
 @Fruitaividsss
 @podcaststoris
 @MoralEglishStoryKids
@@ -54577,7 +54570,6 @@
 @AlifIslam-q5s
 @TinyChefAIOfficial
 @Ai_kids_Education
-@althea-j7h
 @LegendsofMarvel-e9b
 @AiRewritesHistory1
 @Gtp_gemar111
@@ -54987,7 +54979,6 @@
 @AiUniverseASMR-s9x
 @MR.Razmatic
 @mrxtimetravelvloggeneratorai
-@KIDSAISTORY9217
 @TinyKitchenByUrmila
 @AiStoryofkids-t6e
 @apkaaianimation
@@ -55039,7 +55030,6 @@
 @AiAniCraft7
 @storyman-61
 @TimeTravelAIOfficial-g7f
-@AIcozycooking-x5m
 @Aivideos.hg7
 @ElroiEmmanuel
 @SumitGoswami-S72G
@@ -71645,7 +71635,6 @@
 @theluxurybureau10
 @RayHollandFish
 @StylishBeyond60
-@asmakhalil6313
 @HollywoodRevealedYT
 @RoveBook
 @EasyJapaneseMethods
@@ -73041,7 +73030,6 @@
 @thecontrolshift6
 @EmpressRebornDramas
 @EgypteAmbience
-@missanime2
 @swiatwpogotowiu-pl
 @ApexHeroStudios
 @CoCoDramaBites
@@ -77471,7 +77459,6 @@
 @BlueQuill-i3c
 @VisionaryHub-g8u
 @AlphaVision-f7b
-@TycoonsHiddenHeiress
 @itsjuliesTv
 @KindnessInspire-d4o
 @KindredSoulStory
@@ -93105,7 +93092,6 @@
 @ZIDY_LAB
 @Kastorin
 @SystemUnderTest
-@DefenseMath
 @FiregroundFilesVF
 @DownToOneStories
 @StickCinemaTV
@@ -93121,7 +93107,6 @@
 @TheLongScan
 @ThreadedStoriesUS
 @DadKepttheReceipts
-@OrbitRupture
 @BenchtopBackyard
 @apocalypsearchives
 @KenEmmaEnglishRadio
@@ -93164,7 +93149,6 @@
 @EchoDigital-p9w
 @VollGas-k3y
 @clayridge-b2q
-@NexaScope-i5u
 @What-Is-worldaroundus
 @thekitchenpro3032
 @BestPicksStudios
@@ -93345,8 +93329,6 @@
 @IlFocolareSportivo
 @mathieubrujah6530
 @FitnessBereich
-@LupaMestra
-@GoliJimolet
 @ThePenumbraLab
 @hellotroubleshooting
 @SunnySideTechHelp
@@ -93445,7 +93427,6 @@
 @FemArmy-e6l2k
 @AiTaleAnimation
 @MadhaYahdothLaw
-@flemingai
 @sabaq.amoz_story
 @NengDahliaDiary
 @HarleenKaur-c5w
@@ -93566,7 +93547,6 @@
 @TheAICinematicUniverse
 @theaichef33
 @TravelxAICinematics
-@AICREATERAHMAD
 @AICreator-o9t
 @AICLIPS2388
 @AIChefBanglaOfficial
