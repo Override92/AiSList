@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96829
+! Total Channels: 96809
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -25512,7 +25512,6 @@
 @elitepoint7
 @continentalbrief-u6i
 @offmicmeltdown
-@sinenottr
 @corridossinregreso-n1w
 @bunnybeartunes
 @WorldOfArt2026
@@ -43469,7 +43468,6 @@
 @POVMillionaireLife
 @POVMoneyMoves-z3f
 @Experiencepov96
-@AlexPov-1
 @vidadepov
 @FieldDiariesPOV
 @InfographicPOV
@@ -64323,7 +64321,6 @@
 @OutbreakJournals
 @SCALESHIFTGARAGE-u3u
 @Mr_Bell12
-@OneSmallCause
 @CicatrizOculta-r6l
 @VidasFeridas-f7c
 @aura_studio_ai
@@ -71941,7 +71938,6 @@
 @thealgorithmsentyou
 @pengejarmimpiid
 @theonlyclintai
-@littlemonkeydiariesai
 @bhootora2d
 @cartoonedits-q4o
 @fambryxtales-b4k
@@ -96739,39 +96735,23 @@
 @BehindTheBrandMedia-p9j
 @BeneathTheBlackDocs
 @FactFrontier-f7m
-@GlobalLens-z6f
 @CapitolClash-g7u
 @MaxSoet-p5r
-@BH0007-p7w
-@Spacebriefing-g3j
-@GoldSilverInsigh-i8p
 @WarMapDecoded
-@ALFHA1-s1x
-@SiliconPulseNow
 @HiddenHistoryYT
 @nathan-cole-h4p
-@theprimereports-t1z
 @Battlefieldupdates-l8k
-@RamuKaka-z6s
-@GreatNews-i9g
-@AndrewWommack-k1f
-@SadhnaKumari-q8r
 @AnshuKumari-b6q5g
 @CapitalInsight-h4s
-@JasdevKanjiya-x3q
-@dadsaurarevenge-n9j
-@LaxmanAhire-r5o
 @Zzone-j1n
 @BrightKidsEnglish-i8o
 @ClassicVoices-r3s
 @JamesCANADA-o1p
 @lubebrown-u8o
 @ProshntaDas-s2f
-@RamdhaniPrajapati-v2c
 @BarbaraGuy-l3b
 @hs03-t7s
 @OrbitPrime-w4f6v
-@UsaLatest-v4h
 @HajiIshaq-i9t
 @CanadaPrime-r9b
 @ProfessorJiang-s5m
