@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96134
+! Total Channels: 96144
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96150,3 +96150,13 @@
 @ForgottenFrequencies-AI
 @CelebrityNewstonight
 @UnsungLegends80s
+@mediumbadwolf
+@VintageTimeless
+@RetroWaves2k25
+@GoldenShowcaseTM
+@ThePrimeExpedition
+@EraGold1
+@The-Big-Bit
+@Thelovecipher
+@BeyondTheImaginAIry
+@GeographyUncensored
