@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96748
+! Total Channels: 96758
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96764,3 +96764,13 @@
 @MaxSoet-p5r
 @BH0007-p7w
 @Spacebriefing-g3j
+@GoldSilverInsigh-i8p
+@WarMapDecoded
+@ALFHA1-s1x
+@SiliconPulseNow
+@HiddenHistoryYT
+@nathan-cole-h4p
+@theprimereports-t1z
+@Battlefieldupdates-l8k
+@RamuKaka-z6s
+@GreatNews-i9g
