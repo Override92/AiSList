@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 95656
+! Total Channels: 95666
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -95672,3 +95672,13 @@
 @householdmemain
 @BLAKE-DAWSON
 @%E8%88%92%E5%B5%90%E5%B0%8F%E5%8A%87%E5%8F%B0
+@GordonWexler
+@ToolPickScout
+@CartCrush0
+@ToolFrontier
+@ranklydeals12
+@householdmereviews
+@HouseholdMeHome
+@ToolsRating
+@TechMatrixEngineering
+@LadyEvaluate
