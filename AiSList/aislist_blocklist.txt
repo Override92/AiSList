@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96448
+! Total Channels: 96458
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96464,3 +96464,13 @@
 @TruthSeekersLibrary
 @devbranchdev
 @SharpPOVs
+@BattloreArchives
+@CheckmateStoriesYT
+@allegedlyspeaking2049
+@navasciencetv
+@Teotomo-m7e
+@Creator-p6r
+@TheVillainFiles-k6y
+@thefargazetteer
+@beyond-the-chronicles
+@perasperafilms
