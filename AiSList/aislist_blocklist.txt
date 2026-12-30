@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96808
+! Total Channels: 96818
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -96824,3 +96824,13 @@
 @PowerFaultlines
 @RedArrowClubMan
 @TheDailyTruthReport
+@ElizaGrantReports
+@CanadasBiggestMachines
+@AbsoluteUnitsYTA
+@behindstars
+@SeniorTravelInsider
+@Alexander.Finance
+@AgelessWellness-1
+@WarRoom-s
+@dylan-sinclair-canada
+@QuantumFrontier-i2p
