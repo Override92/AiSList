@@ -31,15 +31,15 @@ Don't forget to set your username in the settings.
 
 | Rank | Contributor | Contributed Channels |
 |------|-------------|---------------|
-| 🥇 1 | [@crazypillx](https://github.com/crazypillx) | 21085 |
-| 🥈 2 | [@Thibaultmol](https://github.com/Thibaultmol) | 20182 |
-| 🥉 3 | [@www2](https://github.com/www2) | 6050 |
+| 🥇 1 | [@crazypillx](https://github.com/crazypillx) | 21087 |
+| 🥈 2 | [@Thibaultmol](https://github.com/Thibaultmol) | 20183 |
+| 🥉 3 | [@www2](https://github.com/www2) | 6080 |
 | 4 | [@Robert Ivens](https://github.com/Robert%20Ivens) | 4980 |
-| 5 | [@magikarp](https://github.com/magikarp) | 3795 |
-| 6 | [@FedupOfAI](https://github.com/FedupOfAI) | 2349 |
-| 7 | [@skepticman](https://github.com/skepticman) | 1796 |
+| 5 | [@magikarp](https://github.com/magikarp) | 4061 |
+| 6 | [@FedupOfAI](https://github.com/FedupOfAI) | 2370 |
+| 7 | [@skepticman](https://github.com/skepticman) | 1885 |
 | 8 | [@sickc](https://github.com/sickc) | 1202 |
-| 9 | [@dv](https://github.com/dv) | 989 |
+| 9 | [@dv](https://github.com/dv) | 990 |
 | 10 | [@Davin](https://github.com/Davin) | 940 |
 
 <!-- LEADERBOARD:END -->
