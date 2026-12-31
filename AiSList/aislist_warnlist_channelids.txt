@@ -3,7 +3,7 @@
 ! Description: YouTube channel IDs of all channels on the AISList warnlist
 ! Homepage: https://aisloplist.com
 ! License: CC BY-NC 4.0
-! Last Modified: 2026-12-30
+! Last Modified: 2026-12-31
 !
 ! This list contains the channel IDs of all channels on the AISList warnlist.
 ! Channel IDs never change, so they keep matching after a channel changes its handle.
@@ -15,7 +15,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 1575 (unique channel IDs)
+! Total Channels: 1580 (unique channel IDs)
 ! Entries:
 UC-3EFheERl1W1z7IwmduzTg
 UC-4jBCkBdDLoxY_zrYkW9iQ
@@ -109,6 +109,7 @@ UC2gtQOm5jFEASO6mg_ibT_Q
 UC2jdbLREOY7PyzioilPb4Hg
 UC2nNqeoUOsCFo1HPITbq8VA
 UC2sX3BnKPflcYbS2_xJugJA
+UC2x6nSIdb22yLbbWGLwovdw
 UC2yF9VBkbN5HoRXVlAzMg6g
 UC2yydjb4PfdldSwB1Dllggw
 UC33q82yzkYbm5YUs0DfWKCw
@@ -419,6 +420,7 @@ UCGS_OKZwBraNQGAduRxJ0ug
 UCGSj-Q55nxLh0Xrg5ynmlnA
 UCGTxnbWmEtPY5vEm54R0gGA
 UCG_0EesZU3e160tyqY5neMA
+UCGaH1eGCrg5paIp5bP9J40w
 UCGaykFmTA5wQXcYv1JoVnMQ
 UCGb6oaBpGLmLYnxUHmLXFAQ
 UCGcrETms_mB80W6IQ4QWTUg
@@ -463,6 +465,7 @@ UCHqyxExD-sYb8rE7gkKET3g
 UCHu0zb_l4Gb5X3Ow9XmCVIA
 UCHypZnXHuljzvLY8lCPJREw
 UCHzcS9Hm5dieyRWDMY-earw
+UCI-fNnp7Kf5tjiDgZ6dJkEg
 UCI0_vNNPzUvxGHzM-T6xgxA
 UCI0eCo_OOJNx4CGJwwHUx2A
 UCI4v8I0Ozq1yC88Um0zY-qg
@@ -538,6 +541,7 @@ UCKxV7t9tK_vJ4xk-PsjeCbQ
 UCL-TofzedtcmjmeH8X8hWjQ
 UCL01QG9rG7Nvv5OBRZ7P-Fg
 UCL2hOcfXAxD44bGz0JIf-dA
+UCL3xqfR15E9Qb5fPy9r17lw
 UCL5rT0UDW0HzGqKwNiN2XxQ
 UCL7BluAyLDscPLKbbMURPfg
 UCLAtlGr4AaEQtLd033j5w7A
@@ -974,6 +978,7 @@ UCa5KSxosWHigUEZb_nBlI4w
 UCa7y3eLHLWAtQPbjiKTqbFQ
 UCaBPtz1cTj9RUJoQg0Rn81g
 UCaBhd5Eb_AZpHDSYOqBsWRQ
+UCaFYpT4DZ163tX35x3wyM-g
 UCaGMj0iD61IeNaMcyhhCNqg
 UCaGga6GynLliSZqWE4dwN-w
 UCaNk22cLid93kifuVbVapcQ
@@ -988,6 +993,7 @@ UCahMNSgTUWaEkhaDJPefMgw
 UCaiGyoqAtAbnxljKIbSD7fA
 UCaiRK8HOPpj3v-WuUsAFUZg
 UCaitydoE0zTWkIftfFQDVrg
+UCalB-zSuvio1MGvdV9Wj-fA
 UCamEb79IemsOGKYKHOw4yAw
 UCanuLFQFuNBSYHqNvqHIpdA
 UCao3kAjTjJArvnOVUNey4kw
@@ -1569,7 +1575,6 @@ UCz11I1eKS5dJeGF-Ef2f5LA
 UCz2MlDYRidHyyubC4r7dQcA
 UCz88yatQ-tLMnbXhv7ZOozQ
 UCz9MVSo4yzjSl2AHSYidnpA
-UCzCT3dolV2RXzoBo3SH_NBw
 UCzFm24NUe2ZAK2EQ19fnnIA
 UCzGHWUxTtKjrv0EHCgGdWEQ
 UCzG_h2s2afK6VuMgvnJk-wg
