@@ -15,7 +15,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 1580 (unique channel IDs)
+! Total Channels: 1579 (unique channel IDs)
 ! Entries:
 UC-3EFheERl1W1z7IwmduzTg
 UC-4jBCkBdDLoxY_zrYkW9iQ
@@ -1124,7 +1124,6 @@ UCfKAtiLKpoMyPgTGcU48Jvw
 UCfLCfpqqPlZw11lu1ppUSYQ
 UCfQO1nPPM1ggMzE6Lsug6Wg
 UCfQTYfZAD2ljzT7XoXAF8Jg
-UCfTn254TPE_LXCnD5q7dcrg
 UCfVcqToDyXbaaB0IlV3qgMw
 UCfVvirBfpeP2WyfSEer_ZiA
 UCfeqb7W1LcDOXaM7AxlDgqQ
