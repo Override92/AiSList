@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96769
+! Total Channels: 96749
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -9001,7 +9001,6 @@
 @epicgameremixes
 @EternalRome33
 @hiddenfamilyrevenge-n8n
-@HistoryArchiveVault
 @news_ai_flash
 @OldVeteranStories
 @PlaneCommand-ut5
@@ -17209,7 +17208,6 @@
 @TheFolkloreFactory
 @Jenniefolktale
 @SweetestAfricanfolktales
-@Farvi_storyteller
 @DerelictDreams
 @animestarrecaps3418
 @StorylineEnglishOfficial
@@ -20609,7 +20607,6 @@
 @VibeLabSignal
 @燦榮説説
 @PHOME168
-@BlackIcons
 @NextGenFactoryWorld_1
 @flixn-tv
 @BalladsoftheFantasyKingdom
@@ -29943,7 +29940,6 @@
 @CowboyHearts-s3p
 @RedMesaCowboy
 @CowboyTrailLegends
-@CowboyUnderAFadingSky
 @OutlawCowboy-q1g
 @TheNamelessCowboy
 @CowboyArchive
@@ -30115,13 +30111,10 @@
 @WarFuryHFY
 @NationalCadetsAcademyHfy
 @ChronovexHFY
-@OathRageHFY
 @HFYPrimeOfficial
 @hfyscifidxzerreturns
-@MemeFireHFY
 @WispRageHFY
 @YoloSyndicateHFY
-@PhotonHFY
 @HFYGESCHICHTEN-i6t
 @ApexHowlHFY
 @WormholeWhiskeyHFY
@@ -30143,14 +30136,11 @@
 @XeltharaShortHFY
 @HFYStarburn
 @HumanityRisingHFY
-@VoidBornApexHFY
 @HFYNetNarrator
 @HFYVanguard-w8y
-@DrxRunHFY
 @MelodicFlow-b3n
 @GodsWhisperNow-R
 @hfybetrayal
-@AstraHum_HFY
 @StarbreakersHFY
 @HFYLegends
 @MoreStarboundHFY
@@ -37015,7 +37005,6 @@
 @WildHistory-q7v
 @HiddenHistoryLab-v7v
 @FactVerse_Ag
-@EraToldHistory
 @BuriedInstinct
 @replay.verdict
 @numbers_paradox
@@ -53537,7 +53526,6 @@
 @MidnightCatJazz-u7g
 @TheModernDwelling-q6x
 @Day365-z1f
-@영2언니1
 @GamesPulse24-t5c
 @stillnesssanctuaryofficial
 @evolverproductions
@@ -53636,7 +53624,6 @@
 @Ber%C3%A4ttelser
 @ComicRealm-SQ
 @ApexRoar-q8t
-@HFYLegendsRising
 @JulPicks
 @DoItHFY
 @HiddenHeiress-n5x
@@ -55579,7 +55566,6 @@
 @silentpast-k5v
 @FragmasoftSolutions
 @HFYGalaxyRebels
-@DumniWeterani-b4u
 @SYSTEMEIGHTYT
 @ActuallyEasyMeals
 @teddyexplainsit
@@ -63757,7 +63743,6 @@
 @kairo-i7c
 @askcuriousquestions
 @Stickmanspace2
-@apefully-v8p
 @WhyHumansDoThat21
 @CaseohAiVlogs
 @StickmanHistory-0
@@ -68753,7 +68738,6 @@
 @HumorHive012
 @DianaNataren-t8x
 @HistoriToons84
-@whyweactdaily
 @%E6%AD%B2%E6%9C%88%E5%BE%9E%E5%AE%B9
 @MisterSparkyPhiladelphia
 @FunkoPopGuy22
@@ -70294,7 +70278,6 @@
 @juppswerkstatt-x7m
 @ahamadullafilmstudios
 @artificialproductions_1
-@abimaldance.0
 @dancelaces
 @stickmanz-facts
 @dorothywisdomtv
@@ -79776,7 +79759,6 @@
 @EspressoSenior
 @ballerinaCappucina-zs
 @AmericanStories-2
-@GOLDENVOICEBOOKSTA
 @HARRYPORTERSTORIES
 @historyfaithexplained
 @Hiddenlight_8
@@ -82534,7 +82516,6 @@
 @TheBoringLaboratorium
 @MythToonOff
 @RootsReggaeJungle
-@MOONBOUNDCROWN
 @LaneSwitchRadio
 @KAIROSINSTRUMENTALWORSHIP
 @the_lostchronicles
@@ -87513,7 +87494,6 @@
 @buyerlogic
 @AliTrendFinds-u4l
 @AdachiTomoyaa
-@RDVevorWizard
 @thesortify
 @vistara121
 @JujubeStories
