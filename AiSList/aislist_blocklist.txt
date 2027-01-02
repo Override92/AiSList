@@ -14,7 +14,7 @@
 ! - Lines starting with ! are comments
 ! - Empty lines are ignored
 !
-! Total Channels: 96741
+! Total Channels: 96721
 ! Entries:
 @ChickofHonor-3i
 @ChickofHonor-w8v
@@ -8088,7 +8088,6 @@
 @MilitaryLoadoutArchive
 @HOAKarenvsKarma
 @HOA-Unmasked-h
-@thehoa_file-s
 @TheTechLedgerOfficial
 @HFYTells
 @Jasons_TalesHFY
@@ -11434,7 +11433,6 @@
 @thesaurux
 @ReggaedAway
 @NavyFutures
-@Sona_Tunes
 @SkyInsightsAviationHub
 @velvettunes-j9n
 @Aithronesounds
@@ -11454,7 +11452,6 @@
 @VintaCineVaultYT
 @Americasportsfail
 @CelebWoodOfficial
-@AussieTrolleyTruth
 @InsideEuropeToday
 @unity5332
 @GistofHistory-3107
@@ -13227,7 +13224,6 @@
 @ThatsHistoryChannel
 @HardwareAxis
 @TheDNAFiles123
-@YieldlessHFY
 @DystopianHfyStories
 @SilenceoftheEarth
 @ScifiExplorers1
@@ -27720,7 +27716,6 @@
 @PsychologysExplainer
 @scuffed-explainer
 @TheEasyExplainer-z9v
-@zim.explainer
 @thecore_explainer
 @frameexplainer2
 @ExplainerX_GTA
@@ -27815,7 +27810,6 @@
 @FineStories-t7s
 @FatedMoonStories.01
 @familyrequestedreads
-@FamilyBetrayalStories21
 @FairnessStories
 @itsHumankindStories
 @imperialRomanceStories-b6g
@@ -30724,7 +30718,6 @@
 @FrasierCentral
 @ClaudiusPapirusYT
 @TheSilentDadc
-@QuyenLe-xi5de
 @SarahRetires
 @dungeonsandriffs
 @Forever-Engine
@@ -36736,7 +36729,6 @@
 @moneyelevate12
 @ShellgameUS
 @S1mpleExplained
-@Kr%C3%B3lewski%C5%9Awiat-j7e
 @BuriedEra-p4x
 @TheHowItHappened
 @eZxplained
@@ -43408,7 +43400,6 @@
 @thelunaalpha
 @eveilphilosophique
 @lemondemedieval
-@krolewskiswiat-j7e
 @aibysimer
 @legendsneverdieded
 @theborderbent
@@ -48870,7 +48861,6 @@
 @FilmFlop-m4b
 @Music-Station-Official
 @MrZalimmemo25
-@Ian2-nd4zp
 @AnadoluVibes24
 @WhenEarthChanged
 @WildScope-f7w
@@ -48904,7 +48894,6 @@
 @cindy_chan-h7t
 @DarkFind-l8x
 @IndianBikeReview-f1k
-@CalmRelationshipStories-y2w
 @AZfacts-d1d
 @dolin5206
 @AEHUB-s6t
@@ -49008,7 +48997,6 @@
 @kittymarvels
 @MeisterwerkederTechnik
 @halfawaked
-@Chronohieros
 @PrimeDaily-v2o
 @TruthonStage-s7v
 @JeneZeit
@@ -53685,7 +53673,6 @@
 @NaturesFive
 @PsiqueemFoco-w7r
 @Compariffy
-@%E8%9C%9C%E6%A1%83%E7%AB%A5%E8%A9%B1PeachFairytale
 @SzeptynaDworze
 @blessed_power
 @loafishyt
@@ -62143,7 +62130,6 @@
 @Abhay-z2f6y
 @RyanGonzales-017
 @Maya_sworld
-@SahibaQureshi-b9n
 @ArewaOfficial-u3f
 @UltraLeadersAI
 @AI_Universe_Daily
@@ -66316,7 +66302,6 @@
 @simwongi
 @путешествиевосне
 @love姗姗
-@蜜桃童話peachfairytale
 @koredaコレだ
 @vexamvl
 @잡학도깨비
@@ -71649,7 +71634,6 @@
 @lofi_ghar01
 @K-POPCOMPOSER
 @marginread
-@%D9%81%D9%83%D8%B1%D8%A9%D9%88%D8%B1%D8%B3%D9%85%D8%A9-%D8%B88%D8%B0
 @NikandrSurkov
 @NickAutoStuff
 @StreetFighterHUBTV
@@ -71728,7 +71712,6 @@
 @Dylemat_PL
 @PersimmonArchive
 @TurboVillageAI
-@VOID-e5
 @TheDayAtlas
 @TextSightAI
 @Stickxplaind
@@ -79309,7 +79292,6 @@
 @GBRANA-y3r
 @Whispers-at-Almacks
 @glitchbao
-@فكرةورسمة-ظ8ذ
 @secretbuildfiles
 @nornor_studio
 @EverluneStories-x1j
@@ -81400,7 +81382,6 @@
 @easybedgardening
 @MRx.AD_2D
 @berryarma
-@RelicPlot
 @Room42official
 @RelicUnderOath
 @BackstoryScribbles
@@ -86449,7 +86430,6 @@
 @indiscret_media
 @expertsreports
 @theedhando
-@expansion_music
 @sadlovecorner
 @bondykesel
 @babudy-music
